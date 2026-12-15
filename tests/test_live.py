@@ -108,9 +108,9 @@ def test_live_forecast_equals_the_backtest(
     actual = backtest.log_load(p, SYSTEM)
     fixed = conformal.calibrate(run[SYSTEM].quantiles, actual, rows, CONFIG.calibration)
     np.testing.assert_allclose(issued["p50"], np.exp(fixed[0, :, 2]), rtol=2e-5)
-    # The band may differ slightly: the live job never made a forecast for the 21st, the day between
-    # the end of history and its first issue, so that day is missing from its calibration window.
-    np.testing.assert_allclose(issued["p10"], np.exp(fixed[0, :, 1]), rtol=5e-3)
+    np.testing.assert_allclose(issued["p10"], np.exp(fixed[0, :, 1]), rtol=3e-5)
+    # The days between the end of history and the first issue were rebuilt, and say so.
+    assert ledger.days("reconstructed") == [date(2024, 2, 21), date(2024, 2, 22)]
 
 
 def test_after_the_deadline_is_marked_late(

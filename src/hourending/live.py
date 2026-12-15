@@ -3,17 +3,17 @@
 Everything is an append-only JSON file named by delivery day under `live/`. A file that exists is
 never rewritten, so running the job twice, or an hour late, cannot change the past:
 
-    actuals/     operational load by zone, as first published
-    weather/     the day-ahead bulletins a forecast used, already averaged to zones
-    forecasts/   what was issued, when, from which inputs, and by which configuration
-    operator/    ERCOT's 14:30 forecast for the same day
-    scores/      both forecasts against the actual
+    actuals/        operational load by zone, as first published
+    weather/        the day-ahead bulletins a forecast used, already averaged to zones
+    forecasts/      what was issued, when, from which inputs, and by which configuration
+    reconstructed/  the same model run later for days nobody was issuing; kept apart, never scored
+    operator/       ERCOT's 14:30 forecast for the same day
+    scores/         both forecasts against the actual
 """
 
 from __future__ import annotations
 
 import json
-from collections.abc import Iterable
 from dataclasses import dataclass
 from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
@@ -291,7 +291,7 @@ def collect(ledger: Ledger, feed: Feed, first: date, now: pd.Timestamp) -> None:
             table = feed.actual(day)
             if table is not None:
                 ledger.write("actuals", day, record(table, day))
-    for day in ledger.days("forecasts"):
+    for day in panel.date_range(first, today + timedelta(days=2)):
         # Asking before 14:30 would file an earlier issue as the final one.
         out = now >= clock.deadline(day) + pd.Timedelta(minutes=10)
         if out and not ledger.has("operator", day):
@@ -391,52 +391,92 @@ def _stored_quantiles(ledger: Ledger, table: pd.DataFrame, whole: Panel, name: s
         at = position.get(cast(date, key))
         if at is not None:
             out[at] = group.sort_values("hour")[[quantile_name(q) for q in QUANTILES]].to_numpy()
-    for day in ledger.days("forecasts"):
-        if day in position:
-            raw = ledger.read("forecasts", day)["raw_log"][name]
-            out[position[day]] = np.array([raw[quantile_name(q)] for q in QUANTILES]).T
+    for kind in ("reconstructed", "forecasts"):
+        for day in ledger.days(kind):
+            if day in position:
+                raw = ledger.read(kind, day)["raw_log"][name]
+                out[position[day]] = np.array([raw[quantile_name(q)] for q in QUANTILES]).T
     return out
 
 
-def make_forecast(
+def make_forecasts(
+    ledger: Ledger,
+    history: Panel,
+    quantiles: pd.DataFrame,
+    days: list[date],
+    config: Config,
+    chain_from: date = protocol.CHAIN_FROM,
+    jobs: int = -1,
+) -> dict[date, dict[str, Any]]:
+    """Calibrated MW and raw log quantiles for `days`, all in one month, by the backtest's code."""
+    month = days[0].replace(day=1)
+    if any(d.replace(day=1) != month for d in days):
+        raise ValueError("days from different months need different models")
+    stop = days[-1] + timedelta(days=1)
+    whole = live_panel(ledger, history, stop)
+    # Even for a single day, training ends where the backtest would have ended it for the month.
+    train_stop = whole.position(month) - FIRST_LAG + 1
+    rows = whole.slice(days[0], stop)
+    fold = backtest.Fold(month, train_stop, rows)
+    fitted = backtest.fit_folds(whole, SERIES, [fold], chain_from, stop, config, QUANTILES, jobs)
+
+    out: dict[date, dict[str, Any]] = {d: {"series": {}, "raw_log": {}} for d in days}
+    for name in SERIES:
+        raw = _stored_quantiles(ledger, quantiles, whole, name)
+        raw[rows] = fitted[name].quantiles[rows]
+        actual = backtest.log_load(whole, name)
+        fixed = conformal.calibrate(raw, actual, rows, config.calibration)
+        for day, body in out.items():
+            at = whole.position(day)
+            hours = np.asarray(clock.central_hour(clock.day_hours(day))) - 1
+            mw, log = fixed[at - rows.start], raw[at]
+            body["series"][name] = {
+                quantile_name(q): _cells(np.exp(mw[hours, j])) for j, q in enumerate(QUANTILES)
+            }
+            body["raw_log"][name] = {
+                quantile_name(q): _cells(log[:, j], 5) for j, q in enumerate(QUANTILES)
+            }
+    for day, body in out.items():
+        if any(v is None for s in body["series"].values() for q in s.values() for v in q):
+            raise SourceError(f"the inputs for {day} are incomplete, so no forecast can be made")
+    return out
+
+
+def fill_gaps(
     ledger: Ledger,
     history: Panel,
     quantiles: pd.DataFrame,
     day: date,
+    now: pd.Timestamp,
     config: Config,
-    series: Iterable[str] = SERIES,
-    chain_from: date = protocol.CHAIN_FROM,
-    jobs: int = -1,
-) -> tuple[dict[str, Any], dict[str, Any]]:
-    """(calibrated MW, raw log quantiles) for one day, by the same code as the backtest."""
-    stop = day + timedelta(days=1)
-    whole = live_panel(ledger, history, stop)
-    month = day.replace(day=1)
-    # Forecasting only `day` still trains as of the first of the month, as the backtest does.
-    fold_rows = whole.slice(day, stop)
-    train_stop = whole.position(month) - FIRST_LAG + 1
-    fold = backtest.Fold(month, train_stop, fold_rows)
+    **options: Any,
+) -> list[date]:
+    """Reconstruct every day before `day` that was never issued.
 
-    names = list(series)
-    fitted = backtest.fit_folds(whole, names, [fold], chain_from, stop, config, QUANTILES, jobs)
-    hours = np.asarray(clock.central_hour(clock.day_hours(day))) - 1
-    mw: dict[str, Any] = {}
-    raw_log: dict[str, Any] = {}
-    for name in names:
-        raw = _stored_quantiles(ledger, quantiles, whole, name)
-        raw[fold_rows] = fitted[name].quantiles[fold_rows]
-        fixed = conformal.calibrate(
-            raw, backtest.log_load(whole, name), fold_rows, config.calibration
-        )[0]
-        mw[name] = {
-            quantile_name(q): _cells(np.exp(fixed[hours, j])) for j, q in enumerate(QUANTILES)
-        }
-        raw_log[name] = {
-            quantile_name(q): _cells(raw[fold_rows][0, :, j], 5) for j, q in enumerate(QUANTILES)
-        }
-    if any(v is None for s in mw.values() for q in s.values() for v in q):
-        raise SourceError(f"the inputs for {day} are incomplete, so no forecast can be made")
-    return mw, raw_log
+    Calibration looks at recent forecasts against recent actuals, so a day the job missed would
+    leave a hole. These are marked as reconstructed and are never scored.
+    """
+    missing = [
+        d
+        for d in panel.date_range(history.days[-1] + timedelta(days=1), day)
+        if not ledger.has("forecasts", d) and not ledger.has("reconstructed", d)
+    ]
+    for month in sorted({d.replace(day=1) for d in missing}):
+        days = [d for d in missing if d.replace(day=1) == month]
+        made = make_forecasts(ledger, history, quantiles, days, config, **options)
+        for d, body in made.items():
+            ledger.write(
+                "reconstructed",
+                d,
+                {
+                    "day": str(d),
+                    "made_at": _stamp(now),
+                    "config": protocol.fingerprint(config),
+                    "hours": [_stamp(h) for h in clock.day_hours(d)],
+                    **body,
+                },
+            )
+    return missing
 
 
 def issue(
@@ -453,13 +493,14 @@ def issue(
     if ledger.has("forecasts", day):
         print(f"{day}: already issued, leaving it alone")
         return None
-    # A skipped day leaves a hole in the lagged weather. The archive still has its bulletin, as
-    # issued, so the hole is filled with what would have been known then.
+    # The archive keeps every bulletin as issued, so a day missed by the job can still be given
+    # exactly the weather it would have had.
     for needed in panel.date_range(history.days[-1] + timedelta(days=1), day + timedelta(days=1)):
         if not ledger.has("weather", needed):
             ledger.write("weather", needed, weather_record(needed, feed.bulletins(needed)))
+    fill_gaps(ledger, history, quantiles, day, now, config, **options)
 
-    mw, raw_log = make_forecast(ledger, history, quantiles, day, config, **options)
+    body = make_forecasts(ledger, history, quantiles, [day], config, **options)[day]
     inputs = ledger.read("weather", day)
     loads = [d for d in ledger.days("actuals") if d <= day - timedelta(days=FIRST_LAG)]
     last_load = max(loads, default=history.days[-1])
@@ -487,8 +528,7 @@ def issue(
             if at_issue
             else None,
             "hours": [_stamp(h) for h in clock.day_hours(day)],
-            "series": mw,
-            "raw_log": raw_log,
+            **body,
         },
     )
     return day
