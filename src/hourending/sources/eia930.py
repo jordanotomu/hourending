@@ -7,15 +7,16 @@ from __future__ import annotations
 
 import io
 import json
-from collections.abc import Iterator
+from collections.abc import Callable, Iterator
 from datetime import date, datetime
 from pathlib import Path
 from typing import Final
 
+import httpx
 import pandas as pd
 
 from hourending.fetch import Pacer, SourceError, Store, get
-from hourending.zones import canonical
+from hourending.zones import SYSTEM, ZONES, canonical
 
 FILES: Final = "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles"
 API: Final = "https://www.eia.gov/electricity/930-api"
@@ -97,30 +98,45 @@ def read_subregion(path: Path) -> pd.DataFrame:
     return out.pivot(index="hour", columns="zone", values="mw").sort_index()
 
 
-def recent_system(store: Store, start: datetime, stop: datetime) -> pd.DataFrame:
-    """Recent demand and day-ahead forecast from the keyless service behind EIA's Grid Monitor."""
+def _recent(http: httpx.Client, route: str, start: datetime, stop: datetime, extra: str) -> bytes:
     query = (
-        "type%5B0%5D=D&type%5B1%5D=DF&respondent%5B0%5D=ERCO"
+        f"respondent%5B0%5D=ERCO{extra}"
         f"&start={start:%m%d%Y}%20{start:%H}%3A00%3A00&end={stop:%m%d%Y}%20{stop:%H}%3A00%3A00"
         "&frequency=hourly&timezone=UTC&limit=10000&offset=0"
     )
-    body = get(store.http, f"{API}/region_data/series_data?{query}").content
-    return parse_series(body)
+    return get(http, f"{API}/{route}/series_data?{query}", attempts=3).content
 
 
-def parse_series(body: bytes) -> pd.DataFrame:
+def recent_system(http: httpx.Client, start: datetime, stop: datetime) -> pd.DataFrame:
+    """Recent demand and day-ahead forecast from the keyless service behind EIA's Grid Monitor."""
+    body = _recent(http, "region_data", start, stop, "&type%5B0%5D=D&type%5B1%5D=DF")
+    return parse_series(body, "TYPE_ID", {"D": "demand", "DF": "forecast"}.__getitem__)
+
+
+def recent_zones(http: httpx.Client, start: datetime, stop: datetime) -> pd.DataFrame:
+    """Recent operational load by weather zone, the same numbers ERCOT posts as NP6-345-CD."""
+    body = _recent(http, "region_data_by_sub_ba", start, stop, "")
+    table = parse_series(body, "SUB_BA_ID", canonical).reindex(columns=list(ZONES))
+    return table.assign(**{SYSTEM: table.sum(axis=1, min_count=len(ZONES))})
+
+
+def parse_series(body: bytes, key: str, rename: Callable[[str], str]) -> pd.DataFrame:
+    """One column per series. The service returns hours in no particular order."""
     try:
-        series = json.loads(body)[0]["data"]
         columns = {
-            {"D": "demand", "DF": "forecast"}[item["TYPE_ID"]]: pd.Series(
+            rename(item[key]): pd.Series(
                 item["VALUES"]["DATA"],
-                index=pd.to_datetime(item["VALUES"]["DATES"], format="%m/%d/%Y %H:%M:%S", utc=True),
+                index=pd.DatetimeIndex(
+                    [pd.Timestamp(stamp, tz="UTC") for stamp in item["VALUES"]["DATES"]]
+                ),
                 dtype="float64",
             )
-            for item in series
+            for item in json.loads(body)[0]["data"]
         }
     except (ValueError, KeyError, IndexError, TypeError) as exc:
         raise SourceError(f"EIA series response not understood: {exc}") from exc
+    if not columns:
+        raise SourceError("EIA returned no series")
     frame = pd.DataFrame(columns).sort_index()
     frame.index.name = "hour"
     return frame

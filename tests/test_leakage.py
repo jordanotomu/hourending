@@ -25,9 +25,10 @@ SMALL = models.Config(
 def _forecast(load: pd.DataFrame, weather: pd.DataFrame, day: date) -> np.ndarray:
     """The full pipeline for one delivery day: regression, boosting, calibration."""
     p = panel.build(load, weather, FIRST, STOP)
-    run = backtest.run_series(
-        p, SYSTEM, date(2024, 1, 1), date(2024, 3, 20), date(2023, 6, 1), SMALL, (0.1, 0.5, 0.9)
-    )
+    levels = (0.1, 0.5, 0.9)
+    run = backtest.run(
+        p, [SYSTEM], date(2024, 1, 1), STOP, date(2023, 6, 1), SMALL, levels, jobs=1
+    )[SYSTEM]
     actual = backtest.log_load(p, SYSTEM)
     at = p.position(day)
     return conformal.calibrate(

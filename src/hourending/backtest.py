@@ -98,14 +98,21 @@ def boost_fold(
     stage: Stage, fold: Fold, config: Config, quantiles: Iterable[float] = QUANTILES
 ) -> np.ndarray:
     """Uncalibrated log-load quantiles for one month, (days, 24, quantiles), in order."""
+    columns = [boost_quantile(stage, fold, config, q) for q in quantiles]
+    return in_order(np.stack(columns, axis=-1))
+
+
+def boost_quantile(stage: Stage, fold: Fold, config: Config, quantile: float) -> np.ndarray:
     rows = window(fold, config.boosting.window_days, stage.earliest)
-    out = []
-    for q in quantiles:
-        model = models.fit_boosting(stage.features, stage.target, rows, q, config.boosting)
-        shift = models.predict_boosting(model, stage.features[fold.rows])
-        out.append(stage.base[fold.rows] + stage.level[fold.rows] + shift)
-    # Separately fitted quantiles can cross; sorting restores order and never hurts pinball loss.
-    return np.sort(np.stack(out, axis=-1), axis=-1)
+    model = models.fit_boosting(stage.features, stage.target, rows, quantile, config.boosting)
+    shift = models.predict_boosting(model, stage.features[fold.rows])
+    out: np.ndarray = stage.base[fold.rows] + stage.level[fold.rows] + shift
+    return out
+
+
+def in_order(quantiles: np.ndarray) -> np.ndarray:
+    """Separately fitted quantiles can cross; sorting them never hurts pinball loss."""
+    return np.sort(quantiles, axis=-1)
 
 
 @dataclass(frozen=True)
@@ -117,22 +124,6 @@ class SeriesForecast:
     quantiles: np.ndarray
 
 
-def run_series(
-    panel: Panel,
-    series: str,
-    first: date,
-    stop: date,
-    chain_from: date,
-    config: Config,
-    quantiles: tuple[float, ...] = QUANTILES,
-) -> SeriesForecast:
-    stage = prepare(panel, series, chain_from, stop, config)
-    out = np.full((*stage.base.shape, len(quantiles)), np.nan)
-    for fold in month_folds(panel, first, stop):
-        out[fold.rows] = boost_fold(stage, fold, config, quantiles)
-    return SeriesForecast(series, stage.base + stage.level, out)
-
-
 def run(
     panel: Panel,
     series: Iterable[str],
@@ -141,13 +132,20 @@ def run(
     chain_from: date,
     config: Config,
     quantiles: tuple[float, ...] = QUANTILES,
-    jobs: int = 6,
+    jobs: int = -1,
 ) -> dict[str, SeriesForecast]:
-    tasks = (
-        delayed(run_series)(panel, s, first, stop, chain_from, config, quantiles) for s in series
+    """Forecast every day in [first, stop) for each series. Fits run in parallel."""
+    names = list(series)
+    stages = {s: prepare(panel, s, chain_from, stop, config) for s in names}
+    folds = month_folds(panel, first, stop)
+    keys = [(s, f, q) for s in names for f in folds for q in range(len(quantiles))]
+    fitted: list[np.ndarray] = Parallel(n_jobs=jobs)(
+        delayed(boost_quantile)(stages[s], f, config, quantiles[q]) for s, f, q in keys
     )
-    results: list[SeriesForecast] = Parallel(n_jobs=jobs)(tasks)
-    return {r.series: r for r in results}
+    out = {s: np.full((len(panel.days), 24, len(quantiles)), np.nan) for s in names}
+    for (s, fold, q), values in zip(keys, fitted, strict=True):
+        out[s][fold.rows, :, q] = values
+    return {s: SeriesForecast(s, stages[s].base + stages[s].level, in_order(out[s])) for s in names}
 
 
 def naive(panel: Panel, series: str) -> np.ndarray:

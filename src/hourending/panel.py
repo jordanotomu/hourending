@@ -3,6 +3,9 @@
 Rows are Central days and columns are hour-ending 1 to 24. A 23-hour day gets its missing hour by
 interpolation and a 25-hour day averages its repeated one, so that "the same hour last week" is
 always one array shift. Forecasts are expanded back to the real 23, 24 or 25 hours at the end.
+
+Load is rounded to 1 MW and weather to a tenth, so that a panel read back from the compact copy in
+`history/` is identical to one built from raw downloads.
 """
 
 from __future__ import annotations
@@ -69,7 +72,7 @@ def build(
     """Panel for delivery days in [first, stop). Load may stop earlier; those cells are missing."""
     days = date_range(first, stop)
     ahead = weather.day_ahead(forecasts, days)
-    grids = {name: to_grid(load[name], days) for name in SERIES if name in load}
+    grids = {name: np.round(to_grid(load[name], days)) for name in SERIES if name in load}
     if mask_uri:
         masked = dataset.is_uri(pd.Index(days))
         for grid in grids.values():
@@ -81,10 +84,68 @@ def build(
         load=grids,
         load_published=pd.DatetimeIndex([dataset.load_published(d) for d in days]),
         weather={
-            (str(k[0]), str(k[1]), str(k[2])): to_grid(ahead.values[k], days)
+            (str(k[0]), str(k[1]), str(k[2])): np.round(to_grid(ahead.values[k], days), 1)
             for k in ahead.values.columns
         },
         weather_published=pd.DatetimeIndex(ahead.published.iloc[starts]),
+    )
+
+
+def to_table(panel: Panel) -> pd.DataFrame:
+    """Compact storage: one row per day and hour, tenths of a unit for weather, whole MW for load.
+
+    Missing cells stay missing (nullable integers).
+    """
+    index = pd.MultiIndex.from_product([panel.days, range(1, 25)], names=["day", "hour"])
+    columns: dict[str, pd.Series] = {}
+    for name, grid in panel.load.items():
+        columns[f"load:{name}"] = pd.Series(grid.ravel(), index=index).round().astype("Int32")
+    for key, grid in panel.weather.items():
+        tenths = pd.Series(grid.ravel() * 10, index=index).round()
+        columns["weather:" + ":".join(key)] = tenths.astype("Int16")
+    table = pd.DataFrame(columns)
+    table["load_published"] = panel.load_published.repeat(24)
+    table["weather_published"] = panel.weather_published.repeat(24)
+    return table.reset_index()
+
+
+def _weather_key(column: str) -> tuple[str, str, str]:
+    _, model, variable, zone = column.split(":")
+    return model, variable, zone
+
+
+def from_table(table: pd.DataFrame) -> Panel:
+    days = list(table["day"].iloc[::24])
+    if days != date_range(days[0], days[-1] + timedelta(days=1)):
+        raise ValueError("panel table has missing or unsorted days")
+
+    def grid(column: str, scale: float) -> np.ndarray:
+        return (table[column].to_numpy(dtype=float, na_value=np.nan) / scale).reshape(-1, 24)
+
+    weather_keys = [c for c in table.columns if c.startswith("weather:")]
+    return Panel(
+        days=days,
+        load={c.split(":")[1]: grid(c, 1) for c in table.columns if c.startswith("load:")},
+        load_published=pd.DatetimeIndex(table["load_published"].iloc[::24]),
+        weather={_weather_key(c): grid(c, 10) for c in weather_keys},
+        weather_published=pd.DatetimeIndex(table["weather_published"].iloc[::24]),
+    )
+
+
+def _append(a: pd.DatetimeIndex, b: pd.DatetimeIndex) -> pd.DatetimeIndex:
+    return pd.DatetimeIndex([*a, *b])
+
+
+def join(first: Panel, second: Panel) -> Panel:
+    """Two panels that meet end to start, as one."""
+    if second.days[0] != first.days[-1] + timedelta(days=1):
+        raise ValueError(f"panels do not meet: {first.days[-1]} then {second.days[0]}")
+    return Panel(
+        days=first.days + second.days,
+        load={k: np.concatenate([v, second.load[k]]) for k, v in first.load.items()},
+        load_published=_append(first.load_published, second.load_published),
+        weather={k: np.concatenate([v, second.weather[k]]) for k, v in first.weather.items()},
+        weather_published=_append(first.weather_published, second.weather_published),
     )
 
 

@@ -82,12 +82,14 @@ def test_eia_series_response() -> None:
             }
         ]
     ).encode()
-    table = eia930.parse_series(body)
+    table = eia930.parse_series(
+        body, "TYPE_ID", lambda kind: {"D": "demand", "DF": "forecast"}[kind]
+    )
     assert table.index[0] == pd.Timestamp("2026-12-14 00:00", tz="UTC")
     assert table["demand"].iloc[0] == 55810
     assert table["forecast"].isna().tolist() == [False, True]
     with pytest.raises(SourceError):
-        eia930.parse_series(b"<html>maintenance</html>")
+        eia930.parse_series(b"<html>maintenance</html>", "TYPE_ID", str)
 
 
 def test_live_report_columns_are_matched_by_name_not_position() -> None:

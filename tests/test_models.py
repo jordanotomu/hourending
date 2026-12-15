@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from datetime import date
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
@@ -70,7 +71,7 @@ def test_pipeline_learns_the_synthetic_world(world: tuple[pd.DataFrame, pd.DataF
     p = panel.build(*world, date(2022, 11, 2), date(2024, 3, 20))
     config = models.Config(boosting=models.BoostingConfig(iterations=40))
     first, stop = date(2024, 1, 1), date(2024, 3, 1)
-    run = backtest.run_series(p, SYSTEM, first, stop, date(2023, 6, 1), config)
+    run = backtest.run(p, [SYSTEM], first, stop, date(2023, 6, 1), config)[SYSTEM]
     rows = p.slice(first, stop)
     actual = p.load[SYSTEM][rows]
     boosted = metrics.mape(actual, np.exp(run.quantiles[rows][..., 2]))
@@ -78,3 +79,23 @@ def test_pipeline_learns_the_synthetic_world(world: tuple[pd.DataFrame, pd.DataF
     assert boosted < 3
     assert boosted < weekly
     assert (np.diff(run.quantiles[rows], axis=-1) >= 0).all()
+
+
+def test_compact_panel_is_identical_after_a_round_trip(
+    world: tuple[pd.DataFrame, pd.DataFrame], tmp_path: Path
+) -> None:
+    p = panel.build(*world, date(2022, 11, 2), date(2023, 4, 1))
+    p.load[SYSTEM][5, 3] = np.nan
+    panel.to_table(p).to_parquet(tmp_path / "panel.parquet")
+    back = panel.from_table(pd.read_parquet(tmp_path / "panel.parquet"))
+    assert back.days == p.days
+    for name, grid in p.load.items():
+        np.testing.assert_array_equal(back.load[name], grid)
+    for key, grid in p.weather.items():
+        np.testing.assert_array_equal(back.weather[key], grid)
+    assert back.weather_published.equals(p.weather_published)
+
+    cut = date(2023, 1, 1)
+    halves = [panel.build(*world, a, b) for a, b in ((p.days[0], cut), (cut, date(2023, 4, 1)))]
+    joined = panel.join(*halves)
+    np.testing.assert_array_equal(joined.load["COAST"], p.load["COAST"])
