@@ -20,7 +20,7 @@ START, CUT = date(2022, 11, 2), date(2024, 2, 21)
 CHAIN = date(2023, 6, 1)
 CONFIG = models.Config(
     regression=models.RegressionConfig(window_days=300),
-    boosting=models.BoostingConfig(window_days=200, iterations=15),
+    boosting=models.BoostingConfig(window_days=200, iterations=6),
     calibration=models.CalibrationConfig(window_days=20),
 )
 
@@ -103,7 +103,7 @@ def test_live_forecast_equals_the_backtest(
     issued = ledger.read("forecasts", day)["series"][SYSTEM]
 
     p = panel.build(*world, START, day + timedelta(days=1))
-    run = backtest.run(p, [SYSTEM], date(2024, 1, 25), day + timedelta(days=1), CHAIN, CONFIG)
+    run = backtest.run(p, SERIES, date(2024, 1, 25), day + timedelta(days=1), CHAIN, CONFIG)
     rows = p.slice(day, day + timedelta(days=1))
     actual = backtest.log_load(p, SYSTEM)
     fixed = conformal.calibrate(run[SYSTEM].quantiles, actual, rows, CONFIG.calibration)

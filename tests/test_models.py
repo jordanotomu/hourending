@@ -8,7 +8,7 @@ import pandas as pd
 import pytest
 
 from hourending import backtest, clock, conformal, metrics, models, panel
-from hourending.zones import SYSTEM
+from hourending.zones import SYSTEM, ZONES
 
 
 def test_grid_round_trip_across_both_clock_changes() -> None:
@@ -99,3 +99,21 @@ def test_compact_panel_is_identical_after_a_round_trip(
     halves = [panel.build(*world, a, b) for a, b in ((p.days[0], cut), (cut, date(2023, 4, 1)))]
     joined = panel.join(*halves)
     np.testing.assert_array_equal(joined.load["COAST"], p.load["COAST"])
+
+
+def test_system_forecast_is_centred_on_the_sum_of_the_zones() -> None:
+    levels = (0.1, 0.5, 0.9)
+    rng = np.random.default_rng(5)
+
+    def fake(name: str, mw: float) -> backtest.SeriesForecast:
+        middle = np.log(mw) + rng.normal(0, 0.01, (3, 24))
+        return backtest.SeriesForecast(
+            name, middle, np.stack([middle - 0.04, middle, middle + 0.05], axis=-1)
+        )
+
+    results = {z: fake(z, 1000.0 * (i + 1)) for i, z in enumerate(ZONES)}
+    results[SYSTEM] = fake(SYSTEM, 50_000)
+    total = backtest.add_up(results, levels)
+    expected = sum(np.exp(results[z].quantiles[..., 1]) for z in ZONES)
+    np.testing.assert_allclose(np.exp(total.quantiles[..., 1]), expected)
+    np.testing.assert_allclose(total.quantiles[..., 2] - total.quantiles[..., 1], 0.05)

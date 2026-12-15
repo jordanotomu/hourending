@@ -18,6 +18,7 @@ from joblib import Parallel, delayed
 from hourending import guard, models
 from hourending.models import QUANTILES, Config
 from hourending.panel import Panel, from_grid, lag
+from hourending.zones import SYSTEM, ZONES
 
 
 @dataclass(frozen=True)
@@ -144,7 +145,31 @@ def fit_folds(
     out = {s: np.full((len(panel.days), 24, len(quantiles)), np.nan) for s in names}
     for (s, fold, q), values in zip(keys, fitted, strict=True):
         out[s][fold.rows, :, q] = values
-    return {s: SeriesForecast(s, stages[s].base + stages[s].level, in_order(out[s])) for s in names}
+    results = {
+        s: SeriesForecast(s, stages[s].base + stages[s].level, in_order(out[s])) for s in names
+    }
+    if SYSTEM in results and set(ZONES) <= set(results):
+        results[SYSTEM] = add_up(results, quantiles)
+    return results
+
+
+def add_up(results: dict[str, SeriesForecast], quantiles: tuple[float, ...]) -> SeriesForecast:
+    """The system forecast, centred on the sum of the zones.
+
+    Dallas can be freezing while Houston is mild, and one average temperature cannot say so, which
+    is why the zones' sum beats a model of the total. Quantiles do not add, though: zone errors
+    partly cancel. So the centre comes from the zones and the shape of the band around it from the
+    model fitted to the total. Calibration then works on the combination.
+    """
+    direct = results[SYSTEM]
+    middle = quantiles.index(0.5)
+    centre = np.log(np.sum([np.exp(results[z].quantiles[..., middle]) for z in ZONES], axis=0))
+    spread = direct.quantiles - direct.quantiles[..., middle : middle + 1]
+    return SeriesForecast(
+        SYSTEM,
+        np.log(np.sum([np.exp(results[z].regression) for z in ZONES], axis=0)),
+        centre[..., None] + spread,
+    )
 
 
 def run(

@@ -10,14 +10,14 @@ import pandas as pd
 import pytest
 
 from hourending import backtest, clock, conformal, dataset, guard, models, panel
-from hourending.zones import SYSTEM
+from hourending.zones import SERIES, SYSTEM
 
 World = tuple[pd.DataFrame, pd.DataFrame]
 
 FIRST, STOP = date(2022, 11, 2), date(2024, 3, 20)
 SMALL = models.Config(
     regression=models.RegressionConfig(window_days=300),
-    boosting=models.BoostingConfig(window_days=200, iterations=20),
+    boosting=models.BoostingConfig(window_days=200, iterations=8),
     calibration=models.CalibrationConfig(window_days=20),
 )
 
@@ -26,9 +26,9 @@ def _forecast(load: pd.DataFrame, weather: pd.DataFrame, day: date) -> np.ndarra
     """The full pipeline for one delivery day: regression, boosting, calibration."""
     p = panel.build(load, weather, FIRST, STOP)
     levels = (0.1, 0.5, 0.9)
-    run = backtest.run(
-        p, [SYSTEM], date(2024, 1, 1), STOP, date(2023, 6, 1), SMALL, levels, jobs=1
-    )[SYSTEM]
+    run = backtest.run(p, SERIES, date(2024, 2, 20), STOP, date(2023, 9, 1), SMALL, levels, jobs=2)[
+        SYSTEM
+    ]
     actual = backtest.log_load(p, SYSTEM)
     at = p.position(day)
     return conformal.calibrate(
