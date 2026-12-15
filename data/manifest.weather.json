@@ -1,0 +1,3040 @@
+{
+ "files": {
+  "mos/GFS/KABI_2013.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KABI&model=GFS&sts=2013-01-01T00%3A00Z&ets=2014-01-01T00%3A00Z&format=csv",
+   "sha256": "18fe482a3dec717a9cd682f248390d5abb04236f5c635ec7fc7a68efed0aa144",
+   "bytes": 389056,
+   "retrieved_at": "2026-12-15T23:05:54Z"
+  },
+  "mos/GFS/KABI_2014.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KABI&model=GFS&sts=2014-01-01T00%3A00Z&ets=2015-01-01T00%3A00Z&format=csv",
+   "sha256": "38b626b97ee85cdc4e9ec71d80b8ae1e05976f62552ff83df461475370ada44f",
+   "bytes": 388059,
+   "retrieved_at": "2026-12-15T23:06:00Z"
+  },
+  "mos/GFS/KABI_2015.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KABI&model=GFS&sts=2015-01-01T00%3A00Z&ets=2016-01-01T00%3A00Z&format=csv",
+   "sha256": "15f75e231979a5c7954e19b87241ac77fd24deaaed275c0072e3c161e0a84da8",
+   "bytes": 399205,
+   "retrieved_at": "2026-12-15T23:06:07Z"
+  },
+  "mos/GFS/KABI_2016.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KABI&model=GFS&sts=2016-01-01T00%3A00Z&ets=2017-01-01T00%3A00Z&format=csv",
+   "sha256": "4bbe9cc2a77546353f540fc3c02274aba6d926b28e1cb9055708ef429dc35fc6",
+   "bytes": 393923,
+   "retrieved_at": "2026-12-15T23:06:14Z"
+  },
+  "mos/GFS/KABI_2017.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KABI&model=GFS&sts=2017-01-01T00%3A00Z&ets=2018-01-01T00%3A00Z&format=csv",
+   "sha256": "0b9f3b0f3eb4205a2dd5880a43975e2b28db1ce9f11c4ad869232ff301a78032",
+   "bytes": 386133,
+   "retrieved_at": "2026-12-15T23:06:21Z"
+  },
+  "mos/GFS/KABI_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KABI&model=GFS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "24ef0fc45b0d68d32813eb455be3b9b2c5a4ff9fa9be80f444809fb64118d599",
+   "bytes": 391478,
+   "retrieved_at": "2026-12-15T23:06:28Z"
+  },
+  "mos/GFS/KABI_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KABI&model=GFS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "3fc917bc6b9fec70d7ea236a66943f7aec750d2a1f54c10ffa3e5ce75260a6ea",
+   "bytes": 389629,
+   "retrieved_at": "2026-12-15T23:06:35Z"
+  },
+  "mos/GFS/KABI_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KABI&model=GFS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "17b6a160a85d1476ff1589cbcdf0bdaa4fd6064df6fbbdb83063800a07480f0d",
+   "bytes": 384974,
+   "retrieved_at": "2026-12-15T23:06:41Z"
+  },
+  "mos/GFS/KABI_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KABI&model=GFS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "4663fbb3c29a65a1bda05056e2f13b7ac2e8e68feca4d310f7e705bd54b7602f",
+   "bytes": 382842,
+   "retrieved_at": "2026-12-15T23:06:48Z"
+  },
+  "mos/GFS/KABI_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KABI&model=GFS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "50dd35c0e64c51c5f3a3875ccc3ac11f660701af538b5dcc896562e98b26d7bf",
+   "bytes": 382497,
+   "retrieved_at": "2026-12-15T23:06:54Z"
+  },
+  "mos/GFS/KABI_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KABI&model=GFS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "5abcb28322c22575b6ee5cf16a3c35d0c8ae7731a676b792f154eba4ca69fae3",
+   "bytes": 386715,
+   "retrieved_at": "2026-12-15T23:07:01Z"
+  },
+  "mos/GFS/KABI_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KABI&model=GFS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "dc14cc853bcdb9077569d4e60f1f4d19828d4d41a50869c154e47969eac7e598",
+   "bytes": 380288,
+   "retrieved_at": "2026-12-15T23:07:08Z"
+  },
+  "mos/GFS/KABI_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KABI&model=GFS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "48477eee28ba004cf5f8a6356a6cd07e954e49e9aec759379325555ad5136990",
+   "bytes": 378301,
+   "retrieved_at": "2026-12-15T23:07:14Z"
+  },
+  "mos/GFS/KABI_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KABI&model=GFS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "60b667ca6d8f25d693519b174bbe60d787dec93054ac69f8fc1d19285d2f8dad",
+   "bytes": 343809,
+   "retrieved_at": "2026-12-15T23:07:20Z"
+  },
+  "mos/GFS/KACT_2013.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KACT&model=GFS&sts=2013-01-01T00%3A00Z&ets=2014-01-01T00%3A00Z&format=csv",
+   "sha256": "3ec7ed254c5d3f14852325a2de71b6de20cdc1a64635ab70277f92b1369379f5",
+   "bytes": 383884,
+   "retrieved_at": "2026-12-15T22:52:53Z"
+  },
+  "mos/GFS/KACT_2014.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KACT&model=GFS&sts=2014-01-01T00%3A00Z&ets=2015-01-01T00%3A00Z&format=csv",
+   "sha256": "1d2556234391afd0c22a365f380fa4cdacb33e6035104863f9b980f27f654c58",
+   "bytes": 385051,
+   "retrieved_at": "2026-12-15T22:52:59Z"
+  },
+  "mos/GFS/KACT_2015.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KACT&model=GFS&sts=2015-01-01T00%3A00Z&ets=2016-01-01T00%3A00Z&format=csv",
+   "sha256": "ef0144f12ab57a815de5d9a9e96b301c9985a99f8608f34fae644c9244ce2011",
+   "bytes": 387935,
+   "retrieved_at": "2026-12-15T22:53:06Z"
+  },
+  "mos/GFS/KACT_2016.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KACT&model=GFS&sts=2016-01-01T00%3A00Z&ets=2017-01-01T00%3A00Z&format=csv",
+   "sha256": "b6bfb8410ef14a2925ff2ea6a0490cea2a720f2933c0c78587f70c6e2f92f99a",
+   "bytes": 385099,
+   "retrieved_at": "2026-12-15T22:53:12Z"
+  },
+  "mos/GFS/KACT_2017.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KACT&model=GFS&sts=2017-01-01T00%3A00Z&ets=2018-01-01T00%3A00Z&format=csv",
+   "sha256": "ffd02201c05dd1673aca13f268b7eb86e423b5bc3b8957578584493d05b6872d",
+   "bytes": 377361,
+   "retrieved_at": "2026-12-15T22:53:19Z"
+  },
+  "mos/GFS/KACT_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KACT&model=GFS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "0e505b43024c3f9103f2c73efaa0974644f22d85a8afb1d74f6734ab4720e85c",
+   "bytes": 383258,
+   "retrieved_at": "2026-12-15T22:53:25Z"
+  },
+  "mos/GFS/KACT_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KACT&model=GFS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "9b5ede2a342a11c0f3e509451828bba199dcfdfe2f6903eb57bf3e49d8cbb1f8",
+   "bytes": 378507,
+   "retrieved_at": "2026-12-15T22:53:31Z"
+  },
+  "mos/GFS/KACT_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KACT&model=GFS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "dba94d87088277988d970d1fa979cc57fa1ccd22546f402fbe4e07303ee61214",
+   "bytes": 377467,
+   "retrieved_at": "2026-12-15T22:53:38Z"
+  },
+  "mos/GFS/KACT_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KACT&model=GFS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "99898f336434d98ae57bfae6b245e10b375f8760c0eca933c9d8118375e5bb2d",
+   "bytes": 374848,
+   "retrieved_at": "2026-12-15T22:53:44Z"
+  },
+  "mos/GFS/KACT_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KACT&model=GFS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "f5fc0139b886d2adfb91d9554ddbb727b841fee1db3c2cdbdca5bed9f5c4a728",
+   "bytes": 372564,
+   "retrieved_at": "2026-12-15T22:53:51Z"
+  },
+  "mos/GFS/KACT_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KACT&model=GFS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "beebc17970cc67e11966e828152d99af0d128f2669ca29b4ee7e2eedb0270384",
+   "bytes": 373961,
+   "retrieved_at": "2026-12-15T22:53:57Z"
+  },
+  "mos/GFS/KACT_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KACT&model=GFS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "c9e5048ba3daf7ab1da3f4cdf37e4d8323ea4f28e47b9a7429644d7a14e90911",
+   "bytes": 372086,
+   "retrieved_at": "2026-12-15T22:54:03Z"
+  },
+  "mos/GFS/KACT_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KACT&model=GFS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "04677d8f628c36c0ed3c067e557527d5c50f00d0768941383d1617ac08e46035",
+   "bytes": 368943,
+   "retrieved_at": "2026-12-15T22:54:10Z"
+  },
+  "mos/GFS/KACT_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KACT&model=GFS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "8309a97976b5741c85cd4e06a614d32ca4ab6d1d9342bc76d074e42e8c83202a",
+   "bytes": 331882,
+   "retrieved_at": "2026-12-15T22:54:16Z"
+  },
+  "mos/GFS/KAUS_2013.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KAUS&model=GFS&sts=2013-01-01T00%3A00Z&ets=2014-01-01T00%3A00Z&format=csv",
+   "sha256": "be44012fe6eb54755c079295e6f0b79a92fb0a05b56cc77abce9fa79b9e0b4de",
+   "bytes": 381360,
+   "retrieved_at": "2026-12-15T23:02:36Z"
+  },
+  "mos/GFS/KAUS_2014.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KAUS&model=GFS&sts=2014-01-01T00%3A00Z&ets=2015-01-01T00%3A00Z&format=csv",
+   "sha256": "47e0a9544bc1bd89f7d01cc70d61da70e143202d13334f16509d58a9181c6cc5",
+   "bytes": 381870,
+   "retrieved_at": "2026-12-15T23:02:41Z"
+  },
+  "mos/GFS/KAUS_2015.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KAUS&model=GFS&sts=2015-01-01T00%3A00Z&ets=2016-01-01T00%3A00Z&format=csv",
+   "sha256": "0ea737b6f7be367df9595ecdcc892861a27c2c235c8436f8e376b43f68cffae0",
+   "bytes": 382473,
+   "retrieved_at": "2026-12-15T23:02:48Z"
+  },
+  "mos/GFS/KAUS_2016.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KAUS&model=GFS&sts=2016-01-01T00%3A00Z&ets=2017-01-01T00%3A00Z&format=csv",
+   "sha256": "1c49c4957b580dfaf460b766dc1299087ed467f931956044f92e1038df1a3445",
+   "bytes": 380687,
+   "retrieved_at": "2026-12-15T23:02:56Z"
+  },
+  "mos/GFS/KAUS_2017.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KAUS&model=GFS&sts=2017-01-01T00%3A00Z&ets=2018-01-01T00%3A00Z&format=csv",
+   "sha256": "90bfb1402e0dabc1825390a123cf3d666235de6368527a024eb55e986a0eccfe",
+   "bytes": 370534,
+   "retrieved_at": "2026-12-15T23:03:16Z"
+  },
+  "mos/GFS/KAUS_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KAUS&model=GFS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "6799fe175213838f8a8b793eaa29f62b86113f9adaba8b6093a8318f26228072",
+   "bytes": 374722,
+   "retrieved_at": "2026-12-15T23:03:25Z"
+  },
+  "mos/GFS/KAUS_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KAUS&model=GFS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "6730a93ed29de092335b51496c3fffd4093c780a56bf2d47532c7d48472cc728",
+   "bytes": 371988,
+   "retrieved_at": "2026-12-15T23:03:39Z"
+  },
+  "mos/GFS/KAUS_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KAUS&model=GFS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "d0bdb0e7aa98b27abd2e2b4936a45c52cf645e048a03e942a90925cd70483355",
+   "bytes": 368904,
+   "retrieved_at": "2026-12-15T23:03:45Z"
+  },
+  "mos/GFS/KAUS_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KAUS&model=GFS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "d7f10d495f1c593e9dc095b6eaceca09ef2c951a76a49985ce03fea7bef4eabf",
+   "bytes": 369556,
+   "retrieved_at": "2026-12-15T23:03:50Z"
+  },
+  "mos/GFS/KAUS_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KAUS&model=GFS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "0cba7caa2f034ec12c0f726dc798d1d435be6a2b044e15f7f6d13528f6f1b494",
+   "bytes": 363412,
+   "retrieved_at": "2026-12-15T23:03:56Z"
+  },
+  "mos/GFS/KAUS_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KAUS&model=GFS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "851777b09a7a6fd747532afe874f4033826d0edde2f9183018a1dcc9ce83281d",
+   "bytes": 366049,
+   "retrieved_at": "2026-12-15T23:04:02Z"
+  },
+  "mos/GFS/KAUS_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KAUS&model=GFS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "60b258c329a2b30fc4f770b91d27688a37d7c32e8c0fff42534af2f647c08314",
+   "bytes": 366848,
+   "retrieved_at": "2026-12-15T23:04:08Z"
+  },
+  "mos/GFS/KAUS_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KAUS&model=GFS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "be8c5d374bb1cb8fb6e8946e990ad7e225bfbf5a444bc992c6362aaf91579d7c",
+   "bytes": 362618,
+   "retrieved_at": "2026-12-15T23:04:13Z"
+  },
+  "mos/GFS/KAUS_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KAUS&model=GFS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "4f107d97378f5a665791ed4c8a076fa8d85a5b411572987136f8e841061f65a7",
+   "bytes": 326476,
+   "retrieved_at": "2026-12-15T23:04:19Z"
+  },
+  "mos/GFS/KBRO_2013.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KBRO&model=GFS&sts=2013-01-01T00%3A00Z&ets=2014-01-01T00%3A00Z&format=csv",
+   "sha256": "de9a84fc2f57690a62a595a37889a850e89d4db5e9e80152249b6957de541fb5",
+   "bytes": 358335,
+   "retrieved_at": "2026-12-15T23:00:18Z"
+  },
+  "mos/GFS/KBRO_2014.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KBRO&model=GFS&sts=2014-01-01T00%3A00Z&ets=2015-01-01T00%3A00Z&format=csv",
+   "sha256": "97e42fff17081246733cfc97cc7596304350810661650b12da6527edac1092ed",
+   "bytes": 358228,
+   "retrieved_at": "2026-12-15T23:00:25Z"
+  },
+  "mos/GFS/KBRO_2015.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KBRO&model=GFS&sts=2015-01-01T00%3A00Z&ets=2016-01-01T00%3A00Z&format=csv",
+   "sha256": "d52f166ca2c095f230b74d406d03eeee557530aedfc71735eba4a4082f026936",
+   "bytes": 356713,
+   "retrieved_at": "2026-12-15T23:00:31Z"
+  },
+  "mos/GFS/KBRO_2016.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KBRO&model=GFS&sts=2016-01-01T00%3A00Z&ets=2017-01-01T00%3A00Z&format=csv",
+   "sha256": "f31537c39f91720fee0b626edda8916b43f44881d89efbe17ee0866ebff571c1",
+   "bytes": 359713,
+   "retrieved_at": "2026-12-15T23:00:37Z"
+  },
+  "mos/GFS/KBRO_2017.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KBRO&model=GFS&sts=2017-01-01T00%3A00Z&ets=2018-01-01T00%3A00Z&format=csv",
+   "sha256": "a2e0bea1925bbcc036f234d9c92abcaa364dbb7c9951f72a782fed9e2a9ad0de",
+   "bytes": 355627,
+   "retrieved_at": "2026-12-15T23:00:43Z"
+  },
+  "mos/GFS/KBRO_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KBRO&model=GFS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "6ee357c0a4f4271e0eb30905cc56f3b03ce7e14f70c3edc7e2d0f29aaaf9c660",
+   "bytes": 355500,
+   "retrieved_at": "2026-12-15T23:00:50Z"
+  },
+  "mos/GFS/KBRO_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KBRO&model=GFS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "6efbba31f3f1b732b03bb435d25ca05bd9a4e33f2589f37692eed57fa1c8c86c",
+   "bytes": 349785,
+   "retrieved_at": "2026-12-15T23:00:56Z"
+  },
+  "mos/GFS/KBRO_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KBRO&model=GFS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "e6bb3cbd775ad1d718911c448e4bf4264e0ae660127e9442ea819efba615e672",
+   "bytes": 346942,
+   "retrieved_at": "2026-12-15T23:01:01Z"
+  },
+  "mos/GFS/KBRO_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KBRO&model=GFS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "a08a4978feeddf608f4143776c030e7e79c8ddf48606bb7ab0f1ceca45e3270b",
+   "bytes": 351348,
+   "retrieved_at": "2026-12-15T23:01:07Z"
+  },
+  "mos/GFS/KBRO_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KBRO&model=GFS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "2b24371430362370a26eaebb47b001c76984268f49de5440a789c835d61d733c",
+   "bytes": 347051,
+   "retrieved_at": "2026-12-15T23:01:18Z"
+  },
+  "mos/GFS/KBRO_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KBRO&model=GFS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "c94a753e3fda58fb1113bc6c4c1fe46849adac1b9b552afc9ad92bb8f832ec3d",
+   "bytes": 346243,
+   "retrieved_at": "2026-12-15T23:01:30Z"
+  },
+  "mos/GFS/KBRO_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KBRO&model=GFS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "f1690b39cfa38ec26b5d9a0d9604c79d8b6b7c8d73227cc904b899b7cda8cc8a",
+   "bytes": 353531,
+   "retrieved_at": "2026-12-15T23:02:17Z"
+  },
+  "mos/GFS/KBRO_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KBRO&model=GFS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "3aa320a3afaede7794f0e18b6e8b87037f4a64879cf6148ceb55649d0d71d035",
+   "bytes": 340382,
+   "retrieved_at": "2026-12-15T23:02:23Z"
+  },
+  "mos/GFS/KBRO_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KBRO&model=GFS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "1e0c2fd2eafc982eb5536ee808a4e514d17a7a7ddfab974d8ef8fcbd3420ecde",
+   "bytes": 307988,
+   "retrieved_at": "2026-12-15T23:02:29Z"
+  },
+  "mos/GFS/KCRP_2013.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KCRP&model=GFS&sts=2013-01-01T00%3A00Z&ets=2014-01-01T00%3A00Z&format=csv",
+   "sha256": "da6366ae444a32ace92ba210c89033ec3305fba315ad6e18dfdff656de93f1d7",
+   "bytes": 367598,
+   "retrieved_at": "2026-12-15T22:55:53Z"
+  },
+  "mos/GFS/KCRP_2014.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KCRP&model=GFS&sts=2014-01-01T00%3A00Z&ets=2015-01-01T00%3A00Z&format=csv",
+   "sha256": "e85b547110d07e342354f0a351f27ee2bd563e8de046123657bc72a0b6045081",
+   "bytes": 370233,
+   "retrieved_at": "2026-12-15T22:56:00Z"
+  },
+  "mos/GFS/KCRP_2015.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KCRP&model=GFS&sts=2015-01-01T00%3A00Z&ets=2016-01-01T00%3A00Z&format=csv",
+   "sha256": "d3be8ebcf782e6f3d99624ff4b3d36448bac3b35476f69f0dd317d961643db59",
+   "bytes": 369169,
+   "retrieved_at": "2026-12-15T22:56:14Z"
+  },
+  "mos/GFS/KCRP_2016.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KCRP&model=GFS&sts=2016-01-01T00%3A00Z&ets=2017-01-01T00%3A00Z&format=csv",
+   "sha256": "36900c187921634a65ebcd4c6a588f0eba72cbc7da413ba1c66665591daa7c8c",
+   "bytes": 373586,
+   "retrieved_at": "2026-12-15T22:56:20Z"
+  },
+  "mos/GFS/KCRP_2017.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KCRP&model=GFS&sts=2017-01-01T00%3A00Z&ets=2018-01-01T00%3A00Z&format=csv",
+   "sha256": "c1ce8d94df11fb741643058e47f28ad635b11326691a5356bfb984ae0ab931a5",
+   "bytes": 366669,
+   "retrieved_at": "2026-12-15T22:56:26Z"
+  },
+  "mos/GFS/KCRP_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KCRP&model=GFS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "baa08a8fe8d40cf20e1a6ee724cc0691c5d2f62969fdfb5acf751e5e033a809c",
+   "bytes": 367075,
+   "retrieved_at": "2026-12-15T22:56:34Z"
+  },
+  "mos/GFS/KCRP_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KCRP&model=GFS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "60e4c2f07c2a3d4b66ec5d43a9d6bed65e15b342c011c2ad7923ec222ad9eb60",
+   "bytes": 363988,
+   "retrieved_at": "2026-12-15T22:56:40Z"
+  },
+  "mos/GFS/KCRP_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KCRP&model=GFS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "d0980d2eb0760c40fbabd314434d89d0a24bdd602a210cdc03e220df61245301",
+   "bytes": 361413,
+   "retrieved_at": "2026-12-15T22:56:46Z"
+  },
+  "mos/GFS/KCRP_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KCRP&model=GFS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "8e22f338d9701eef8a854c17379e23106587eb896d03eb861b9b3adb67ee0ed8",
+   "bytes": 362288,
+   "retrieved_at": "2026-12-15T22:56:52Z"
+  },
+  "mos/GFS/KCRP_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KCRP&model=GFS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "1a42d463564a632768d9f91de896abbff69b9522ad8432f3efb82d6eb63ce4f0",
+   "bytes": 356790,
+   "retrieved_at": "2026-12-15T22:56:57Z"
+  },
+  "mos/GFS/KCRP_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KCRP&model=GFS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "64929100899a1577ad6563c05b703bbe6a881ef7ef7c904a2ebbc5ad9e2ae8f8",
+   "bytes": 355109,
+   "retrieved_at": "2026-12-15T22:57:03Z"
+  },
+  "mos/GFS/KCRP_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KCRP&model=GFS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "43d524fca88326bbf53f8c441844f16f960784b0246910ca173a7e4927088515",
+   "bytes": 357981,
+   "retrieved_at": "2026-12-15T22:57:09Z"
+  },
+  "mos/GFS/KCRP_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KCRP&model=GFS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "c0e486833cdadeb3b8bcda5b938a70357649b7de87967077047c1033b3487925",
+   "bytes": 347689,
+   "retrieved_at": "2026-12-15T22:57:15Z"
+  },
+  "mos/GFS/KCRP_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KCRP&model=GFS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "dafc926334b34bc7866dc25e7bb7a29444bfb42e343d6b9c5d93951aa451034c",
+   "bytes": 315055,
+   "retrieved_at": "2026-12-15T22:57:21Z"
+  },
+  "mos/GFS/KDFW_2013.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KDFW&model=GFS&sts=2013-01-01T00%3A00Z&ets=2014-01-01T00%3A00Z&format=csv",
+   "sha256": "266925a131631d87ac2e45450934420993a1ddef7581b8965edb88f104f819c7",
+   "bytes": 390341,
+   "retrieved_at": "2026-12-15T22:51:26Z"
+  },
+  "mos/GFS/KDFW_2014.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KDFW&model=GFS&sts=2014-01-01T00%3A00Z&ets=2015-01-01T00%3A00Z&format=csv",
+   "sha256": "9a499bf766c8c9fd51fef57665815dc2320a863c36e57e91de34a13e465866ab",
+   "bytes": 390765,
+   "retrieved_at": "2026-12-15T22:51:32Z"
+  },
+  "mos/GFS/KDFW_2015.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KDFW&model=GFS&sts=2015-01-01T00%3A00Z&ets=2016-01-01T00%3A00Z&format=csv",
+   "sha256": "6fcc3979dfaae03cb676caa9c221659a45e14d5de573ab9e7ff43fd3b866a9a6",
+   "bytes": 394997,
+   "retrieved_at": "2026-12-15T22:51:39Z"
+  },
+  "mos/GFS/KDFW_2016.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KDFW&model=GFS&sts=2016-01-01T00%3A00Z&ets=2017-01-01T00%3A00Z&format=csv",
+   "sha256": "bc666a5d4ae68897771c4e9967ea203e09065e6fb69655969552f2853f87ebe3",
+   "bytes": 388757,
+   "retrieved_at": "2026-12-15T22:51:45Z"
+  },
+  "mos/GFS/KDFW_2017.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KDFW&model=GFS&sts=2017-01-01T00%3A00Z&ets=2018-01-01T00%3A00Z&format=csv",
+   "sha256": "8dd7db4c8871b1c39b486dc0a0dcfff20d56e30a8896d48e79a56a59f00ee8de",
+   "bytes": 381503,
+   "retrieved_at": "2026-12-15T22:51:51Z"
+  },
+  "mos/GFS/KDFW_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KDFW&model=GFS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "d6dfb282620140b7142c01b2250e26c226edd8f894c55c0213e93f68652de5fd",
+   "bytes": 389197,
+   "retrieved_at": "2026-12-15T22:51:57Z"
+  },
+  "mos/GFS/KDFW_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KDFW&model=GFS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "a0c6db998f8f22298a0abb86a59673c16509774730b90ae733f077a643755523",
+   "bytes": 384343,
+   "retrieved_at": "2026-12-15T22:52:03Z"
+  },
+  "mos/GFS/KDFW_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KDFW&model=GFS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "6d8ec6b586c1b9577240094e904ac0367b197c3e8aa355e277a508689a5eb3de",
+   "bytes": 383776,
+   "retrieved_at": "2026-12-15T22:52:09Z"
+  },
+  "mos/GFS/KDFW_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KDFW&model=GFS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "650c2e51db0dcb19525f0c3542bf6eab68299d14de2e88223e0b16524ff85543",
+   "bytes": 377895,
+   "retrieved_at": "2026-12-15T22:52:16Z"
+  },
+  "mos/GFS/KDFW_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KDFW&model=GFS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "b2d11217d9317c9b3b5839a6e8f722376d4eb2a9be30bd02d1372f6d90761519",
+   "bytes": 378754,
+   "retrieved_at": "2026-12-15T22:52:22Z"
+  },
+  "mos/GFS/KDFW_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KDFW&model=GFS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "41e62ca789ee7705ab6f3690d11772dbdc67ee7b2f96364ea7e3899b119c13c9",
+   "bytes": 381362,
+   "retrieved_at": "2026-12-15T22:52:28Z"
+  },
+  "mos/GFS/KDFW_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KDFW&model=GFS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "d5040985be89418473a24b7c00ef4cdc71b9392082aac7893470e97486020750",
+   "bytes": 377526,
+   "retrieved_at": "2026-12-15T22:52:34Z"
+  },
+  "mos/GFS/KDFW_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KDFW&model=GFS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "de76965f9390071da839be4df316a35d8bd6662bb7bedd6f3debc1a466526887",
+   "bytes": 374627,
+   "retrieved_at": "2026-12-15T22:52:40Z"
+  },
+  "mos/GFS/KDFW_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KDFW&model=GFS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "937aa49da8bd8f0c4c75b5d77ed34f4517a4a8ff87e9fb978a5ee6cad68b6d31",
+   "bytes": 338343,
+   "retrieved_at": "2026-12-15T22:52:46Z"
+  },
+  "mos/GFS/KGLS_2013.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KGLS&model=GFS&sts=2013-01-01T00%3A00Z&ets=2014-01-01T00%3A00Z&format=csv",
+   "sha256": "7f49811db64dcafe3f598dfd9e16f20e840899017b46d3d5600a50f05f456c53",
+   "bytes": 365974,
+   "retrieved_at": "2026-12-15T22:39:22Z"
+  },
+  "mos/GFS/KGLS_2014.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KGLS&model=GFS&sts=2014-01-01T00%3A00Z&ets=2015-01-01T00%3A00Z&format=csv",
+   "sha256": "863ee23ff82b40a7c8d0e455f3000f8fafec054ca248800be4a2294f2cca57cc",
+   "bytes": 368833,
+   "retrieved_at": "2026-12-15T22:39:28Z"
+  },
+  "mos/GFS/KGLS_2015.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KGLS&model=GFS&sts=2015-01-01T00%3A00Z&ets=2016-01-01T00%3A00Z&format=csv",
+   "sha256": "2ca6727e6f3758479c70078bca32677e69f5256af80910aed6a7bf93ffaf7183",
+   "bytes": 370532,
+   "retrieved_at": "2026-12-15T22:39:34Z"
+  },
+  "mos/GFS/KGLS_2016.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KGLS&model=GFS&sts=2016-01-01T00%3A00Z&ets=2017-01-01T00%3A00Z&format=csv",
+   "sha256": "5d0e79a2381dd05ee2f15bf9ee35a177a66ebc54500f0a3509f93f6076770302",
+   "bytes": 370428,
+   "retrieved_at": "2026-12-15T22:39:40Z"
+  },
+  "mos/GFS/KGLS_2017.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KGLS&model=GFS&sts=2017-01-01T00%3A00Z&ets=2018-01-01T00%3A00Z&format=csv",
+   "sha256": "67f6c731eae5a7012c81c6241b0c83146dc73446d36e71d448e2b285e0b8dbb9",
+   "bytes": 361550,
+   "retrieved_at": "2026-12-15T22:39:46Z"
+  },
+  "mos/GFS/KGLS_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KGLS&model=GFS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "53814536a93e8d2934b2b89bc6871f73b7888fbc748af00636095ae872c6156a",
+   "bytes": 365595,
+   "retrieved_at": "2026-12-15T22:39:52Z"
+  },
+  "mos/GFS/KGLS_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KGLS&model=GFS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "8bb3739c986116a4efd8c19ca6c5783c36085eb131211434546417ee3437c4c2",
+   "bytes": 361372,
+   "retrieved_at": "2026-12-15T22:39:58Z"
+  },
+  "mos/GFS/KGLS_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KGLS&model=GFS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "0239b5b2bb61a9b1f75999278ddde143d1571180c1244dc5808dd305e812b8a7",
+   "bytes": 360052,
+   "retrieved_at": "2026-12-15T22:40:05Z"
+  },
+  "mos/GFS/KGLS_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KGLS&model=GFS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "76673b1f8236cd102d46fe0a97f6d674eb4024c6fcc9b06c6d8510aaf46e59d5",
+   "bytes": 364392,
+   "retrieved_at": "2026-12-15T22:40:11Z"
+  },
+  "mos/GFS/KGLS_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KGLS&model=GFS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "ca9997cd8d933fb914e5ada18ceb8a9bd57a9dfb26324c1ac19be3845a3631af",
+   "bytes": 355754,
+   "retrieved_at": "2026-12-15T22:40:17Z"
+  },
+  "mos/GFS/KGLS_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KGLS&model=GFS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "5b0ed6d4435de0b046336e406360fe0ff5c1767c1dfecd178d0b22285a49c92f",
+   "bytes": 353263,
+   "retrieved_at": "2026-12-15T22:40:24Z"
+  },
+  "mos/GFS/KGLS_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KGLS&model=GFS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "88100255ee8959f34f990416dee7ccc4c26c4f043744f3e4cb871f7ce3f83346",
+   "bytes": 357891,
+   "retrieved_at": "2026-12-15T22:40:30Z"
+  },
+  "mos/GFS/KGLS_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KGLS&model=GFS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "49f6a6b78a948047a0aef4b7be008b120bf80901cbe22036ed9331b4a9b16a51",
+   "bytes": 350229,
+   "retrieved_at": "2026-12-15T22:40:36Z"
+  },
+  "mos/GFS/KGLS_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KGLS&model=GFS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "d960e10ed8b8f7bd87931e1f3e24a62ce84a797fc09afd006596a9f4981c1c75",
+   "bytes": 316435,
+   "retrieved_at": "2026-12-15T22:40:42Z"
+  },
+  "mos/GFS/KHOU_2013.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KHOU&model=GFS&sts=2013-01-01T00%3A00Z&ets=2014-01-01T00%3A00Z&format=csv",
+   "sha256": "04f121e4019e9d008a5946a477a68faf3c98aa2153d91f7fbe5e234495033204",
+   "bytes": 372565,
+   "retrieved_at": "2026-12-15T22:37:56Z"
+  },
+  "mos/GFS/KHOU_2014.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KHOU&model=GFS&sts=2014-01-01T00%3A00Z&ets=2015-01-01T00%3A00Z&format=csv",
+   "sha256": "7b195ec395d2c98c3634feb30d02ef363b6fc37551228733fa7cf90107e0ff22",
+   "bytes": 376426,
+   "retrieved_at": "2026-12-15T22:38:03Z"
+  },
+  "mos/GFS/KHOU_2015.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KHOU&model=GFS&sts=2015-01-01T00%3A00Z&ets=2016-01-01T00%3A00Z&format=csv",
+   "sha256": "021ee33259cbd08d08659962b97b6fb6effc521bbba0df97cf413bc0dc092cf2",
+   "bytes": 380251,
+   "retrieved_at": "2026-12-15T22:38:09Z"
+  },
+  "mos/GFS/KHOU_2016.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KHOU&model=GFS&sts=2016-01-01T00%3A00Z&ets=2017-01-01T00%3A00Z&format=csv",
+   "sha256": "84f8125dea5d6e109fc52483c578475b91e2e850d40a74e21f4c7eec1a651462",
+   "bytes": 379378,
+   "retrieved_at": "2026-12-15T22:38:15Z"
+  },
+  "mos/GFS/KHOU_2017.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KHOU&model=GFS&sts=2017-01-01T00%3A00Z&ets=2018-01-01T00%3A00Z&format=csv",
+   "sha256": "4cb24ae04661631415f7a24f21cca9525c02cf70eb9bef7ee894dcfb02c17f25",
+   "bytes": 371312,
+   "retrieved_at": "2026-12-15T22:38:21Z"
+  },
+  "mos/GFS/KHOU_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KHOU&model=GFS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "f26678f73120ecea657b554afe12e5f6bdc2a2762efc7e14a8560212182a6ce8",
+   "bytes": 376519,
+   "retrieved_at": "2026-12-15T22:38:27Z"
+  },
+  "mos/GFS/KHOU_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KHOU&model=GFS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "cc18174697f2b17b4bc846a190a1de5b075361dcedd6373708b18d8b12b6a929",
+   "bytes": 371713,
+   "retrieved_at": "2026-12-15T22:38:33Z"
+  },
+  "mos/GFS/KHOU_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KHOU&model=GFS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "94f4c9e08f40a07a40763944b39cdb9d17a2624a83335949f87d9290d635b098",
+   "bytes": 370075,
+   "retrieved_at": "2026-12-15T22:38:38Z"
+  },
+  "mos/GFS/KHOU_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KHOU&model=GFS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "3ff0b13e5a213b8fa0fb53bf0f9c4ee723202c47c099e7cb24534bb536f91e19",
+   "bytes": 373301,
+   "retrieved_at": "2026-12-15T22:38:44Z"
+  },
+  "mos/GFS/KHOU_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KHOU&model=GFS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "28e8d5893733a5ce942ce5ddea0f21d8e9fdd2db7286658d93ccf27c28e68b66",
+   "bytes": 364715,
+   "retrieved_at": "2026-12-15T22:38:50Z"
+  },
+  "mos/GFS/KHOU_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KHOU&model=GFS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "322ec91b23a0a36af61dc75f8fc8e311e3a0c6ba3bc78a8ca6c972cf717f1b7b",
+   "bytes": 365897,
+   "retrieved_at": "2026-12-15T22:38:56Z"
+  },
+  "mos/GFS/KHOU_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KHOU&model=GFS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "308dbb647a2410996a72be9070829b13c948535e2056155d15b5132b6c594af4",
+   "bytes": 370242,
+   "retrieved_at": "2026-12-15T22:39:01Z"
+  },
+  "mos/GFS/KHOU_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KHOU&model=GFS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "bff5f3c70b739363147369c19583167f601b64de26b561f9044fd0f909e6e934",
+   "bytes": 363552,
+   "retrieved_at": "2026-12-15T22:39:07Z"
+  },
+  "mos/GFS/KHOU_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KHOU&model=GFS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "08604679bf0311273ade6391032e0d610e70fcda1741cf9fb4083eac16050614",
+   "bytes": 328397,
+   "retrieved_at": "2026-12-15T22:39:13Z"
+  },
+  "mos/GFS/KIAH_2013.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KIAH&model=GFS&sts=2013-01-01T00%3A00Z&ets=2014-01-01T00%3A00Z&format=csv",
+   "sha256": "becbd900f56bfc41ab70f8825f91838ad1539857b754937c954cdd2c81f744c7",
+   "bytes": 375766,
+   "retrieved_at": "2026-12-15T22:36:34Z"
+  },
+  "mos/GFS/KIAH_2014.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KIAH&model=GFS&sts=2014-01-01T00%3A00Z&ets=2015-01-01T00%3A00Z&format=csv",
+   "sha256": "36f1b5305d2393079ea463a2f7d1e4d514092bae121b4d24c834ef5539e1a384",
+   "bytes": 378838,
+   "retrieved_at": "2026-12-15T22:36:39Z"
+  },
+  "mos/GFS/KIAH_2015.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KIAH&model=GFS&sts=2015-01-01T00%3A00Z&ets=2016-01-01T00%3A00Z&format=csv",
+   "sha256": "43d1766f332d64ad1310b5d9ecbb30c2a56975dc0a6c17e4ba851ab1c29d8871",
+   "bytes": 385446,
+   "retrieved_at": "2026-12-15T22:36:45Z"
+  },
+  "mos/GFS/KIAH_2016.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KIAH&model=GFS&sts=2016-01-01T00%3A00Z&ets=2017-01-01T00%3A00Z&format=csv",
+   "sha256": "d307e591b60d47459188b12b15389d24feec7bf51ab3f218b5b27d47d8ea8ca9",
+   "bytes": 384355,
+   "retrieved_at": "2026-12-15T22:36:51Z"
+  },
+  "mos/GFS/KIAH_2017.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KIAH&model=GFS&sts=2017-01-01T00%3A00Z&ets=2018-01-01T00%3A00Z&format=csv",
+   "sha256": "b1fae8e6fe239c5ab484da57bd36270aa0d01b287b7ef6199ccc39b1cfd20ba5",
+   "bytes": 373430,
+   "retrieved_at": "2026-12-15T22:36:57Z"
+  },
+  "mos/GFS/KIAH_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KIAH&model=GFS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "9e992d5ed29864bafc8fa79d7e48b5c3fc8bafc68f4e29e430755c8993517089",
+   "bytes": 379042,
+   "retrieved_at": "2026-12-15T22:37:03Z"
+  },
+  "mos/GFS/KIAH_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KIAH&model=GFS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "e0d715ef843ee890602979845f375d05655b0246869585c9b9ca9bd41f97a9de",
+   "bytes": 374438,
+   "retrieved_at": "2026-12-15T22:37:09Z"
+  },
+  "mos/GFS/KIAH_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KIAH&model=GFS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "f8e9d0d80d159ca7e11eb236aac1c07b1de7d2abb40e5117615f49c9d2493f2b",
+   "bytes": 371735,
+   "retrieved_at": "2026-12-15T22:37:15Z"
+  },
+  "mos/GFS/KIAH_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KIAH&model=GFS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "04a6ced8b380776b9415b60c91981fd0388e1a5fcf02883da28953e6b0cacc23",
+   "bytes": 375392,
+   "retrieved_at": "2026-12-15T22:37:21Z"
+  },
+  "mos/GFS/KIAH_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KIAH&model=GFS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "d9dfec2c8db89d4428e1cdd996741ddcb5497cf941c7d03589cafcb9e46348fe",
+   "bytes": 367831,
+   "retrieved_at": "2026-12-15T22:37:27Z"
+  },
+  "mos/GFS/KIAH_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KIAH&model=GFS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "23b96e840d05a3d9f82eaad4021ed12df4554ae71d983b4354dbf661eb4af7e2",
+   "bytes": 368604,
+   "retrieved_at": "2026-12-15T22:37:33Z"
+  },
+  "mos/GFS/KIAH_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KIAH&model=GFS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "cdc5263ef4a8354571b49753554bcf0de5d50fb50123531e9b8d45e6bef703ad",
+   "bytes": 371408,
+   "retrieved_at": "2026-12-15T22:37:39Z"
+  },
+  "mos/GFS/KIAH_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KIAH&model=GFS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "afa1ef4dfa59c9fb5f29efa1f851f028fd38afa3e007fd8ef0e51220d3772366",
+   "bytes": 366683,
+   "retrieved_at": "2026-12-15T22:37:44Z"
+  },
+  "mos/GFS/KIAH_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KIAH&model=GFS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "ba3befb7b787313356da2f73d3af089eab60d37dfe91ae09ade042be8258d515",
+   "bytes": 330312,
+   "retrieved_at": "2026-12-15T22:37:50Z"
+  },
+  "mos/GFS/KINK_2013.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KINK&model=GFS&sts=2013-01-01T00%3A00Z&ets=2014-01-01T00%3A00Z&format=csv",
+   "sha256": "bb0afdb89a2b75b152b6c425d6f9df0a61afb2003a2af1c1e273ad2f4e682caa",
+   "bytes": 375814,
+   "retrieved_at": "2026-12-15T22:47:00Z"
+  },
+  "mos/GFS/KINK_2014.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KINK&model=GFS&sts=2014-01-01T00%3A00Z&ets=2015-01-01T00%3A00Z&format=csv",
+   "sha256": "88fedaff2bb211a00e0c117a3350f53e114b954c21f636a4dca3e8a5fb1847a9",
+   "bytes": 375994,
+   "retrieved_at": "2026-12-15T22:47:06Z"
+  },
+  "mos/GFS/KINK_2015.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KINK&model=GFS&sts=2015-01-01T00%3A00Z&ets=2016-01-01T00%3A00Z&format=csv",
+   "sha256": "7faddc570ec1ad1bcc3b7c0d6a371aa286d9be1435025f1fa4457d64a509ff83",
+   "bytes": 393106,
+   "retrieved_at": "2026-12-15T22:47:12Z"
+  },
+  "mos/GFS/KINK_2016.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KINK&model=GFS&sts=2016-01-01T00%3A00Z&ets=2017-01-01T00%3A00Z&format=csv",
+   "sha256": "ed41aec2b84aeee56dc6b57d40ec17f2cc9fea3a6ea405c595e6a36ef6d370aa",
+   "bytes": 385195,
+   "retrieved_at": "2026-12-15T22:47:19Z"
+  },
+  "mos/GFS/KINK_2017.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KINK&model=GFS&sts=2017-01-01T00%3A00Z&ets=2018-01-01T00%3A00Z&format=csv",
+   "sha256": "1dbf34347dc4b15ecf1b204fbd1d107e39982a8ff49cc35fb490c6dd980d12c7",
+   "bytes": 377355,
+   "retrieved_at": "2026-12-15T22:47:25Z"
+  },
+  "mos/GFS/KINK_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KINK&model=GFS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "ed4d0c95b2519592249b360d8e613a12cb4d2f813eabb3150b7197ad514e7c06",
+   "bytes": 383726,
+   "retrieved_at": "2026-12-15T22:47:32Z"
+  },
+  "mos/GFS/KINK_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KINK&model=GFS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "7f2804a627fcf9c15cd8c60892695243f95f0c1a5072a111a6f76c882d987d53",
+   "bytes": 384316,
+   "retrieved_at": "2026-12-15T22:47:38Z"
+  },
+  "mos/GFS/KINK_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KINK&model=GFS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "ff545dd8fa29957d563183b0cbdc0afc90f95f8763e39015911eaaa7f6f7df98",
+   "bytes": 370821,
+   "retrieved_at": "2026-12-15T22:47:45Z"
+  },
+  "mos/GFS/KINK_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KINK&model=GFS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "aa3c377bf4c32f0b8f328ce9d874b9df47e5edb31ec4ab00500eb1f1c93706e8",
+   "bytes": 372672,
+   "retrieved_at": "2026-12-15T22:47:51Z"
+  },
+  "mos/GFS/KINK_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KINK&model=GFS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "78ba00d8a0b0ccdf7cc360d9d61c06c3ce3f850e14688f140f7c28a840f5fc8b",
+   "bytes": 373510,
+   "retrieved_at": "2026-12-15T22:47:57Z"
+  },
+  "mos/GFS/KINK_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KINK&model=GFS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "7447d2b97cf53204045422889a4bc6efda0bb1ebddfc47a11b43f02c2fef6381",
+   "bytes": 372969,
+   "retrieved_at": "2026-12-15T22:48:04Z"
+  },
+  "mos/GFS/KINK_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KINK&model=GFS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "cfa484ae1e05d5d9e266485feb4a7134782f19048e988ad171c2a47689a50d23",
+   "bytes": 363039,
+   "retrieved_at": "2026-12-15T22:48:10Z"
+  },
+  "mos/GFS/KINK_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KINK&model=GFS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "4cea3c31e6cd855462898b8a1ad1e4e7347ed6cce59f56a70ef67757a9911a13",
+   "bytes": 368753,
+   "retrieved_at": "2026-12-15T22:48:16Z"
+  },
+  "mos/GFS/KINK_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KINK&model=GFS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "436f362a9c8851fe5081ed7b0f063edb4f75f2fe78bf3daa5caf4ab0ce466bc3",
+   "bytes": 336570,
+   "retrieved_at": "2026-12-15T22:48:22Z"
+  },
+  "mos/GFS/KJCT_2013.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KJCT&model=GFS&sts=2013-01-01T00%3A00Z&ets=2014-01-01T00%3A00Z&format=csv",
+   "sha256": "dc523984497840cc5333bb78d1bca823357295f0cbfe424aacf151ddd0469903",
+   "bytes": 382806,
+   "retrieved_at": "2026-12-15T23:08:58Z"
+  },
+  "mos/GFS/KJCT_2014.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KJCT&model=GFS&sts=2014-01-01T00%3A00Z&ets=2015-01-01T00%3A00Z&format=csv",
+   "sha256": "3cce99d09a4364c11bff45f275ec634a87236e4dbeee59fbbb10e2703733b20a",
+   "bytes": 379665,
+   "retrieved_at": "2026-12-15T23:09:05Z"
+  },
+  "mos/GFS/KJCT_2015.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KJCT&model=GFS&sts=2015-01-01T00%3A00Z&ets=2016-01-01T00%3A00Z&format=csv",
+   "sha256": "763d944ab6a090f6989846a09ef8dd5b9b1172adc9b14f4acc4b817f4642a631",
+   "bytes": 394062,
+   "retrieved_at": "2026-12-15T23:09:11Z"
+  },
+  "mos/GFS/KJCT_2016.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KJCT&model=GFS&sts=2016-01-01T00%3A00Z&ets=2017-01-01T00%3A00Z&format=csv",
+   "sha256": "104be86a2df90af154379eb5aaa9cd7b9b11c9b258dc62ebca80cd9131786f83",
+   "bytes": 392582,
+   "retrieved_at": "2026-12-15T23:09:18Z"
+  },
+  "mos/GFS/KJCT_2017.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KJCT&model=GFS&sts=2017-01-01T00%3A00Z&ets=2018-01-01T00%3A00Z&format=csv",
+   "sha256": "ca1ffb1f078271d48244325f3c461a6cc916bc4abb1ec4c014a25183e36f93aa",
+   "bytes": 383819,
+   "retrieved_at": "2026-12-15T23:10:19Z"
+  },
+  "mos/GFS/KJCT_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KJCT&model=GFS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "72acec9a402861a466cd00fe30a57e113134f9e283cf4312acc81b5512c0a4d7",
+   "bytes": 388386,
+   "retrieved_at": "2026-12-15T23:10:26Z"
+  },
+  "mos/GFS/KJCT_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KJCT&model=GFS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "a23099ec04e671d4c2fd0d24e51c900be6caf55ec3cacbd2d7fdcfaf3e1f9f6c",
+   "bytes": 387314,
+   "retrieved_at": "2026-12-15T23:10:48Z"
+  },
+  "mos/GFS/KJCT_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KJCT&model=GFS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "67117008da8607145f9b0bbe686cb9d69647f16ac5255ca014e8d4f8656340ae",
+   "bytes": 381528,
+   "retrieved_at": "2026-12-15T23:10:54Z"
+  },
+  "mos/GFS/KJCT_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KJCT&model=GFS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "281486abd3399a20bb562a37f4883938df747fe156c9a5fb9b6fcd55efa65673",
+   "bytes": 383476,
+   "retrieved_at": "2026-12-15T23:11:00Z"
+  },
+  "mos/GFS/KJCT_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KJCT&model=GFS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "32e93bf2a6b3f3349da265580375b4c9e2d7e3e7f259e57814e379b9c66d747d",
+   "bytes": 377505,
+   "retrieved_at": "2026-12-15T23:11:07Z"
+  },
+  "mos/GFS/KJCT_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KJCT&model=GFS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "1091daafbb666fd04000d3890cf183bec4c605340bf941c4a0c14e7fd28988dd",
+   "bytes": 383122,
+   "retrieved_at": "2026-12-15T23:11:13Z"
+  },
+  "mos/GFS/KJCT_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KJCT&model=GFS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "3684e5fad3d4d015c9bf5366b89e2f86411914390fc67ac3441751e81d053ef8",
+   "bytes": 381900,
+   "retrieved_at": "2026-12-15T23:11:19Z"
+  },
+  "mos/GFS/KJCT_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KJCT&model=GFS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "1740bdbd36f2f2bdbdf664e306c5ea2922edcbb1c887c8eb958eca840dde6e02",
+   "bytes": 376506,
+   "retrieved_at": "2026-12-15T23:11:25Z"
+  },
+  "mos/GFS/KJCT_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KJCT&model=GFS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "237e1bf826081e71fb629c00636c7405a714616c27798549f0b7909fbc6df19f",
+   "bytes": 341865,
+   "retrieved_at": "2026-12-15T23:11:31Z"
+  },
+  "mos/GFS/KLFK_2013.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLFK&model=GFS&sts=2013-01-01T00%3A00Z&ets=2014-01-01T00%3A00Z&format=csv",
+   "sha256": "c0654bc9efac14edeabdcce9c27cd34f923a1e93f6f17d5301e43d7f923aa960",
+   "bytes": 382973,
+   "retrieved_at": "2026-12-15T22:44:10Z"
+  },
+  "mos/GFS/KLFK_2014.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLFK&model=GFS&sts=2014-01-01T00%3A00Z&ets=2015-01-01T00%3A00Z&format=csv",
+   "sha256": "cb1ed27390cb71fec282749db850f01aa5eae63e92e96a3cfbc84590e0c59ad5",
+   "bytes": 386165,
+   "retrieved_at": "2026-12-15T22:44:16Z"
+  },
+  "mos/GFS/KLFK_2015.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLFK&model=GFS&sts=2015-01-01T00%3A00Z&ets=2016-01-01T00%3A00Z&format=csv",
+   "sha256": "640e936d5b47f8d5f0b9695e4651e4b3eed2fc3b93d91cb7f756db807b5e97d8",
+   "bytes": 389624,
+   "retrieved_at": "2026-12-15T22:44:22Z"
+  },
+  "mos/GFS/KLFK_2016.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLFK&model=GFS&sts=2016-01-01T00%3A00Z&ets=2017-01-01T00%3A00Z&format=csv",
+   "sha256": "c2c78ae02b3e102080859bbea78c46c3df6b04c6268c82d51c4a0cb6f7b8727f",
+   "bytes": 386076,
+   "retrieved_at": "2026-12-15T22:44:29Z"
+  },
+  "mos/GFS/KLFK_2017.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLFK&model=GFS&sts=2017-01-01T00%3A00Z&ets=2018-01-01T00%3A00Z&format=csv",
+   "sha256": "610c30e13b1e5f5895cbcff48dfcc09facd99ca886094762dcbdf15a408cab0e",
+   "bytes": 378962,
+   "retrieved_at": "2026-12-15T22:44:35Z"
+  },
+  "mos/GFS/KLFK_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLFK&model=GFS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "e813cb35181802e74042e7febe642841a96f8d5e834ef9432ce5f4251c1ec46b",
+   "bytes": 386271,
+   "retrieved_at": "2026-12-15T22:44:41Z"
+  },
+  "mos/GFS/KLFK_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLFK&model=GFS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "1d8bd6e92f81403ad540a3375785abd6d40ba9df51a91abf1ab051a872a1f731",
+   "bytes": 379842,
+   "retrieved_at": "2026-12-15T22:44:47Z"
+  },
+  "mos/GFS/KLFK_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLFK&model=GFS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "6a17f808943bafcbe453a440305e1a10901aba8e393109caaac8871fc4081c12",
+   "bytes": 377523,
+   "retrieved_at": "2026-12-15T22:44:53Z"
+  },
+  "mos/GFS/KLFK_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLFK&model=GFS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "ccfe940a08626035b8e164c9e4e990c7d002de37d54ac4e71f388a606c7382d1",
+   "bytes": 379645,
+   "retrieved_at": "2026-12-15T22:44:59Z"
+  },
+  "mos/GFS/KLFK_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLFK&model=GFS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "8ac77d7ad810bad2820f1fe68a33f2eb45300db30ab889003dabfad02f74f26c",
+   "bytes": 374193,
+   "retrieved_at": "2026-12-15T22:45:05Z"
+  },
+  "mos/GFS/KLFK_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLFK&model=GFS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "c3fac31b632f88d1ad56b063738c7e890d0817d6c8a4ee9c7b89da8eea02ad14",
+   "bytes": 373109,
+   "retrieved_at": "2026-12-15T22:45:11Z"
+  },
+  "mos/GFS/KLFK_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLFK&model=GFS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "25af3ffc3eda9f1b2e9d6cec5aa9ebf34fc450f3a2c610329105d9593173ad79",
+   "bytes": 374882,
+   "retrieved_at": "2026-12-15T22:45:17Z"
+  },
+  "mos/GFS/KLFK_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLFK&model=GFS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "f8c5f51f030f19a93dfea26b4e6262eed3c1fe71246391ab3f59c9b2d928fe21",
+   "bytes": 372998,
+   "retrieved_at": "2026-12-15T22:45:23Z"
+  },
+  "mos/GFS/KLFK_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLFK&model=GFS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "d5824b1df2984914d56b1d754710490140f9aed071f757096b26e79d142d417d",
+   "bytes": 334496,
+   "retrieved_at": "2026-12-15T22:45:29Z"
+  },
+  "mos/GFS/KLRD_2013.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLRD&model=GFS&sts=2013-01-01T00%3A00Z&ets=2014-01-01T00%3A00Z&format=csv",
+   "sha256": "ff45f82d95e94c0a46910821678c4bc6c83e8e5f28aac853b7390d549b996b63",
+   "bytes": 356515,
+   "retrieved_at": "2026-12-15T22:58:54Z"
+  },
+  "mos/GFS/KLRD_2014.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLRD&model=GFS&sts=2014-01-01T00%3A00Z&ets=2015-01-01T00%3A00Z&format=csv",
+   "sha256": "0961b4f42216497bee8ffbe0f3cbeefd573f1dbab761bb445a50412b092f095f",
+   "bytes": 357787,
+   "retrieved_at": "2026-12-15T22:59:00Z"
+  },
+  "mos/GFS/KLRD_2015.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLRD&model=GFS&sts=2015-01-01T00%3A00Z&ets=2016-01-01T00%3A00Z&format=csv",
+   "sha256": "c43bb71c1e3ce4bd32728e0577fb2e2ac3279852987a0851e03e6dc840649a1d",
+   "bytes": 360968,
+   "retrieved_at": "2026-12-15T22:59:06Z"
+  },
+  "mos/GFS/KLRD_2016.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLRD&model=GFS&sts=2016-01-01T00%3A00Z&ets=2017-01-01T00%3A00Z&format=csv",
+   "sha256": "8fb61c7b8579fcc23c1cd5c822bc386d4e808a05b5b84d9dda641afbb10f5173",
+   "bytes": 359280,
+   "retrieved_at": "2026-12-15T22:59:12Z"
+  },
+  "mos/GFS/KLRD_2017.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLRD&model=GFS&sts=2017-01-01T00%3A00Z&ets=2018-01-01T00%3A00Z&format=csv",
+   "sha256": "4eba775125d939ab5ebcc5c27353c2af132ac9aaf29e37244da0c91f1aee9f51",
+   "bytes": 349554,
+   "retrieved_at": "2026-12-15T22:59:18Z"
+  },
+  "mos/GFS/KLRD_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLRD&model=GFS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "b89c42256eae65e54f0fee4bb460ca8382d9c407fd6e6231c1e3b807c3279ce8",
+   "bytes": 350950,
+   "retrieved_at": "2026-12-15T22:59:24Z"
+  },
+  "mos/GFS/KLRD_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLRD&model=GFS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "8ca48fcd057b1e7e9fc6d0e4582335e951eb620cf8e86febe6ed33166db1af7d",
+   "bytes": 349529,
+   "retrieved_at": "2026-12-15T22:59:30Z"
+  },
+  "mos/GFS/KLRD_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLRD&model=GFS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "e3a680262974be3ed2def1cb5d719b33fb13306be24f723e1a7db7dfaa1b88cb",
+   "bytes": 344437,
+   "retrieved_at": "2026-12-15T22:59:36Z"
+  },
+  "mos/GFS/KLRD_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLRD&model=GFS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "34d9a4cecc594c49eba902c9d453825f896b6f80085fb968a938a891750e25eb",
+   "bytes": 346778,
+   "retrieved_at": "2026-12-15T22:59:42Z"
+  },
+  "mos/GFS/KLRD_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLRD&model=GFS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "203ceace9764bdfd63f3d1ec39e483c488f76fd0972015be3655002a726d706a",
+   "bytes": 339779,
+   "retrieved_at": "2026-12-15T22:59:48Z"
+  },
+  "mos/GFS/KLRD_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLRD&model=GFS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "48a0f2fff624edf33fdd54f49b1af2f6c182b83418624e49cd238786fa9bc50f",
+   "bytes": 341345,
+   "retrieved_at": "2026-12-15T22:59:54Z"
+  },
+  "mos/GFS/KLRD_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLRD&model=GFS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "ad33093e8fd225ad89a6c82fb0705ec91893d2dabb9fd7803a603bedadc753d6",
+   "bytes": 342943,
+   "retrieved_at": "2026-12-15T23:00:00Z"
+  },
+  "mos/GFS/KLRD_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLRD&model=GFS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "b4d238c29cb127150129d6aa1f46035a16069d8b7bf132cdec877f080acac439",
+   "bytes": 336155,
+   "retrieved_at": "2026-12-15T23:00:06Z"
+  },
+  "mos/GFS/KLRD_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLRD&model=GFS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "5e6df441dc31456be783aacc99a1c40fc8092902fc25a893ebb7c32903c8779e",
+   "bytes": 309668,
+   "retrieved_at": "2026-12-15T23:00:12Z"
+  },
+  "mos/GFS/KMAF_2013.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMAF&model=GFS&sts=2013-01-01T00%3A00Z&ets=2014-01-01T00%3A00Z&format=csv",
+   "sha256": "cdfb7164261f27594d0bb7f2f5a04a3bf9978abd58391fd8f1f599cfd8412a80",
+   "bytes": 383535,
+   "retrieved_at": "2026-12-15T22:45:36Z"
+  },
+  "mos/GFS/KMAF_2014.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMAF&model=GFS&sts=2014-01-01T00%3A00Z&ets=2015-01-01T00%3A00Z&format=csv",
+   "sha256": "922b5fbb9f6613e2f148a6cc3ef8c2db4f4a8da6741151982465a3f39f4ac63e",
+   "bytes": 382898,
+   "retrieved_at": "2026-12-15T22:45:42Z"
+  },
+  "mos/GFS/KMAF_2015.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMAF&model=GFS&sts=2015-01-01T00%3A00Z&ets=2016-01-01T00%3A00Z&format=csv",
+   "sha256": "ffa8453efbaa5a382b801613fe3189978176f88ff1f37cf70b9510f25a0c2a8e",
+   "bytes": 399067,
+   "retrieved_at": "2026-12-15T22:45:49Z"
+  },
+  "mos/GFS/KMAF_2016.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMAF&model=GFS&sts=2016-01-01T00%3A00Z&ets=2017-01-01T00%3A00Z&format=csv",
+   "sha256": "2cf8b238a45625288dab3b2b50195a28858b41a13a411fdfec61014cf5ea5053",
+   "bytes": 392753,
+   "retrieved_at": "2026-12-15T22:45:54Z"
+  },
+  "mos/GFS/KMAF_2017.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMAF&model=GFS&sts=2017-01-01T00%3A00Z&ets=2018-01-01T00%3A00Z&format=csv",
+   "sha256": "9dcd0e9ea0d6691b5310ad4ea50e239fab763de4cb4d9d0673f06ad3ac4eed5c",
+   "bytes": 383578,
+   "retrieved_at": "2026-12-15T22:46:01Z"
+  },
+  "mos/GFS/KMAF_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMAF&model=GFS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "57499794c6335b3b47c909f7c5a78d07d0491150ad3650fee34957c28c26d36e",
+   "bytes": 390785,
+   "retrieved_at": "2026-12-15T22:46:07Z"
+  },
+  "mos/GFS/KMAF_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMAF&model=GFS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "6f60ed55017da94e7095fcace15182eed211ef8f4a1c488f6373b3d77c23b222",
+   "bytes": 390048,
+   "retrieved_at": "2026-12-15T22:46:13Z"
+  },
+  "mos/GFS/KMAF_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMAF&model=GFS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "57ac6a4e5c6f0a583b5659ca81d0c2af5c75dbca88c95b280f22e785c554a11b",
+   "bytes": 380111,
+   "retrieved_at": "2026-12-15T22:46:18Z"
+  },
+  "mos/GFS/KMAF_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMAF&model=GFS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "9acc65d2326f9bce2fac39316078444bf14f899e775fc421549fb2303f1ce5a7",
+   "bytes": 380498,
+   "retrieved_at": "2026-12-15T22:46:24Z"
+  },
+  "mos/GFS/KMAF_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMAF&model=GFS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "df2be625d8b8268ee43f8ddf46e30651b9a6e7ca6aa296e0e12842d1cbb90d6f",
+   "bytes": 379930,
+   "retrieved_at": "2026-12-15T22:46:30Z"
+  },
+  "mos/GFS/KMAF_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMAF&model=GFS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "8d87524e8dfb574b42aab6da36ea2abdbaa3f53f6d6a0cc4542514761d886ad1",
+   "bytes": 381636,
+   "retrieved_at": "2026-12-15T22:46:36Z"
+  },
+  "mos/GFS/KMAF_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMAF&model=GFS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "3a41ff22e5ccb6f1c8810931578afd7b5df6892ca1e55b74b6132008bf7fda1e",
+   "bytes": 373162,
+   "retrieved_at": "2026-12-15T22:46:42Z"
+  },
+  "mos/GFS/KMAF_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMAF&model=GFS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "bebe959ce3d1099390e64c7489d2a932475aeba5d90b27d36df047b593cbe766",
+   "bytes": 376871,
+   "retrieved_at": "2026-12-15T22:46:48Z"
+  },
+  "mos/GFS/KMAF_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMAF&model=GFS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "4f8ca483a11dbbcddba9b8625cd022e6e26a1c112ae36538c03e4f68f9520fee",
+   "bytes": 343498,
+   "retrieved_at": "2026-12-15T22:46:54Z"
+  },
+  "mos/GFS/KMFE_2013.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMFE&model=GFS&sts=2013-01-01T00%3A00Z&ets=2014-01-01T00%3A00Z&format=csv",
+   "sha256": "caf4d9ca94c1b99b8371fe87a553ab99938a1fd809cae07ec751d6662278191c",
+   "bytes": 352349,
+   "retrieved_at": "2026-12-15T22:57:27Z"
+  },
+  "mos/GFS/KMFE_2014.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMFE&model=GFS&sts=2014-01-01T00%3A00Z&ets=2015-01-01T00%3A00Z&format=csv",
+   "sha256": "ff94fe761c6fbd9db48b343efe506d9ac742419471bd6562263192cf75088e45",
+   "bytes": 353506,
+   "retrieved_at": "2026-12-15T22:57:35Z"
+  },
+  "mos/GFS/KMFE_2015.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMFE&model=GFS&sts=2015-01-01T00%3A00Z&ets=2016-01-01T00%3A00Z&format=csv",
+   "sha256": "6f57b2453ab20b3cfb674b62a26a9ff22357a6e9b67c7f46da98bd5018276c5c",
+   "bytes": 355517,
+   "retrieved_at": "2026-12-15T22:57:41Z"
+  },
+  "mos/GFS/KMFE_2016.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMFE&model=GFS&sts=2016-01-01T00%3A00Z&ets=2017-01-01T00%3A00Z&format=csv",
+   "sha256": "f77bf1f1e3238c812d84bdd625fa87d6df991546e7a856c6d7ef778ce096affb",
+   "bytes": 358524,
+   "retrieved_at": "2026-12-15T22:57:47Z"
+  },
+  "mos/GFS/KMFE_2017.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMFE&model=GFS&sts=2017-01-01T00%3A00Z&ets=2018-01-01T00%3A00Z&format=csv",
+   "sha256": "74cf62d0e84943a7b1901c10b578aecb918e605454aff1d82d9060e5d6371b3b",
+   "bytes": 351728,
+   "retrieved_at": "2026-12-15T22:57:53Z"
+  },
+  "mos/GFS/KMFE_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMFE&model=GFS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "4e561979752f4e5cbddbf3ea4c9f6baef8bac1417305bd81ae0fb7509da51304",
+   "bytes": 353193,
+   "retrieved_at": "2026-12-15T22:57:59Z"
+  },
+  "mos/GFS/KMFE_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMFE&model=GFS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "be47b54aefa798df224e32b098b042450c9b433d18121248695eb60f768d5a40",
+   "bytes": 348283,
+   "retrieved_at": "2026-12-15T22:58:05Z"
+  },
+  "mos/GFS/KMFE_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMFE&model=GFS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "324d24b0a46bebe804d27620cc01ee77c0055fbd51ddfcc980765d612d106568",
+   "bytes": 345485,
+   "retrieved_at": "2026-12-15T22:58:12Z"
+  },
+  "mos/GFS/KMFE_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMFE&model=GFS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "d0010b90fa946eef849bd1d8c9757bbaa6af64fc82faba3570b318f03ccb43f6",
+   "bytes": 348347,
+   "retrieved_at": "2026-12-15T22:58:17Z"
+  },
+  "mos/GFS/KMFE_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMFE&model=GFS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "176253c6222bb6e532a6af9785cb210c525509e46ad34f17a67257669e3c30c2",
+   "bytes": 342595,
+   "retrieved_at": "2026-12-15T22:58:23Z"
+  },
+  "mos/GFS/KMFE_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMFE&model=GFS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "a3a7ff7ef1f6db2a44be3906d55be53d2a9b3ab45bba94d496368c05fe335dc6",
+   "bytes": 343458,
+   "retrieved_at": "2026-12-15T22:58:29Z"
+  },
+  "mos/GFS/KMFE_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMFE&model=GFS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "8cea06a22c7b0975eeef807c8c501e3a9599d2998f86da0d09c764847c08a2a3",
+   "bytes": 347995,
+   "retrieved_at": "2026-12-15T22:58:35Z"
+  },
+  "mos/GFS/KMFE_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMFE&model=GFS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "eac6721cdf80c0033008ab4c215f69c2af32b9ead8c2d20cd042d28400e63d51",
+   "bytes": 337977,
+   "retrieved_at": "2026-12-15T22:58:41Z"
+  },
+  "mos/GFS/KMFE_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMFE&model=GFS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "f736939cb61e55b8067deb88d19ddd2f6f35458a49ce1506f5751019dae65725",
+   "bytes": 306873,
+   "retrieved_at": "2026-12-15T22:58:47Z"
+  },
+  "mos/GFS/KMWL_2013.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMWL&model=GFS&sts=2013-01-01T00%3A00Z&ets=2014-01-01T00%3A00Z&format=csv",
+   "sha256": "b714be4662af9391bd5d83ffb293f2c1b690326edc314e60fe1df1d1ec2bfa63",
+   "bytes": 387002,
+   "retrieved_at": "2026-12-15T22:54:23Z"
+  },
+  "mos/GFS/KMWL_2014.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMWL&model=GFS&sts=2014-01-01T00%3A00Z&ets=2015-01-01T00%3A00Z&format=csv",
+   "sha256": "7aae70e4bb768ad9ce1e0223e600b2cba50d58c8eb67104091bf67e980280b2a",
+   "bytes": 385760,
+   "retrieved_at": "2026-12-15T22:54:29Z"
+  },
+  "mos/GFS/KMWL_2015.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMWL&model=GFS&sts=2015-01-01T00%3A00Z&ets=2016-01-01T00%3A00Z&format=csv",
+   "sha256": "0172438dfbeec34f295f8b2c2769c06f7cc31765ec4095ab9168cf15319d60ba",
+   "bytes": 391331,
+   "retrieved_at": "2026-12-15T22:54:36Z"
+  },
+  "mos/GFS/KMWL_2016.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMWL&model=GFS&sts=2016-01-01T00%3A00Z&ets=2017-01-01T00%3A00Z&format=csv",
+   "sha256": "1f18ee581f6956a355d4ec7cc394bcbd07ec164b440eff844451c9c4ad77ccda",
+   "bytes": 384904,
+   "retrieved_at": "2026-12-15T22:54:42Z"
+  },
+  "mos/GFS/KMWL_2017.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMWL&model=GFS&sts=2017-01-01T00%3A00Z&ets=2018-01-01T00%3A00Z&format=csv",
+   "sha256": "705317c54609c2f445e63a1fbcd03a849729686a906c7d608af68620f062cd3d",
+   "bytes": 376659,
+   "retrieved_at": "2026-12-15T22:54:49Z"
+  },
+  "mos/GFS/KMWL_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMWL&model=GFS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "0fc94f3685826ce555d3fe0cd2a7c05aa5bb48be51da33af6cf4655d98b08287",
+   "bytes": 384228,
+   "retrieved_at": "2026-12-15T22:54:55Z"
+  },
+  "mos/GFS/KMWL_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMWL&model=GFS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "80e151dafd5366a216353414d6d98eddbe7fb58e7b426403120321aa335a15cc",
+   "bytes": 380359,
+   "retrieved_at": "2026-12-15T22:55:02Z"
+  },
+  "mos/GFS/KMWL_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMWL&model=GFS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "f23f3c629a89e6a023d86aab692c4c938048ca67eae19140514f38606597459d",
+   "bytes": 377741,
+   "retrieved_at": "2026-12-15T22:55:08Z"
+  },
+  "mos/GFS/KMWL_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMWL&model=GFS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "57f66ee688a479f8e8d137baf3868bf3f19bee56046402e7373f29de1f436137",
+   "bytes": 372808,
+   "retrieved_at": "2026-12-15T22:55:15Z"
+  },
+  "mos/GFS/KMWL_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMWL&model=GFS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "49219f2265ae16c93edf5a352d94a95a1cfeea208b2d8b2e818a434b123aaaf9",
+   "bytes": 373983,
+   "retrieved_at": "2026-12-15T22:55:21Z"
+  },
+  "mos/GFS/KMWL_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMWL&model=GFS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "2f62152777a34e70cd1d5353fc33e345e462541f4a2271f92e23ce182f745ea3",
+   "bytes": 378096,
+   "retrieved_at": "2026-12-15T22:55:27Z"
+  },
+  "mos/GFS/KMWL_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMWL&model=GFS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "ec43d4b01d93c614584df76da9c435ab6175c32e3d5d51e8736ba0e414a73ed4",
+   "bytes": 373042,
+   "retrieved_at": "2026-12-15T22:55:34Z"
+  },
+  "mos/GFS/KMWL_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMWL&model=GFS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "c11186b624ff59e5b3f5405644b789c5a35323907d98ce871ab6002f91cda9cf",
+   "bytes": 371438,
+   "retrieved_at": "2026-12-15T22:55:41Z"
+  },
+  "mos/GFS/KMWL_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMWL&model=GFS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "d32d630112104cebcec209dc68aeb6113866b327da3b996d2d982efd99508f82",
+   "bytes": 336120,
+   "retrieved_at": "2026-12-15T22:55:47Z"
+  },
+  "mos/GFS/KPRX_2013.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KPRX&model=GFS&sts=2013-01-01T00%3A00Z&ets=2014-01-01T00%3A00Z&format=csv",
+   "sha256": "ba14881f42eafba0ce144411fa8f3401e31f9371a6c8e274b01758fe7ba89cff",
+   "bytes": 393696,
+   "retrieved_at": "2026-12-15T22:49:57Z"
+  },
+  "mos/GFS/KPRX_2014.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KPRX&model=GFS&sts=2014-01-01T00%3A00Z&ets=2015-01-01T00%3A00Z&format=csv",
+   "sha256": "13b6a849911d194f575be9a89c1d3e85f28464b967227ad4d25cdf9f54d9ef29",
+   "bytes": 394918,
+   "retrieved_at": "2026-12-15T22:50:04Z"
+  },
+  "mos/GFS/KPRX_2015.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KPRX&model=GFS&sts=2015-01-01T00%3A00Z&ets=2016-01-01T00%3A00Z&format=csv",
+   "sha256": "e18a7bb977e850a7a56155e3ef355cb20232029f39e35414310b4ebef2de3f23",
+   "bytes": 395425,
+   "retrieved_at": "2026-12-15T22:50:11Z"
+  },
+  "mos/GFS/KPRX_2016.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KPRX&model=GFS&sts=2016-01-01T00%3A00Z&ets=2017-01-01T00%3A00Z&format=csv",
+   "sha256": "c6bd2ff3b927ed608ba30c94b480ff09c3502412c3eabba46ba76783038f3fc5",
+   "bytes": 389051,
+   "retrieved_at": "2026-12-15T22:50:17Z"
+  },
+  "mos/GFS/KPRX_2017.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KPRX&model=GFS&sts=2017-01-01T00%3A00Z&ets=2018-01-01T00%3A00Z&format=csv",
+   "sha256": "ae1afa33d43c22688cf6ff2cb156aca6d297ada4147370b7b17bd8e97801f47b",
+   "bytes": 382579,
+   "retrieved_at": "2026-12-15T22:50:23Z"
+  },
+  "mos/GFS/KPRX_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KPRX&model=GFS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "1fe871f5fa7c6b4cb7c74b5cdc17cdd1047a57535e1520cbaca1b7e489d84230",
+   "bytes": 391308,
+   "retrieved_at": "2026-12-15T22:50:30Z"
+  },
+  "mos/GFS/KPRX_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KPRX&model=GFS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "bce0733ca0795d59754e97814347cad7a2f54aea1060523a02da9f9c921551a9",
+   "bytes": 386211,
+   "retrieved_at": "2026-12-15T22:50:36Z"
+  },
+  "mos/GFS/KPRX_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KPRX&model=GFS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "70eb7f6181deba40afd4cd9ab85401d30ea0c2b07de7a766e0ba54be1fd708ae",
+   "bytes": 386199,
+   "retrieved_at": "2026-12-15T22:50:42Z"
+  },
+  "mos/GFS/KPRX_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KPRX&model=GFS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "c1e7af436882248a6cedcb5816b8b6379018d67688c3e272dcd400db46ea86f8",
+   "bytes": 379966,
+   "retrieved_at": "2026-12-15T22:50:49Z"
+  },
+  "mos/GFS/KPRX_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KPRX&model=GFS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "1dce5123565617696b7d0139cf47f3c82ed81fc355d6bb2ce541196fe13d02be",
+   "bytes": 382075,
+   "retrieved_at": "2026-12-15T22:50:55Z"
+  },
+  "mos/GFS/KPRX_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KPRX&model=GFS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "5ca79b12973da8cddf1f63fc3b7d04dd36ffea3403ddf7fc39f52422219fa0d7",
+   "bytes": 380174,
+   "retrieved_at": "2026-12-15T22:51:01Z"
+  },
+  "mos/GFS/KPRX_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KPRX&model=GFS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "042feb0759af468fd577c8663110092c616afbf3585247ebff5f65107aa0e949",
+   "bytes": 377909,
+   "retrieved_at": "2026-12-15T22:51:08Z"
+  },
+  "mos/GFS/KPRX_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KPRX&model=GFS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "b0ddc3f43e43cab1442c7e546e13b84049398c2165b25f5afbd7a3dc262f2300",
+   "bytes": 377846,
+   "retrieved_at": "2026-12-15T22:51:14Z"
+  },
+  "mos/GFS/KPRX_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KPRX&model=GFS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "f6552780089d8f59a8809023e7f7d5887a776512316ab6d6ced2e8407c8105eb",
+   "bytes": 339676,
+   "retrieved_at": "2026-12-15T22:51:20Z"
+  },
+  "mos/GFS/KSAT_2013.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSAT&model=GFS&sts=2013-01-01T00%3A00Z&ets=2014-01-01T00%3A00Z&format=csv",
+   "sha256": "3c423c06bfb50dccbcd25fb78c4850795e4bf80dfa3bb70d14027d373d8624a4",
+   "bytes": 373998,
+   "retrieved_at": "2026-12-15T23:04:25Z"
+  },
+  "mos/GFS/KSAT_2014.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSAT&model=GFS&sts=2014-01-01T00%3A00Z&ets=2015-01-01T00%3A00Z&format=csv",
+   "sha256": "22e57a0dd5826eaa31039c3df310feb48ba5b1c2b59de701957ee2da1f3f4f91",
+   "bytes": 375018,
+   "retrieved_at": "2026-12-15T23:04:31Z"
+  },
+  "mos/GFS/KSAT_2015.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSAT&model=GFS&sts=2015-01-01T00%3A00Z&ets=2016-01-01T00%3A00Z&format=csv",
+   "sha256": "d23b5d6a46c153123a36b55345372d5ad4fababa623a3725eb0a7a1e205b29bc",
+   "bytes": 378769,
+   "retrieved_at": "2026-12-15T23:04:37Z"
+  },
+  "mos/GFS/KSAT_2016.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSAT&model=GFS&sts=2016-01-01T00%3A00Z&ets=2017-01-01T00%3A00Z&format=csv",
+   "sha256": "b259e6e6a5218bc3a04f5955e72e4e45ed2c97dc8c058ac09d00451a64f82880",
+   "bytes": 379099,
+   "retrieved_at": "2026-12-15T23:04:43Z"
+  },
+  "mos/GFS/KSAT_2017.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSAT&model=GFS&sts=2017-01-01T00%3A00Z&ets=2018-01-01T00%3A00Z&format=csv",
+   "sha256": "c5fdf3687bf1360c2865fc644d79275941a2118f9988cdae764882c1a44937ce",
+   "bytes": 368343,
+   "retrieved_at": "2026-12-15T23:04:49Z"
+  },
+  "mos/GFS/KSAT_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSAT&model=GFS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "70ce164ed2aada06fdbb3500d342286ff1f1381644bd4ccb003a09e05b0257aa",
+   "bytes": 373862,
+   "retrieved_at": "2026-12-15T23:04:55Z"
+  },
+  "mos/GFS/KSAT_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSAT&model=GFS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "26ccc15801cc1ef107c59462ff714e7b563be4dc54bec3a5eb30774ab573cadb",
+   "bytes": 373035,
+   "retrieved_at": "2026-12-15T23:05:02Z"
+  },
+  "mos/GFS/KSAT_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSAT&model=GFS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "a22c91dc3f17c65918ff8a13966a717d42050f791697c49845b8a243d5084d7e",
+   "bytes": 368203,
+   "retrieved_at": "2026-12-15T23:05:10Z"
+  },
+  "mos/GFS/KSAT_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSAT&model=GFS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "e2b4d7f24f6c23ea977654571ede863fa5ce930754b64eaf1c3f46518f62ec9e",
+   "bytes": 369308,
+   "retrieved_at": "2026-12-15T23:05:18Z"
+  },
+  "mos/GFS/KSAT_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSAT&model=GFS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "c5dd9f62bb896e36f4e7d1a866dfa9b901235d7b9ea51f291a152cd1cf65ee07",
+   "bytes": 364200,
+   "retrieved_at": "2026-12-15T23:05:24Z"
+  },
+  "mos/GFS/KSAT_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSAT&model=GFS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "a7629789f3a9911f90a16b451c46b6ad4f5cf08abd1c85732d624a5382556e37",
+   "bytes": 366908,
+   "retrieved_at": "2026-12-15T23:05:30Z"
+  },
+  "mos/GFS/KSAT_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSAT&model=GFS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "7ea11a10ba1a64f5b43dac6c7fec5d42231d402e5d41de413da8232d1252d5ff",
+   "bytes": 367811,
+   "retrieved_at": "2026-12-15T23:05:36Z"
+  },
+  "mos/GFS/KSAT_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSAT&model=GFS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "13d84fe3cf0ef6fd3180c9eaf73b3cec6192c5d47579b4b92198066d8abe162f",
+   "bytes": 362691,
+   "retrieved_at": "2026-12-15T23:05:42Z"
+  },
+  "mos/GFS/KSAT_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSAT&model=GFS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "be0a55c264d6c9ca89c597c2fcc267bb445f45361d477febbb6c4be640c56da1",
+   "bytes": 326797,
+   "retrieved_at": "2026-12-15T23:05:48Z"
+  },
+  "mos/GFS/KSJT_2013.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSJT&model=GFS&sts=2013-01-01T00%3A00Z&ets=2014-01-01T00%3A00Z&format=csv",
+   "sha256": "7371231a47acf51b99b08e883551321337f9ca1fb79c167e9d2dc98f8132ed53",
+   "bytes": 384265,
+   "retrieved_at": "2026-12-15T23:07:27Z"
+  },
+  "mos/GFS/KSJT_2014.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSJT&model=GFS&sts=2014-01-01T00%3A00Z&ets=2015-01-01T00%3A00Z&format=csv",
+   "sha256": "6e2e193a260a9493503e4ea76b756d0ac1f1715c9615ad83744cb33f87955f09",
+   "bytes": 381756,
+   "retrieved_at": "2026-12-15T23:07:33Z"
+  },
+  "mos/GFS/KSJT_2015.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSJT&model=GFS&sts=2015-01-01T00%3A00Z&ets=2016-01-01T00%3A00Z&format=csv",
+   "sha256": "06383bc850d9fe2149d47eb31c22b2ae5134bb5ffd38f1926e466fe27a3f24e0",
+   "bytes": 396528,
+   "retrieved_at": "2026-12-15T23:07:40Z"
+  },
+  "mos/GFS/KSJT_2016.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSJT&model=GFS&sts=2016-01-01T00%3A00Z&ets=2017-01-01T00%3A00Z&format=csv",
+   "sha256": "15272a8a888627e70a054233bb49c67c274fdc256cf54b5412d9e14b75e218c5",
+   "bytes": 393658,
+   "retrieved_at": "2026-12-15T23:07:46Z"
+  },
+  "mos/GFS/KSJT_2017.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSJT&model=GFS&sts=2017-01-01T00%3A00Z&ets=2018-01-01T00%3A00Z&format=csv",
+   "sha256": "88b284219ae4d85a9eee74ddd17373cc719a9a6d584e2a4c080bf76e3b4569f7",
+   "bytes": 385389,
+   "retrieved_at": "2026-12-15T23:07:53Z"
+  },
+  "mos/GFS/KSJT_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSJT&model=GFS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "56c9eaf0fda15578bcc95162a961cbbed861b6041b1c1a921ceb75b4de00363f",
+   "bytes": 391641,
+   "retrieved_at": "2026-12-15T23:08:00Z"
+  },
+  "mos/GFS/KSJT_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSJT&model=GFS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "459d31a2297317c81bcae26f3fd2819b768da2ba943028684dfd12d0b742b9a3",
+   "bytes": 390868,
+   "retrieved_at": "2026-12-15T23:08:06Z"
+  },
+  "mos/GFS/KSJT_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSJT&model=GFS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "885ce187c2f296346ed0674654ed773a6805e89aa605171579bf893287eb81d4",
+   "bytes": 384686,
+   "retrieved_at": "2026-12-15T23:08:13Z"
+  },
+  "mos/GFS/KSJT_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSJT&model=GFS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "96d4eedc10ef1ba3c493f8e455bab27198d8e3e6f41c51e8f704ebc6914200d8",
+   "bytes": 386818,
+   "retrieved_at": "2026-12-15T23:08:19Z"
+  },
+  "mos/GFS/KSJT_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSJT&model=GFS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "84354319f2f824ffcf3d0a7acad2510334c85fd46e1adeb4b44997f6481ff7db",
+   "bytes": 383062,
+   "retrieved_at": "2026-12-15T23:08:27Z"
+  },
+  "mos/GFS/KSJT_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSJT&model=GFS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "fd8d1106b21cfb21902de6ab50fca2097daf0f7cfaed03ad07e4edeb668a665a",
+   "bytes": 385971,
+   "retrieved_at": "2026-12-15T23:08:32Z"
+  },
+  "mos/GFS/KSJT_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSJT&model=GFS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "f1f30b7689481a89c6de52441c26d7c220a0c49b87890231a90df133694de7aa",
+   "bytes": 379352,
+   "retrieved_at": "2026-12-15T23:08:39Z"
+  },
+  "mos/GFS/KSJT_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSJT&model=GFS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "60139cb50cb0c3cd1959176e2dfb9d4e61ac4f7e0bf72172edbeaf35617804c6",
+   "bytes": 376937,
+   "retrieved_at": "2026-12-15T23:08:46Z"
+  },
+  "mos/GFS/KSJT_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSJT&model=GFS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "9e69d8f57fda1c913f619641148726892fd470fcca6f44b7ed13782953c5416a",
+   "bytes": 343421,
+   "retrieved_at": "2026-12-15T23:08:52Z"
+  },
+  "mos/GFS/KSPS_2013.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSPS&model=GFS&sts=2013-01-01T00%3A00Z&ets=2014-01-01T00%3A00Z&format=csv",
+   "sha256": "ac645fd80ad70333fd0b9dd4c6ff7f6d088c4d5d8489346eac642d228d50a63c",
+   "bytes": 399384,
+   "retrieved_at": "2026-12-15T22:48:29Z"
+  },
+  "mos/GFS/KSPS_2014.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSPS&model=GFS&sts=2014-01-01T00%3A00Z&ets=2015-01-01T00%3A00Z&format=csv",
+   "sha256": "e55974fd893bddfb0eb7af2f9075f4997cc2a6e49bd65a334ca77c6a5b176546",
+   "bytes": 399186,
+   "retrieved_at": "2026-12-15T22:48:35Z"
+  },
+  "mos/GFS/KSPS_2015.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSPS&model=GFS&sts=2015-01-01T00%3A00Z&ets=2016-01-01T00%3A00Z&format=csv",
+   "sha256": "d6a88ac14c2810bf872e9251fa82574b3b056d353245e832c277465b93156016",
+   "bytes": 403672,
+   "retrieved_at": "2026-12-15T22:48:42Z"
+  },
+  "mos/GFS/KSPS_2016.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSPS&model=GFS&sts=2016-01-01T00%3A00Z&ets=2017-01-01T00%3A00Z&format=csv",
+   "sha256": "9fb33b955049e1c9dce370d8230dc2b8076716079d324cacd33caed16bbbf804",
+   "bytes": 395487,
+   "retrieved_at": "2026-12-15T22:48:48Z"
+  },
+  "mos/GFS/KSPS_2017.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSPS&model=GFS&sts=2017-01-01T00%3A00Z&ets=2018-01-01T00%3A00Z&format=csv",
+   "sha256": "85770609ea695d33e3dadca0879b4a7cf75dcd1afc9bcca762c1b11ec4c28e1e",
+   "bytes": 387278,
+   "retrieved_at": "2026-12-15T22:48:54Z"
+  },
+  "mos/GFS/KSPS_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSPS&model=GFS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "173ea0817e26f1cce7103d2e01e14f7afca4dbf3b1d9fc3a07c0220fe242662c",
+   "bytes": 396007,
+   "retrieved_at": "2026-12-15T22:49:01Z"
+  },
+  "mos/GFS/KSPS_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSPS&model=GFS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "68cb6c03fc6d2d1d9a73edd5efc327eb7287f5b2e32013d6b400e28a33f76b5b",
+   "bytes": 391377,
+   "retrieved_at": "2026-12-15T22:49:07Z"
+  },
+  "mos/GFS/KSPS_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSPS&model=GFS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "582b8c0c94ed5b3946d895b779709d4336e4e1a3e6fbe3558107c49638dfbfa6",
+   "bytes": 387778,
+   "retrieved_at": "2026-12-15T22:49:13Z"
+  },
+  "mos/GFS/KSPS_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSPS&model=GFS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "f3ed629c150bf893b697b5a93ca148add83fa9cbac61dd325cd53ad8376362e8",
+   "bytes": 381402,
+   "retrieved_at": "2026-12-15T22:49:19Z"
+  },
+  "mos/GFS/KSPS_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSPS&model=GFS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "0aa450d49a18bdbbcd0af3332f48c3a561fac69de1ef1fb0df774e00e4f625c8",
+   "bytes": 385163,
+   "retrieved_at": "2026-12-15T22:49:26Z"
+  },
+  "mos/GFS/KSPS_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSPS&model=GFS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "6bd45a1a68e0b9bdaad5afb85d8e57d2fb87e024f0f7ca1c6edd445d275c5be4",
+   "bytes": 386923,
+   "retrieved_at": "2026-12-15T22:49:32Z"
+  },
+  "mos/GFS/KSPS_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSPS&model=GFS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "5bdd92669db171583fc12a5375e235a036ef77d763762a27b660ccb43429ff8f",
+   "bytes": 380830,
+   "retrieved_at": "2026-12-15T22:49:39Z"
+  },
+  "mos/GFS/KSPS_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSPS&model=GFS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "f16e7c8d061cc5d04a478e0ed1a11a5db078f1aa8fcb7ba501595233784f5a30",
+   "bytes": 381280,
+   "retrieved_at": "2026-12-15T22:49:45Z"
+  },
+  "mos/GFS/KSPS_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSPS&model=GFS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "c253d5e07ccb30224e88ec9b390f9aa2786475fbce7c8b885cb292cd7ef8f5a6",
+   "bytes": 344612,
+   "retrieved_at": "2026-12-15T22:49:51Z"
+  },
+  "mos/GFS/KTYR_2013.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KTYR&model=GFS&sts=2013-01-01T00%3A00Z&ets=2014-01-01T00%3A00Z&format=csv",
+   "sha256": "be40b39e281df332022081d18c2e0f5286f759524f9b7d69293d669c700aa4a0",
+   "bytes": 388705,
+   "retrieved_at": "2026-12-15T22:42:45Z"
+  },
+  "mos/GFS/KTYR_2014.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KTYR&model=GFS&sts=2014-01-01T00%3A00Z&ets=2015-01-01T00%3A00Z&format=csv",
+   "sha256": "b5c2176c1dd92975ec3b03e4ae93aa5f39cba83e6501bb4fb94e90e5230c7a9a",
+   "bytes": 390519,
+   "retrieved_at": "2026-12-15T22:42:52Z"
+  },
+  "mos/GFS/KTYR_2015.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KTYR&model=GFS&sts=2015-01-01T00%3A00Z&ets=2016-01-01T00%3A00Z&format=csv",
+   "sha256": "967543af41de45911a835f1a7367b08d44a90c0b8132d8eb436176ef7d94d038",
+   "bytes": 392615,
+   "retrieved_at": "2026-12-15T22:42:58Z"
+  },
+  "mos/GFS/KTYR_2016.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KTYR&model=GFS&sts=2016-01-01T00%3A00Z&ets=2017-01-01T00%3A00Z&format=csv",
+   "sha256": "4a65a1a378df5515e357510f473b47d33ee18e088a0ae7b9a9d779182735b295",
+   "bytes": 388450,
+   "retrieved_at": "2026-12-15T22:43:04Z"
+  },
+  "mos/GFS/KTYR_2017.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KTYR&model=GFS&sts=2017-01-01T00%3A00Z&ets=2018-01-01T00%3A00Z&format=csv",
+   "sha256": "19674aaad86cf0af1192369ecec4fc9740f8fa8a234f14f7b660cf9ec6d34f2e",
+   "bytes": 383282,
+   "retrieved_at": "2026-12-15T22:43:10Z"
+  },
+  "mos/GFS/KTYR_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KTYR&model=GFS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "283c0487f1d04767556111e32f8bab157568f1417099929b715c7d92b62f0aa1",
+   "bytes": 391848,
+   "retrieved_at": "2026-12-15T22:43:16Z"
+  },
+  "mos/GFS/KTYR_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KTYR&model=GFS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "e42746c54d7357fb952d7feff3c18aa3fa9ffb5ccb499a95c85b8dfa01d86e76",
+   "bytes": 386006,
+   "retrieved_at": "2026-12-15T22:43:22Z"
+  },
+  "mos/GFS/KTYR_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KTYR&model=GFS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "6725a9e8eb32cc0fcc490a91710208d14fddb0338f54d549c58e69d1ed425a9b",
+   "bytes": 386937,
+   "retrieved_at": "2026-12-15T22:43:28Z"
+  },
+  "mos/GFS/KTYR_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KTYR&model=GFS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "fc95a22b7c9cdfd242557955860b7028594d6676d9a5c0db539983367b42717c",
+   "bytes": 382888,
+   "retrieved_at": "2026-12-15T22:43:34Z"
+  },
+  "mos/GFS/KTYR_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KTYR&model=GFS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "b8421fe2b5a99beeb6ef8ab061a1e7e49e0fe7fdaf98d0155bf00f97e90060ee",
+   "bytes": 381409,
+   "retrieved_at": "2026-12-15T22:43:40Z"
+  },
+  "mos/GFS/KTYR_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KTYR&model=GFS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "5fc1725a9ee8f090fa57b81f75541ba0cfe68ca9031a7e0cf8fc15bd391bba4d",
+   "bytes": 379616,
+   "retrieved_at": "2026-12-15T22:43:46Z"
+  },
+  "mos/GFS/KTYR_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KTYR&model=GFS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "89b01e95b73a0eac0f170adf489efa0ba807d2a040f1304bf6c03e9a32d652d7",
+   "bytes": 378890,
+   "retrieved_at": "2026-12-15T22:43:52Z"
+  },
+  "mos/GFS/KTYR_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KTYR&model=GFS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "a4f6d66551810af96cd305951511fe589a46502aec995e0e0beb0874f75faa80",
+   "bytes": 378086,
+   "retrieved_at": "2026-12-15T22:43:58Z"
+  },
+  "mos/GFS/KTYR_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KTYR&model=GFS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "87a27b0cc0cc1bec2ac7930c086a0cbd06cc1270ae2314cab612288b630e2ec9",
+   "bytes": 338478,
+   "retrieved_at": "2026-12-15T22:44:04Z"
+  },
+  "mos/GFS/KVCT_2013.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KVCT&model=GFS&sts=2013-01-01T00%3A00Z&ets=2014-01-01T00%3A00Z&format=csv",
+   "sha256": "1536d696b551bdb111dd3cbad5bef0ede075d5e816e3f6c521080eb713e6828f",
+   "bytes": 376069,
+   "retrieved_at": "2026-12-15T22:40:48Z"
+  },
+  "mos/GFS/KVCT_2014.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KVCT&model=GFS&sts=2014-01-01T00%3A00Z&ets=2015-01-01T00%3A00Z&format=csv",
+   "sha256": "fd9ff9c69e3c223b011f35e902968c53a102945247eaeed0a0cca993eb65609f",
+   "bytes": 380714,
+   "retrieved_at": "2026-12-15T22:40:54Z"
+  },
+  "mos/GFS/KVCT_2015.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KVCT&model=GFS&sts=2015-01-01T00%3A00Z&ets=2016-01-01T00%3A00Z&format=csv",
+   "sha256": "e6adae1389eb887b8c27bb55ed591637d5a2e5420835fb836e4668cbe6686476",
+   "bytes": 377807,
+   "retrieved_at": "2026-12-15T22:41:01Z"
+  },
+  "mos/GFS/KVCT_2016.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KVCT&model=GFS&sts=2016-01-01T00%3A00Z&ets=2017-01-01T00%3A00Z&format=csv",
+   "sha256": "1ce7e4966c7fbcb5c28adfe41524024082e1c54488af2e2658eeebd278234885",
+   "bytes": 379772,
+   "retrieved_at": "2026-12-15T22:41:07Z"
+  },
+  "mos/GFS/KVCT_2017.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KVCT&model=GFS&sts=2017-01-01T00%3A00Z&ets=2018-01-01T00%3A00Z&format=csv",
+   "sha256": "a767caa066354a679e90e8e8142c7a3ddd5f7b419993a7b27aa06f7dc797dcc4",
+   "bytes": 369265,
+   "retrieved_at": "2026-12-15T22:41:13Z"
+  },
+  "mos/GFS/KVCT_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KVCT&model=GFS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "8415e10b9d4653936d06a76d37acc21eeba58606ea0bb84a91d60b048f537682",
+   "bytes": 373636,
+   "retrieved_at": "2026-12-15T22:41:20Z"
+  },
+  "mos/GFS/KVCT_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KVCT&model=GFS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "1bc356f9e2c726a89dd59e3acf238eae90e3c179dc2220a55c001551f30407fe",
+   "bytes": 370462,
+   "retrieved_at": "2026-12-15T22:41:26Z"
+  },
+  "mos/GFS/KVCT_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KVCT&model=GFS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "3619963efd0c0495a3226f0475018f8422b9d183721560f32d983982e1416fb4",
+   "bytes": 366098,
+   "retrieved_at": "2026-12-15T22:41:32Z"
+  },
+  "mos/GFS/KVCT_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KVCT&model=GFS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "7debf35b3e396e96fb20d6a839dbdc35f8178b288c8b45f35b4fa5368c3ade86",
+   "bytes": 368629,
+   "retrieved_at": "2026-12-15T22:41:38Z"
+  },
+  "mos/GFS/KVCT_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KVCT&model=GFS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "824009c6c6250ba6661f5fb93e47a20bb37dd418e6b48d2849063514dbb393a2",
+   "bytes": 362264,
+   "retrieved_at": "2026-12-15T22:42:10Z"
+  },
+  "mos/GFS/KVCT_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KVCT&model=GFS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "ba1fc08f376f0430cc20d86f7d3e3e781e0a1d490811dc3d6e69cae533f40e6e",
+   "bytes": 362080,
+   "retrieved_at": "2026-12-15T22:42:18Z"
+  },
+  "mos/GFS/KVCT_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KVCT&model=GFS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "4b27718b32981b988b2a3d65f2707f573121572e7bba26c2481f0c7e6a3212dc",
+   "bytes": 366372,
+   "retrieved_at": "2026-12-15T22:42:26Z"
+  },
+  "mos/GFS/KVCT_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KVCT&model=GFS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "f493d238a369c6b1681e94cc3e0f57626dda1e47d393deeb0e52f9b38a278dfb",
+   "bytes": 357848,
+   "retrieved_at": "2026-12-15T22:42:32Z"
+  },
+  "mos/GFS/KVCT_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KVCT&model=GFS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "db1c722b71ffbcc4a62fc1bdd09ede0a80f4f82a9c5e8ac1222296dfe5570c31",
+   "bytes": 324240,
+   "retrieved_at": "2026-12-15T22:42:38Z"
+  },
+  "mos/NBS/KABI_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KABI&model=NBS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "f0a79e977c43b7887244155f2ef39443f8bcd2145d6ead33102e419c3debebaf",
+   "bytes": 65357,
+   "retrieved_at": "2026-12-15T23:34:30Z"
+  },
+  "mos/NBS/KABI_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KABI&model=NBS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "a2395ee646d7b2c1b7409520699cc2b92fb91c68a4459aee55e293095819742c",
+   "bytes": 446930,
+   "retrieved_at": "2026-12-15T23:34:36Z"
+  },
+  "mos/NBS/KABI_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KABI&model=NBS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "4e2299dd243e6f57333e34ec22590acd3bd6c20a41af2b1e84fe03daa61ac665",
+   "bytes": 687486,
+   "retrieved_at": "2026-12-15T23:34:44Z"
+  },
+  "mos/NBS/KABI_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KABI&model=NBS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "6a8116acb8cccf85bb194e6cdeeed8b4249c4225ead27fe92054f16c21f7f93b",
+   "bytes": 788342,
+   "retrieved_at": "2026-12-15T23:34:51Z"
+  },
+  "mos/NBS/KABI_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KABI&model=NBS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "e864e4c6bd0bbf15d558940abdd15be19b3b77b5f8f27d0957d49e0cb8958dc7",
+   "bytes": 772277,
+   "retrieved_at": "2026-12-15T23:34:58Z"
+  },
+  "mos/NBS/KABI_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KABI&model=NBS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "34596086beb9fcfb0e44cd8789300cc4364c531eb91260238d139912aaa3bfc1",
+   "bytes": 785503,
+   "retrieved_at": "2026-12-15T23:35:06Z"
+  },
+  "mos/NBS/KABI_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KABI&model=NBS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "f690588b4340ce7ed325c6c62925c660d77fa48b1141860dad2e8056828ffd6d",
+   "bytes": 775721,
+   "retrieved_at": "2026-12-15T23:35:13Z"
+  },
+  "mos/NBS/KABI_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KABI&model=NBS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "1ba1e8d07f9b78e68926331350eeb47a27e71b3cdfdf2f4fba32f50db37ab778",
+   "bytes": 770796,
+   "retrieved_at": "2026-12-15T23:35:21Z"
+  },
+  "mos/NBS/KABI_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KABI&model=NBS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "70b6b4abf26eaf447dd84dbe2fc4186367d9c871400bf85622ebaa78a1ca96df",
+   "bytes": 754046,
+   "retrieved_at": "2026-12-15T23:35:28Z"
+  },
+  "mos/NBS/KACT_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KACT&model=NBS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "4514ae825b6a3bc4787b2da8724494d9e35a57d1eaf745085d0103fc1ae57560",
+   "bytes": 65671,
+   "retrieved_at": "2026-12-15T23:25:59Z"
+  },
+  "mos/NBS/KACT_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KACT&model=NBS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "43733fd0f17c9da7bc5f10c23600c88d6fb1310b9ffb85b5148ab05101d808e0",
+   "bytes": 444518,
+   "retrieved_at": "2026-12-15T23:26:06Z"
+  },
+  "mos/NBS/KACT_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KACT&model=NBS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "86090c42a6acf1c799d7036745689f037da832141c865e2eb5cc9f82cf22db11",
+   "bytes": 692830,
+   "retrieved_at": "2026-12-15T23:26:13Z"
+  },
+  "mos/NBS/KACT_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KACT&model=NBS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "395ebd3b7d590658596a6f5e0939693597e355fbf7d1e6939f56df3aaab15354",
+   "bytes": 802496,
+   "retrieved_at": "2026-12-15T23:26:21Z"
+  },
+  "mos/NBS/KACT_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KACT&model=NBS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "0d9a5f3e43bfc4a1ba427c4f0705fa361c5be401e0618c65768ab30335879282",
+   "bytes": 780029,
+   "retrieved_at": "2026-12-15T23:26:28Z"
+  },
+  "mos/NBS/KACT_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KACT&model=NBS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "0ba47ded40d44b850e140b2ae946f21d8ebbe776890f9ee226b923836156ae78",
+   "bytes": 789308,
+   "retrieved_at": "2026-12-15T23:26:33Z"
+  },
+  "mos/NBS/KACT_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KACT&model=NBS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "4012dea242b1ce8b20d502e33f1660ca48b3e8e2900cf6f9401fcdfbca1c775e",
+   "bytes": 800213,
+   "retrieved_at": "2026-12-15T23:26:40Z"
+  },
+  "mos/NBS/KACT_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KACT&model=NBS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "4f98c51b0269815edf8043930ca110788c17836fde742366877ca923b4c471e0",
+   "bytes": 786060,
+   "retrieved_at": "2026-12-15T23:26:46Z"
+  },
+  "mos/NBS/KACT_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KACT&model=NBS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "352155f0ba8f078d15a68bd344f2d655d7fee7431ea69a2dacdfea511690b2e0",
+   "bytes": 762420,
+   "retrieved_at": "2026-12-15T23:26:53Z"
+  },
+  "mos/NBS/KAUS_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KAUS&model=NBS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "a0ce674103b27f6a848cabd41a8aed4a8bbbe8635689e78cdcb66e461f7ea9b7",
+   "bytes": 65797,
+   "retrieved_at": "2026-12-15T23:32:35Z"
+  },
+  "mos/NBS/KAUS_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KAUS&model=NBS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "0cc0e1642ded04a85b27b74ef58164bda84a2740a79d9ee33229579359eb3f63",
+   "bytes": 444474,
+   "retrieved_at": "2026-12-15T23:32:42Z"
+  },
+  "mos/NBS/KAUS_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KAUS&model=NBS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "cb740914185cf26a97d401f17582e38b6392a1c56137c31341ad4a3495a67cc3",
+   "bytes": 694930,
+   "retrieved_at": "2026-12-15T23:32:49Z"
+  },
+  "mos/NBS/KAUS_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KAUS&model=NBS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "4d7105e978e1c03be0929195ab18c9f20794e72d048f0a4bfa4b82781e7adcc5",
+   "bytes": 814887,
+   "retrieved_at": "2026-12-15T23:32:55Z"
+  },
+  "mos/NBS/KAUS_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KAUS&model=NBS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "3c02de450a939ae89ff2a69d5bc45f000e0ce233171c59704befd6af63ffc015",
+   "bytes": 789064,
+   "retrieved_at": "2026-12-15T23:33:01Z"
+  },
+  "mos/NBS/KAUS_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KAUS&model=NBS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "575ee6358750e0384153bb6c65453bf06bc76757ba034adbe438ef5d391822b4",
+   "bytes": 803564,
+   "retrieved_at": "2026-12-15T23:33:07Z"
+  },
+  "mos/NBS/KAUS_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KAUS&model=NBS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "af5851b38f9b00543436c5dfe62354d0b7c38ab6b380589f65a912941a7b6ed9",
+   "bytes": 813821,
+   "retrieved_at": "2026-12-15T23:33:14Z"
+  },
+  "mos/NBS/KAUS_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KAUS&model=NBS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "96a689e11c15df247057f18d7df13978285ee4ce15e5c1146c30830d1a0df220",
+   "bytes": 806905,
+   "retrieved_at": "2026-12-15T23:33:20Z"
+  },
+  "mos/NBS/KAUS_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KAUS&model=NBS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "75189e2ec13143eba2fb49f14829fd315cac1527113a7ef04dc16166fd526d83",
+   "bytes": 780092,
+   "retrieved_at": "2026-12-15T23:33:26Z"
+  },
+  "mos/NBS/KBRO_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KBRO&model=NBS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "2b9b60475f552c266c7aeae65a09ad782061404c2478cdd23e0d5043213e04cc",
+   "bytes": 67553,
+   "retrieved_at": "2026-12-15T23:31:02Z"
+  },
+  "mos/NBS/KBRO_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KBRO&model=NBS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "be234a000304f021a270d15a106f479681f81400ad528c0b55b808b04bd6be89",
+   "bytes": 436668,
+   "retrieved_at": "2026-12-15T23:31:09Z"
+  },
+  "mos/NBS/KBRO_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KBRO&model=NBS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "7583fc47497031e9c99663afa68fe1194907eb5f7f7b1c1805ca1a3f4c031421",
+   "bytes": 683923,
+   "retrieved_at": "2026-12-15T23:31:16Z"
+  },
+  "mos/NBS/KBRO_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KBRO&model=NBS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "265e376c3c62283a925bdb18996359c570b2bcd805235c2ad6ffb9a986c6f150",
+   "bytes": 801780,
+   "retrieved_at": "2026-12-15T23:31:23Z"
+  },
+  "mos/NBS/KBRO_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KBRO&model=NBS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "287f43878bfaca5f269569a9ea78840a8531da85a2220551b9a12ef84c3fb1ec",
+   "bytes": 794322,
+   "retrieved_at": "2026-12-15T23:31:31Z"
+  },
+  "mos/NBS/KBRO_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KBRO&model=NBS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "f7ecf22f252f3108ef1bf050e72c3453c652e39929027b3d265d50ca51bee718",
+   "bytes": 800080,
+   "retrieved_at": "2026-12-15T23:31:37Z"
+  },
+  "mos/NBS/KBRO_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KBRO&model=NBS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "8ad51a95ccc06e4cdf7d24de9c88571fd07b940859d3a2f4cfa5382e12f3a38f",
+   "bytes": 816160,
+   "retrieved_at": "2026-12-15T23:32:18Z"
+  },
+  "mos/NBS/KBRO_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KBRO&model=NBS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "eb7a6191d007e96ef68beb9618bb3064decb414d6e015032d22cc316bb0bfcc2",
+   "bytes": 799751,
+   "retrieved_at": "2026-12-15T23:32:25Z"
+  },
+  "mos/NBS/KBRO_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KBRO&model=NBS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "6166a3e530244be28a172690a96e2b4afde2bc94e69a6f65ef3031c7f94e1482",
+   "bytes": 759999,
+   "retrieved_at": "2026-12-15T23:32:31Z"
+  },
+  "mos/NBS/KCRP_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KCRP&model=NBS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "0a827477c1119cec49884b5960630fcda9cf317117f75dd3137bafcb75a27195",
+   "bytes": 67883,
+   "retrieved_at": "2026-12-15T23:27:54Z"
+  },
+  "mos/NBS/KCRP_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KCRP&model=NBS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "94f26b9dc5ce0f451ed26e5017afcc3dc9c2535b729929f86d9e61ec78a96714",
+   "bytes": 442824,
+   "retrieved_at": "2026-12-15T23:28:00Z"
+  },
+  "mos/NBS/KCRP_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KCRP&model=NBS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "8ec367da9f656b57818ad16838b3a4f638e4d013c85243eeb341391dd85a9cd2",
+   "bytes": 680570,
+   "retrieved_at": "2026-12-15T23:28:07Z"
+  },
+  "mos/NBS/KCRP_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KCRP&model=NBS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "981af5a1f16bdffcafd7c5fe4d28dc90ec313401e41981804f58a827e70f8024",
+   "bytes": 792527,
+   "retrieved_at": "2026-12-15T23:28:13Z"
+  },
+  "mos/NBS/KCRP_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KCRP&model=NBS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "3b15441a07fa3451e60c6057eb684dca8b4b033d693d26504178d9fa89f9a8f3",
+   "bytes": 780101,
+   "retrieved_at": "2026-12-15T23:28:20Z"
+  },
+  "mos/NBS/KCRP_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KCRP&model=NBS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "42450553765229dea6b25d10fd43b8a53af1fe7f8f63fb3989c2e14884036c7e",
+   "bytes": 793927,
+   "retrieved_at": "2026-12-15T23:28:27Z"
+  },
+  "mos/NBS/KCRP_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KCRP&model=NBS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "e85f89602796c47650fa314ec6c5e0cc6aafb9326f218a68bb31f7349f2ef059",
+   "bytes": 808038,
+   "retrieved_at": "2026-12-15T23:28:33Z"
+  },
+  "mos/NBS/KCRP_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KCRP&model=NBS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "0f3aa4ab5132de92311ccee7537bdf7f447b2d53f19870b9e9130fa6af7bf599",
+   "bytes": 794391,
+   "retrieved_at": "2026-12-15T23:28:40Z"
+  },
+  "mos/NBS/KCRP_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KCRP&model=NBS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "10e047f3e20721c50382396ed40f387dd8c6eb7ff5ea40a866534fae9502a2a3",
+   "bytes": 764068,
+   "retrieved_at": "2026-12-15T23:28:47Z"
+  },
+  "mos/NBS/KDFW_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KDFW&model=NBS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "cf3b00a001999a205b2879c33b322958c6d0c829cc9cb35ff75eaddd49f70053",
+   "bytes": 65544,
+   "retrieved_at": "2026-12-15T23:25:04Z"
+  },
+  "mos/NBS/KDFW_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KDFW&model=NBS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "1452f090fff4eaf8391a98cd471c0d674ea41abbdea58828b5bfdc71552cdfbb",
+   "bytes": 446078,
+   "retrieved_at": "2026-12-15T23:25:11Z"
+  },
+  "mos/NBS/KDFW_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KDFW&model=NBS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "1e9602d66ab40f4531ce4ed232625a67f352ebfd933141a663d22d8e381aeaad",
+   "bytes": 701117,
+   "retrieved_at": "2026-12-15T23:25:19Z"
+  },
+  "mos/NBS/KDFW_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KDFW&model=NBS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "a44a0e48f89abaf883fa32adbeee440174628f64b624aa5b29ebd15b8e8b46a9",
+   "bytes": 801182,
+   "retrieved_at": "2026-12-15T23:25:25Z"
+  },
+  "mos/NBS/KDFW_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KDFW&model=NBS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "7486f76350e217f9cc22965cbe1c48dde8c658cda4e81b1c025e2ba9f432a27f",
+   "bytes": 782136,
+   "retrieved_at": "2026-12-15T23:25:33Z"
+  },
+  "mos/NBS/KDFW_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KDFW&model=NBS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "27388352efe5377fe7fb2706c89bab7f76295c925cfcc39308f332ac3dbe97f2",
+   "bytes": 795809,
+   "retrieved_at": "2026-12-15T23:25:39Z"
+  },
+  "mos/NBS/KDFW_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KDFW&model=NBS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "d294320858679cf37cbea19a8472e5fc21fd7ec8cf7a2071f5bd2c4dab71f143",
+   "bytes": 800869,
+   "retrieved_at": "2026-12-15T23:25:43Z"
+  },
+  "mos/NBS/KDFW_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KDFW&model=NBS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "14a7630875417429ff8707298caefa756fa4268ad3b4873d121380b42019e142",
+   "bytes": 794047,
+   "retrieved_at": "2026-12-15T23:25:50Z"
+  },
+  "mos/NBS/KDFW_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KDFW&model=NBS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "7143b244cab992e7ce38da34f56e379d3fae51f2ed534be224894556ccb1ce04",
+   "bytes": 766360,
+   "retrieved_at": "2026-12-15T23:25:56Z"
+  },
+  "mos/NBS/KGLS_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KGLS&model=NBS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "32fcf914e0e6c4cb2f4a6cf88ab92ea13c751abfda3e2960cc569bdf143d5a5f",
+   "bytes": 70293,
+   "retrieved_at": "2026-12-15T23:14:04Z"
+  },
+  "mos/NBS/KGLS_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KGLS&model=NBS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "a1b7399eaaa65193e122348a74c31cffb020aec814f3e45900f1c08da4af6f22",
+   "bytes": 455221,
+   "retrieved_at": "2026-12-15T23:14:11Z"
+  },
+  "mos/NBS/KGLS_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KGLS&model=NBS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "4fd647a81518901d9ae2abefa97778bd80e1efae08d0d2446f986ab0ba8a36d8",
+   "bytes": 692689,
+   "retrieved_at": "2026-12-15T23:14:19Z"
+  },
+  "mos/NBS/KGLS_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KGLS&model=NBS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "d70c674137df90f325a00666793e05184f056c95924c106b7a305500437cc3bf",
+   "bytes": 809507,
+   "retrieved_at": "2026-12-15T23:14:25Z"
+  },
+  "mos/NBS/KGLS_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KGLS&model=NBS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "1295819a063d3f0d4643ff5dcba90b58d555268f2a4743ac3759cd8136681c95",
+   "bytes": 785712,
+   "retrieved_at": "2026-12-15T23:14:32Z"
+  },
+  "mos/NBS/KGLS_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KGLS&model=NBS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "64a60a50615300673bb8da10ee251898fd988a57578cac79e76f8f78884e43ef",
+   "bytes": 804449,
+   "retrieved_at": "2026-12-15T23:14:39Z"
+  },
+  "mos/NBS/KGLS_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KGLS&model=NBS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "aa4c2fe2a4a0df004c9b74b2e182509e9a99f4e1a5def1888a73038dc5cf499d",
+   "bytes": 826557,
+   "retrieved_at": "2026-12-15T23:14:45Z"
+  },
+  "mos/NBS/KGLS_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KGLS&model=NBS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "e800ce51e5464596a5d21749746c751bdfdecc0265bd590ab458253e2c5bf3c3",
+   "bytes": 815558,
+   "retrieved_at": "2026-12-15T23:14:52Z"
+  },
+  "mos/NBS/KGLS_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KGLS&model=NBS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "7c2ec1d241884dfaa5f36e5550b8ceedfe717e4b517f9bc48c4633215a447af2",
+   "bytes": 773537,
+   "retrieved_at": "2026-12-15T23:14:59Z"
+  },
+  "mos/NBS/KHOU_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KHOU&model=NBS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "0489102335d2466c3ac5c891c80eb85f3002d307493b2be0f101747a404e8cf3",
+   "bytes": 68306,
+   "retrieved_at": "2026-12-15T23:13:08Z"
+  },
+  "mos/NBS/KHOU_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KHOU&model=NBS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "f6e32b928561ec57ef4e1b662b532d61e81021afbfd6436a85ec4232b52f5c03",
+   "bytes": 450827,
+   "retrieved_at": "2026-12-15T23:13:14Z"
+  },
+  "mos/NBS/KHOU_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KHOU&model=NBS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "edfa429b68b74003f57c3ad3a9499b91997e47ed2d817edfa45b41311c429da6",
+   "bytes": 701079,
+   "retrieved_at": "2026-12-15T23:13:22Z"
+  },
+  "mos/NBS/KHOU_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KHOU&model=NBS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "c2ae2dd368d364ee161c4e9808c03b44af71088696fb7de1a7b1c563d62ed00c",
+   "bytes": 819052,
+   "retrieved_at": "2026-12-15T23:13:28Z"
+  },
+  "mos/NBS/KHOU_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KHOU&model=NBS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "ba1a239e419a86ca2b99cd2cde345adf7e467b50838facdb5622aa8e3c233f4f",
+   "bytes": 792179,
+   "retrieved_at": "2026-12-15T23:13:34Z"
+  },
+  "mos/NBS/KHOU_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KHOU&model=NBS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "33dce05cbd3df7e51b4d601e31cd7c327c3d0bfca12d08ed544b6c0521931f01",
+   "bytes": 812752,
+   "retrieved_at": "2026-12-15T23:13:41Z"
+  },
+  "mos/NBS/KHOU_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KHOU&model=NBS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "afc349698e9d8b50b34dae90439a44fcb4bb60e42ba517ea18f9dd9396950541",
+   "bytes": 834847,
+   "retrieved_at": "2026-12-15T23:13:47Z"
+  },
+  "mos/NBS/KHOU_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KHOU&model=NBS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "420abc334583b348c1d9441bdb616c17763d8d24efe590b0f96de16b5f590192",
+   "bytes": 823970,
+   "retrieved_at": "2026-12-15T23:13:54Z"
+  },
+  "mos/NBS/KHOU_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KHOU&model=NBS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "122c8f9914a922f2efd768bb8548b12d7148273dc50ab6484dcec48413c3b3cf",
+   "bytes": 788326,
+   "retrieved_at": "2026-12-15T23:14:00Z"
+  },
+  "mos/NBS/KIAH_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KIAH&model=NBS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "3e5700805d625aee39b8d9d101c05c6e3dce0e19dda6eeaf6f7a823b1196bd89",
+   "bytes": 67657,
+   "retrieved_at": "2026-12-15T23:11:35Z"
+  },
+  "mos/NBS/KIAH_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KIAH&model=NBS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "c597b5ea2e6f9c08f6fabbe73af31ddb3c418d85ff9a0d5c05e7240d130ee440",
+   "bytes": 449255,
+   "retrieved_at": "2026-12-15T23:12:14Z"
+  },
+  "mos/NBS/KIAH_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KIAH&model=NBS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "def6ea9197162c0397afb2a5d2a441a07c659670000829fcb0054b95cbf3aa87",
+   "bytes": 703208,
+   "retrieved_at": "2026-12-15T23:12:24Z"
+  },
+  "mos/NBS/KIAH_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KIAH&model=NBS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "20abd8ba558fe4ed906f5e9148db1cef3b27c547d5e2baf76e752cb778807193",
+   "bytes": 825377,
+   "retrieved_at": "2026-12-15T23:12:30Z"
+  },
+  "mos/NBS/KIAH_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KIAH&model=NBS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "72a38155f1dcd456281695740352be6713638061bff7bb378655ee8abaaf71cc",
+   "bytes": 794465,
+   "retrieved_at": "2026-12-15T23:12:37Z"
+  },
+  "mos/NBS/KIAH_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KIAH&model=NBS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "956b3877bc12a1aca7ca97895fffad969766dcf2914c9db56dff9090a7002668",
+   "bytes": 819163,
+   "retrieved_at": "2026-12-15T23:12:44Z"
+  },
+  "mos/NBS/KIAH_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KIAH&model=NBS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "1f200e0a32026852ab78d8004cef98cf2693bff331cd50b41d251cc7a05d2af8",
+   "bytes": 836199,
+   "retrieved_at": "2026-12-15T23:12:52Z"
+  },
+  "mos/NBS/KIAH_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KIAH&model=NBS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "fc563627dea3e86bca0e40faf2a4f18ec5547f86eb96dd1e832ce4935ecc1b8d",
+   "bytes": 827766,
+   "retrieved_at": "2026-12-15T23:12:58Z"
+  },
+  "mos/NBS/KIAH_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KIAH&model=NBS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "7cfa625235cc89a9c81674cb0075aa34193475aafdb174187e5821a66b5e2e6b",
+   "bytes": 791711,
+   "retrieved_at": "2026-12-15T23:13:04Z"
+  },
+  "mos/NBS/KINK_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KINK&model=NBS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "a818b0593b3ea199b3132ead9e05f3ecf511189f0a1cfe2442802f61c9091353",
+   "bytes": 63870,
+   "retrieved_at": "2026-12-15T23:21:53Z"
+  },
+  "mos/NBS/KINK_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KINK&model=NBS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "d811a8b8426f0928a74c7e758f026169dff2cd67e1a468d1a62bb84a94a2b2de",
+   "bytes": 443744,
+   "retrieved_at": "2026-12-15T23:22:01Z"
+  },
+  "mos/NBS/KINK_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KINK&model=NBS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "cfa9d9085f06b38e77e4371412547776734ec8cea70be121266fb8ad52a164d2",
+   "bytes": 663573,
+   "retrieved_at": "2026-12-15T23:22:09Z"
+  },
+  "mos/NBS/KINK_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KINK&model=NBS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "e3b19763f875737883fc44f0d240ea57e491b3e4936b4da02af0a28f4574bbc5",
+   "bytes": 770978,
+   "retrieved_at": "2026-12-15T23:22:16Z"
+  },
+  "mos/NBS/KINK_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KINK&model=NBS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "a35fd8d28b676e61de5ff350242cadb17955f5c50571c5fb27a3226db624d27f",
+   "bytes": 760011,
+   "retrieved_at": "2026-12-15T23:22:24Z"
+  },
+  "mos/NBS/KINK_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KINK&model=NBS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "0cc79d1d711693b00d4eaf567b7a2905bba4814791cd29114cb9296000db225b",
+   "bytes": 762882,
+   "retrieved_at": "2026-12-15T23:22:31Z"
+  },
+  "mos/NBS/KINK_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KINK&model=NBS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "345b4e55aeec4c6c3bcf7afddfac1eb77ede1baf80b5c2ee043253d88d6d6b4f",
+   "bytes": 741471,
+   "retrieved_at": "2026-12-15T23:22:39Z"
+  },
+  "mos/NBS/KINK_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KINK&model=NBS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "4390cf5864f052172b41d1fd59694ddd7570eb13c01a65b5f3663d8cefec24b5",
+   "bytes": 753330,
+   "retrieved_at": "2026-12-15T23:22:46Z"
+  },
+  "mos/NBS/KINK_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KINK&model=NBS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "b0730f121b00ec01e7fc2107442b106fc453395f435786b37354c67f2683d4aa",
+   "bytes": 745173,
+   "retrieved_at": "2026-12-15T23:22:53Z"
+  },
+  "mos/NBS/KJCT_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KJCT&model=NBS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "8370d858317cb35cb8eccdda84a098cd77343d4ede486a893d15ea64007c799b",
+   "bytes": 65818,
+   "retrieved_at": "2026-12-15T23:36:35Z"
+  },
+  "mos/NBS/KJCT_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KJCT&model=NBS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "20f8041b9ffaafff103bfd955677d1614ef94f4d50f2732dca34da77017d349f",
+   "bytes": 446460,
+   "retrieved_at": "2026-12-15T23:36:42Z"
+  },
+  "mos/NBS/KJCT_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KJCT&model=NBS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "611e6edb28dc5e1512424a6f980e9511b7d6ccf4e0fb3c97ef07b990e59312d7",
+   "bytes": 684056,
+   "retrieved_at": "2026-12-15T23:36:50Z"
+  },
+  "mos/NBS/KJCT_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KJCT&model=NBS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "40c3c3d87374b44572f94b07507292618f84707e6140727206164263d49b3b1b",
+   "bytes": 796887,
+   "retrieved_at": "2026-12-15T23:36:57Z"
+  },
+  "mos/NBS/KJCT_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KJCT&model=NBS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "8ff0c4df847aa38fd253a692ae591d0c7813e3d3e7c006b7aafbcfa9f96b21a2",
+   "bytes": 777560,
+   "retrieved_at": "2026-12-15T23:37:05Z"
+  },
+  "mos/NBS/KJCT_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KJCT&model=NBS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "b07c4487c149c3536841349e1579f41b0a04fcae59ab28ea7812f8115428eb38",
+   "bytes": 789764,
+   "retrieved_at": "2026-12-15T23:37:12Z"
+  },
+  "mos/NBS/KJCT_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KJCT&model=NBS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "daa59609446ee662d7c5356b870dc03ed3de42911f4523f9e154401ed4f71763",
+   "bytes": 789602,
+   "retrieved_at": "2026-12-15T23:37:19Z"
+  },
+  "mos/NBS/KJCT_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KJCT&model=NBS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "36c961ef04aa6201377c9e61c1ccd9796900d233834f8c00c63bdaa0138c0a13",
+   "bytes": 773895,
+   "retrieved_at": "2026-12-15T23:37:27Z"
+  },
+  "mos/NBS/KJCT_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KJCT&model=NBS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "8711801d6e2f544008efb6d509484ba389c4bc8089fa621ad446fa5d5448a54b",
+   "bytes": 760679,
+   "retrieved_at": "2026-12-15T23:37:34Z"
+  },
+  "mos/NBS/KLFK_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLFK&model=NBS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "78346d302c593050be1fea8f969330a416a2b6aef9d5d275099968965ddf50a3",
+   "bytes": 66293,
+   "retrieved_at": "2026-12-15T23:17:05Z"
+  },
+  "mos/NBS/KLFK_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLFK&model=NBS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "e829583f1e71d3cd653023c2db8f2e8b6dd2ac0db20806ec745f0e082e975cf7",
+   "bytes": 446536,
+   "retrieved_at": "2026-12-15T23:17:12Z"
+  },
+  "mos/NBS/KLFK_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLFK&model=NBS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "799f4be8268cddbfd235da9c688229ed3dcb04746df7cb9676a106ded33f71bf",
+   "bytes": 701570,
+   "retrieved_at": "2026-12-15T23:17:20Z"
+  },
+  "mos/NBS/KLFK_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLFK&model=NBS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "cda26b004a2aff8271c3044b57e534607293367be7db351bcfb79d02031cec8b",
+   "bytes": 825162,
+   "retrieved_at": "2026-12-15T23:17:31Z"
+  },
+  "mos/NBS/KLFK_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLFK&model=NBS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "6591e6d106b722236267cb8e6dc9019e4688f409f1112bd5554062833b720a23",
+   "bytes": 795348,
+   "retrieved_at": "2026-12-15T23:17:42Z"
+  },
+  "mos/NBS/KLFK_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLFK&model=NBS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "ae3d7aab38c2d5429e06fac69c73d9cb311867cef4637f16aaf2c2f13465cd41",
+   "bytes": 800898,
+   "retrieved_at": "2026-12-15T23:17:53Z"
+  },
+  "mos/NBS/KLFK_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLFK&model=NBS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "737dd56ea6d4dab3bb0ab7b233f401192f34437d45ad58078fb359ac231412c1",
+   "bytes": 815919,
+   "retrieved_at": "2026-12-15T23:18:16Z"
+  },
+  "mos/NBS/KLFK_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLFK&model=NBS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "4c66fca0cc6fdc8fd3c3e282bb6d9af57e73c2ce3516853a03c167c987e8fd91",
+   "bytes": 810699,
+   "retrieved_at": "2026-12-15T23:20:25Z"
+  },
+  "mos/NBS/KLFK_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLFK&model=NBS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "a2d4b2f5f67b52e55ca910cb0b3cf37b7afef6a93601e6920372ac9e170e380f",
+   "bytes": 775466,
+   "retrieved_at": "2026-12-15T23:20:33Z"
+  },
+  "mos/NBS/KLRD_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLRD&model=NBS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "cd1eaf27566bb460daa1e90255922350942c3a1ffc9fb3ea90ca7eefd3765908",
+   "bytes": 65166,
+   "retrieved_at": "2026-12-15T23:30:03Z"
+  },
+  "mos/NBS/KLRD_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLRD&model=NBS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "f079e3b40f3a25e36f76b1edd9aaf968f64a3f48e5ff5fbe2147ed9c4cf4f6c9",
+   "bytes": 433872,
+   "retrieved_at": "2026-12-15T23:30:11Z"
+  },
+  "mos/NBS/KLRD_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLRD&model=NBS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "e3e49984d7339280475cca9e8fab7acf31c6f36319c70b5301d9d009bcb02701",
+   "bytes": 673849,
+   "retrieved_at": "2026-12-15T23:30:17Z"
+  },
+  "mos/NBS/KLRD_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLRD&model=NBS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "d0cf7fdc0e1bef4990ae0d291276485890a427f44539ececbeb4a8b9a7057003",
+   "bytes": 768000,
+   "retrieved_at": "2026-12-15T23:30:24Z"
+  },
+  "mos/NBS/KLRD_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLRD&model=NBS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "488d875b0a7880d44534a79f70ddada225972f188091f118074c23625664982c",
+   "bytes": 753139,
+   "retrieved_at": "2026-12-15T23:30:31Z"
+  },
+  "mos/NBS/KLRD_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLRD&model=NBS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "cfb5407909f51220eca52d22f9132a2db04e7e1553f7125fd2f687c3ff3235b9",
+   "bytes": 772579,
+   "retrieved_at": "2026-12-15T23:30:38Z"
+  },
+  "mos/NBS/KLRD_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLRD&model=NBS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "4706e5912a4d2b587bbee17828b1f966e97b65ffb9cba25835b7bbc2b3916089",
+   "bytes": 778983,
+   "retrieved_at": "2026-12-15T23:30:44Z"
+  },
+  "mos/NBS/KLRD_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLRD&model=NBS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "2342ce47fb6686711686e615b5c9c73cc1cfa4c2aef26ac3b38681b5fec198ca",
+   "bytes": 761026,
+   "retrieved_at": "2026-12-15T23:30:51Z"
+  },
+  "mos/NBS/KLRD_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KLRD&model=NBS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "beae4298fe3f759140eea90466e067963cc60ff70eeea6bc211da3b3c1056743",
+   "bytes": 744317,
+   "retrieved_at": "2026-12-15T23:30:58Z"
+  },
+  "mos/NBS/KMAF_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMAF&model=NBS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "f62d2c2c43c20570eaa1d97ef59fb996629ceb1aa20ef81637354bc55ed8c205",
+   "bytes": 64115,
+   "retrieved_at": "2026-12-15T23:20:37Z"
+  },
+  "mos/NBS/KMAF_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMAF&model=NBS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "54c2f6a6758f30794369c8923aab4a8e29a84cfc2be968b3bc8c0633a9a8e4d1",
+   "bytes": 445145,
+   "retrieved_at": "2026-12-15T23:20:56Z"
+  },
+  "mos/NBS/KMAF_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMAF&model=NBS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "2a6904b68fd30f5bc78570277eda871e68d5bb89c229ac3262178f079c557337",
+   "bytes": 670916,
+   "retrieved_at": "2026-12-15T23:21:04Z"
+  },
+  "mos/NBS/KMAF_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMAF&model=NBS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "95ae021227bc9dac1d9a7e33ae578832f0ad07fa44fe7209e46cffa3014ba8fa",
+   "bytes": 778078,
+   "retrieved_at": "2026-12-15T23:21:12Z"
+  },
+  "mos/NBS/KMAF_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMAF&model=NBS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "4ab4384b9ef73fa350fabeaa4f10aa07a396f7d157149920605ec37da36fe337",
+   "bytes": 765192,
+   "retrieved_at": "2026-12-15T23:21:20Z"
+  },
+  "mos/NBS/KMAF_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMAF&model=NBS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "ae37a3a70bd9eb06aeabeccb70990df091c629e5a4e8876febed2fe015b6b21b",
+   "bytes": 773353,
+   "retrieved_at": "2026-12-15T23:21:28Z"
+  },
+  "mos/NBS/KMAF_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMAF&model=NBS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "82302f8d3aa949895234bcb33855fb85c537f103afec2aa2fe503380b861fb0e",
+   "bytes": 756085,
+   "retrieved_at": "2026-12-15T23:21:34Z"
+  },
+  "mos/NBS/KMAF_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMAF&model=NBS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "3802230f395c4c198eaff0382e35c4bcb1c28fef968b6a375b4600329f603abd",
+   "bytes": 764610,
+   "retrieved_at": "2026-12-15T23:21:43Z"
+  },
+  "mos/NBS/KMAF_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMAF&model=NBS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "aa4f3fad9c97832cb80fb21179fc6cb031e16b9b96ed06584127297cc9113802",
+   "bytes": 753788,
+   "retrieved_at": "2026-12-15T23:21:50Z"
+  },
+  "mos/NBS/KMFE_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMFE&model=NBS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "b982f1c0dbc77115a4c0133dda8b4575b9a88a78f0b9d9890d6ebd8d84e571a3",
+   "bytes": 65244,
+   "retrieved_at": "2026-12-15T23:28:50Z"
+  },
+  "mos/NBS/KMFE_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMFE&model=NBS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "9d24819441f4ce874f2c1ff397bf345b648c6b2ec34eb22c00b69482e000b427",
+   "bytes": 430886,
+   "retrieved_at": "2026-12-15T23:28:57Z"
+  },
+  "mos/NBS/KMFE_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMFE&model=NBS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "23ddad99f71c39bb484fa28be8132537b457f8c771dad6cdcff766aee14b9613",
+   "bytes": 676651,
+   "retrieved_at": "2026-12-15T23:29:04Z"
+  },
+  "mos/NBS/KMFE_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMFE&model=NBS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "034333d93ce3544cb16533a8d7be9f282e56163c05a1091ee6b274e414bd9c27",
+   "bytes": 780026,
+   "retrieved_at": "2026-12-15T23:29:15Z"
+  },
+  "mos/NBS/KMFE_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMFE&model=NBS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "7b2a3ca36db3288ff201e1593fe7caf37bde3cad2ead139d41bf839c377fceeb",
+   "bytes": 766051,
+   "retrieved_at": "2026-12-15T23:29:25Z"
+  },
+  "mos/NBS/KMFE_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMFE&model=NBS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "a8a07b48af6713635885ba75249aaa3b0c22a2eb560abc6d3e0fc69f7d74946b",
+   "bytes": 785029,
+   "retrieved_at": "2026-12-15T23:29:32Z"
+  },
+  "mos/NBS/KMFE_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMFE&model=NBS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "01ef9f42f73f2f36ac8f1f5cacffb0e35935391aa5f81b7b9cf3a8538a4e1fac",
+   "bytes": 800567,
+   "retrieved_at": "2026-12-15T23:29:40Z"
+  },
+  "mos/NBS/KMFE_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMFE&model=NBS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "9950f43420bafa2944f8a98ecb6f6f39f4f539cded4ca612155b3cfcf711a3ec",
+   "bytes": 780705,
+   "retrieved_at": "2026-12-15T23:29:49Z"
+  },
+  "mos/NBS/KMFE_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMFE&model=NBS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "b0708c4993fdb720fa771320c5672ccdb07dfe4f73fcf24112e1c524708cfa10",
+   "bytes": 750671,
+   "retrieved_at": "2026-12-15T23:29:59Z"
+  },
+  "mos/NBS/KMWL_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMWL&model=NBS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "a15f82fbab8b70b8718ceb0da2b3169dca6cf242da1cbd9c64ea1e10e84b5237",
+   "bytes": 65876,
+   "retrieved_at": "2026-12-15T23:26:57Z"
+  },
+  "mos/NBS/KMWL_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMWL&model=NBS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "f51579b9900d90e5cbc4eac61cbb0790dc1a06b554e9f84c45180226c42310d7",
+   "bytes": 445671,
+   "retrieved_at": "2026-12-15T23:27:03Z"
+  },
+  "mos/NBS/KMWL_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMWL&model=NBS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "3b8cbfe0254da40f6de1bf59d179fd7d7e3bd04ddbd8d4f7c89b7b54e07dd215",
+   "bytes": 691643,
+   "retrieved_at": "2026-12-15T23:27:10Z"
+  },
+  "mos/NBS/KMWL_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMWL&model=NBS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "5098bf6ca3f9fa7ad51b53594ae88805aaac9da9174e1ee74c193201f435a804",
+   "bytes": 797753,
+   "retrieved_at": "2026-12-15T23:27:17Z"
+  },
+  "mos/NBS/KMWL_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMWL&model=NBS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "91a5b717d6cfc48e75000a52848def7e17586e6bece3d904c45dc61033bdd64e",
+   "bytes": 785163,
+   "retrieved_at": "2026-12-15T23:27:23Z"
+  },
+  "mos/NBS/KMWL_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMWL&model=NBS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "3ad45680796abb3446596d823f74cabb324ad057a881ff54f1f70ae9ed75220b",
+   "bytes": 794149,
+   "retrieved_at": "2026-12-15T23:27:30Z"
+  },
+  "mos/NBS/KMWL_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMWL&model=NBS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "3727ac8cbfebfa49cd54624d55c72a679dc9baa33f2483a52d3b2ea05b681556",
+   "bytes": 788627,
+   "retrieved_at": "2026-12-15T23:27:37Z"
+  },
+  "mos/NBS/KMWL_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMWL&model=NBS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "c0433b05e3486916ef984a8c4baa546b6e5b6d36d026eda080708d3e67378b3b",
+   "bytes": 783159,
+   "retrieved_at": "2026-12-15T23:27:43Z"
+  },
+  "mos/NBS/KMWL_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KMWL&model=NBS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "962fe7cb519e649aeac99f9ab18792e638366424bb7d5f6de54f97feb3500090",
+   "bytes": 760296,
+   "retrieved_at": "2026-12-15T23:27:50Z"
+  },
+  "mos/NBS/KPRX_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KPRX&model=NBS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "2ca4263496058434c3b5e204f57d63cf81b3876bb87ae8dd4c9a71df1bfa1646",
+   "bytes": 65937,
+   "retrieved_at": "2026-12-15T23:24:00Z"
+  },
+  "mos/NBS/KPRX_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KPRX&model=NBS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "b4c6038d89c025fa1487591983c6a357c81167e38eb59f5eb925376fd10e3468",
+   "bytes": 448806,
+   "retrieved_at": "2026-12-15T23:24:07Z"
+  },
+  "mos/NBS/KPRX_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KPRX&model=NBS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "29d32145663bdc97091dcb11fa86130eab2b8ff994d4bda47ad7b24dc02798cb",
+   "bytes": 705410,
+   "retrieved_at": "2026-12-15T23:24:16Z"
+  },
+  "mos/NBS/KPRX_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KPRX&model=NBS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "359a0ac21199037c03d28ba2b81570bb3f5cd2db0b7de9380be239e2c5fdbf6c",
+   "bytes": 816686,
+   "retrieved_at": "2026-12-15T23:24:22Z"
+  },
+  "mos/NBS/KPRX_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KPRX&model=NBS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "1e1acfc52a892bade3d1eb5796d54b6192d960e209fae683b04110f7682b00d2",
+   "bytes": 799100,
+   "retrieved_at": "2026-12-15T23:24:30Z"
+  },
+  "mos/NBS/KPRX_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KPRX&model=NBS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "46781e1944bf2e1fcb0e0e08462111f85918da33eccb673aed92fe8162affa55",
+   "bytes": 800507,
+   "retrieved_at": "2026-12-15T23:24:38Z"
+  },
+  "mos/NBS/KPRX_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KPRX&model=NBS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "cc24c8450969865627c8c23346e598769645c479b9a7f1fef601dbde1a3ff45c",
+   "bytes": 808258,
+   "retrieved_at": "2026-12-15T23:24:45Z"
+  },
+  "mos/NBS/KPRX_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KPRX&model=NBS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "ac55848a659b650f08bedc1e32b72106e474b3f3d7e940c507b16444a0da355a",
+   "bytes": 806128,
+   "retrieved_at": "2026-12-15T23:24:53Z"
+  },
+  "mos/NBS/KPRX_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KPRX&model=NBS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "c2f73f47801c8cf0a9de5ea8722334d18bd9d57263a263399e60e5b961683948",
+   "bytes": 774346,
+   "retrieved_at": "2026-12-15T23:25:00Z"
+  },
+  "mos/NBS/KSAT_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSAT&model=NBS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "a740726ed6ce8760cec4b435dbb1b19e2cb63681bc686ccca86f09c0f0759d46",
+   "bytes": 65538,
+   "retrieved_at": "2026-12-15T23:33:30Z"
+  },
+  "mos/NBS/KSAT_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSAT&model=NBS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "e798bc0d52283aad8830d8ec5e6490e4228294676a180b22bc37f2518eee047c",
+   "bytes": 448408,
+   "retrieved_at": "2026-12-15T23:33:36Z"
+  },
+  "mos/NBS/KSAT_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSAT&model=NBS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "b9020867c30593f8ffd9c58d4359c466c970c4ccbc22ab1d2dc95b34d33ac03a",
+   "bytes": 694191,
+   "retrieved_at": "2026-12-15T23:33:43Z"
+  },
+  "mos/NBS/KSAT_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSAT&model=NBS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "0f2fa251b268718c6ac8de275c33bed4a5f28e36eeeffbdc1fef0699c80d9ffb",
+   "bytes": 809688,
+   "retrieved_at": "2026-12-15T23:33:51Z"
+  },
+  "mos/NBS/KSAT_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSAT&model=NBS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "12a0206c821f2b9bd5299245fd8040f530c5fb4d52f98a05413b035ceb0174a4",
+   "bytes": 786388,
+   "retrieved_at": "2026-12-15T23:33:58Z"
+  },
+  "mos/NBS/KSAT_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSAT&model=NBS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "6d1c18f02116711dab18d48d33e30412ef92269a9575fa4203c118ef1c87b9a1",
+   "bytes": 806363,
+   "retrieved_at": "2026-12-15T23:34:05Z"
+  },
+  "mos/NBS/KSAT_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSAT&model=NBS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "ee485487bec86b8b2a9c72a4ac5d7534d7d811c11e141e502856f288cefa00c9",
+   "bytes": 814038,
+   "retrieved_at": "2026-12-15T23:34:12Z"
+  },
+  "mos/NBS/KSAT_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSAT&model=NBS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "01421cbf2884d34c30a1812c01bf2793937718ce3da28ea5526d87ee7c4629a7",
+   "bytes": 805917,
+   "retrieved_at": "2026-12-15T23:34:19Z"
+  },
+  "mos/NBS/KSAT_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSAT&model=NBS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "08832178e4ee6c1846a2d8808a58fdd5663176342a14c163a9fb9b6d598e95ad",
+   "bytes": 779168,
+   "retrieved_at": "2026-12-15T23:34:26Z"
+  },
+  "mos/NBS/KSJT_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSJT&model=NBS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "62f023d78dc29b705d1d602792230a351d9b810254a87a6e052ca8be9f29d839",
+   "bytes": 64481,
+   "retrieved_at": "2026-12-15T23:35:32Z"
+  },
+  "mos/NBS/KSJT_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSJT&model=NBS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "833dff1095d875d7e57f37085b9ca66c93b979cd60516885b4154f21ee2914f0",
+   "bytes": 442510,
+   "retrieved_at": "2026-12-15T23:35:39Z"
+  },
+  "mos/NBS/KSJT_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSJT&model=NBS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "e2c3d73b0bf92564c88e1b307567bf408c1a40bd6596d6dc3a66b9e3aa89a8df",
+   "bytes": 681168,
+   "retrieved_at": "2026-12-15T23:35:47Z"
+  },
+  "mos/NBS/KSJT_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSJT&model=NBS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "9513e35a75b31002a30f85fc26dab845bcbf914c2fc0e977a5f3f6fb3eb2c089",
+   "bytes": 789455,
+   "retrieved_at": "2026-12-15T23:35:54Z"
+  },
+  "mos/NBS/KSJT_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSJT&model=NBS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "a9efe8117b28e00492a6016cffb7203bc9e924fae02ab66a0341ca4165d24140",
+   "bytes": 769799,
+   "retrieved_at": "2026-12-15T23:36:01Z"
+  },
+  "mos/NBS/KSJT_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSJT&model=NBS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "e05f5b4411cc2c09c7289a4bbf96ef04eaeb1654c54ca28a2cd3c51aa9256464",
+   "bytes": 783856,
+   "retrieved_at": "2026-12-15T23:36:08Z"
+  },
+  "mos/NBS/KSJT_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSJT&model=NBS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "31b082beeed12264690188a246e6a91494a296fa220c05ec2458ddedfc324a14",
+   "bytes": 774034,
+   "retrieved_at": "2026-12-15T23:36:17Z"
+  },
+  "mos/NBS/KSJT_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSJT&model=NBS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "338fe9eea51dc2ad108a6605f4cb6e67be1fbcebea6ea82e832eb631c4e3940f",
+   "bytes": 763248,
+   "retrieved_at": "2026-12-15T23:36:24Z"
+  },
+  "mos/NBS/KSJT_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSJT&model=NBS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "68abbd2b98569a7334d7fa485dd300555fe9052fb6514833d4984d950dfcd517",
+   "bytes": 755059,
+   "retrieved_at": "2026-12-15T23:36:31Z"
+  },
+  "mos/NBS/KSPS_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSPS&model=NBS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "a110dff7de65a6509cb3f7f0ff43bcba2797dea2ef93db2ac2fce6690dbd4eb4",
+   "bytes": 66086,
+   "retrieved_at": "2026-12-15T23:22:57Z"
+  },
+  "mos/NBS/KSPS_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSPS&model=NBS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "f003a3d307de4c89fd0a7d9206a2dc9d0f01abed786ae3d6b9a7dacd5bff3c5d",
+   "bytes": 450926,
+   "retrieved_at": "2026-12-15T23:23:04Z"
+  },
+  "mos/NBS/KSPS_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSPS&model=NBS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "8aff8964bc9b1df62bb1f6d2d98f21ec82c133c4ff1568d8c30ae29975e8e26f",
+   "bytes": 697231,
+   "retrieved_at": "2026-12-15T23:23:13Z"
+  },
+  "mos/NBS/KSPS_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSPS&model=NBS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "b4bcd18ec7c7f0e57fad9b59e787ad44859ba5df0eadc0febe41c2d4159a34a1",
+   "bytes": 793217,
+   "retrieved_at": "2026-12-15T23:23:21Z"
+  },
+  "mos/NBS/KSPS_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSPS&model=NBS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "974ed1ae79645d72f6d652951c2988e9bd9867e1d38bb556ba688aae800a7b64",
+   "bytes": 786889,
+   "retrieved_at": "2026-12-15T23:23:28Z"
+  },
+  "mos/NBS/KSPS_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSPS&model=NBS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "93cf186647d766b4cd49401234051b88ec813d33a0be8c6d7b86a6ae37796ed0",
+   "bytes": 789523,
+   "retrieved_at": "2026-12-15T23:23:35Z"
+  },
+  "mos/NBS/KSPS_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSPS&model=NBS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "2cf6c103bc53fd306f798a04c7899d9ca482b7404b794aff0b789b120edbca4c",
+   "bytes": 780724,
+   "retrieved_at": "2026-12-15T23:23:42Z"
+  },
+  "mos/NBS/KSPS_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSPS&model=NBS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "2d98b7c1e846b8d7baa38cb45984ee8341128aa186dbb8974c2ff7e02da37e83",
+   "bytes": 785601,
+   "retrieved_at": "2026-12-15T23:23:49Z"
+  },
+  "mos/NBS/KSPS_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KSPS&model=NBS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "dad84dcd5635cc8c00a250db7276f039fbb38f534716dc26ca08d79c6764880c",
+   "bytes": 761958,
+   "retrieved_at": "2026-12-15T23:23:57Z"
+  },
+  "mos/NBS/KTYR_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KTYR&model=NBS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "9d1c8f3fb03824000a3708be67a8d3806cc8f5c7a4394d295201083cfe54d706",
+   "bytes": 65433,
+   "retrieved_at": "2026-12-15T23:16:00Z"
+  },
+  "mos/NBS/KTYR_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KTYR&model=NBS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "b0fec940cad6da2a4bb17e70e50599d41406fb5f9f4c7031841580ed94dae0ea",
+   "bytes": 443238,
+   "retrieved_at": "2026-12-15T23:16:07Z"
+  },
+  "mos/NBS/KTYR_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KTYR&model=NBS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "9c271fab787244accdd2602998875ded7e2cbef562cb8cafdee5392581c9b5fa",
+   "bytes": 698664,
+   "retrieved_at": "2026-12-15T23:16:15Z"
+  },
+  "mos/NBS/KTYR_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KTYR&model=NBS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "f68f4c08b7533e972323b5578b3d4ea1772414262b7f23627913ea015dcb255a",
+   "bytes": 812612,
+   "retrieved_at": "2026-12-15T23:16:21Z"
+  },
+  "mos/NBS/KTYR_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KTYR&model=NBS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "40390a45d4a88584661a9ceac3efa92dfc5bf7425cf9cbf27179f038992b34ce",
+   "bytes": 789728,
+   "retrieved_at": "2026-12-15T23:16:28Z"
+  },
+  "mos/NBS/KTYR_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KTYR&model=NBS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "75819003cea8ec8b8aced9c977a46cc9cbe1ed9e2b25cea4c4586a9c99fbbcda",
+   "bytes": 798164,
+   "retrieved_at": "2026-12-15T23:16:37Z"
+  },
+  "mos/NBS/KTYR_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KTYR&model=NBS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "10b249f0d258117a9df90fd4b8a432f52bbb2c0eabac1119be3db9281732aab3",
+   "bytes": 812130,
+   "retrieved_at": "2026-12-15T23:16:44Z"
+  },
+  "mos/NBS/KTYR_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KTYR&model=NBS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "e7c581ba24c1112ad494a3e6a00cc1d888a3426a0101c3e0b67d3cebc26e447c",
+   "bytes": 803195,
+   "retrieved_at": "2026-12-15T23:16:54Z"
+  },
+  "mos/NBS/KTYR_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KTYR&model=NBS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "87145fd2e37cde456169e8c8a294404cbc1c5f6bfb242133bab3810198c675b1",
+   "bytes": 770261,
+   "retrieved_at": "2026-12-15T23:17:01Z"
+  },
+  "mos/NBS/KVCT_2018.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KVCT&model=NBS&sts=2018-01-01T00%3A00Z&ets=2019-01-01T00%3A00Z&format=csv",
+   "sha256": "7c49ddac4ee803fe718d84c1fc0023c5ea71eaccb10cbd8b208074a3f07ae42a",
+   "bytes": 67342,
+   "retrieved_at": "2026-12-15T23:15:02Z"
+  },
+  "mos/NBS/KVCT_2019.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KVCT&model=NBS&sts=2019-01-01T00%3A00Z&ets=2020-01-01T00%3A00Z&format=csv",
+   "sha256": "c3d2308f03756b40be45dbe2784ac75d29c502187f9db4f39ecb6427193dd6ee",
+   "bytes": 450433,
+   "retrieved_at": "2026-12-15T23:15:08Z"
+  },
+  "mos/NBS/KVCT_2020.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KVCT&model=NBS&sts=2020-01-01T00%3A00Z&ets=2021-01-01T00%3A00Z&format=csv",
+   "sha256": "89e58329fce3386fb5303b37afb046774d2455a8914cc022eb84563d6ffd49e7",
+   "bytes": 699079,
+   "retrieved_at": "2026-12-15T23:15:16Z"
+  },
+  "mos/NBS/KVCT_2021.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KVCT&model=NBS&sts=2021-01-01T00%3A00Z&ets=2022-01-01T00%3A00Z&format=csv",
+   "sha256": "2472358c12734f6e8c077056a69c520d1a22b3e0a9935e66ac18a90dfd5e45cc",
+   "bytes": 819925,
+   "retrieved_at": "2026-12-15T23:15:23Z"
+  },
+  "mos/NBS/KVCT_2022.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KVCT&model=NBS&sts=2022-01-01T00%3A00Z&ets=2023-01-01T00%3A00Z&format=csv",
+   "sha256": "7b29f65ef9582724712d6a49193da48a9f3377acea68ab27e70c8a9d73b5fee9",
+   "bytes": 799628,
+   "retrieved_at": "2026-12-15T23:15:30Z"
+  },
+  "mos/NBS/KVCT_2023.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KVCT&model=NBS&sts=2023-01-01T00%3A00Z&ets=2024-01-01T00%3A00Z&format=csv",
+   "sha256": "33744c11247cf68ef3681a92b0901007d6b6aaf8fdb7e004e8bc40728b9bdf1b",
+   "bytes": 808974,
+   "retrieved_at": "2026-12-15T23:15:37Z"
+  },
+  "mos/NBS/KVCT_2024.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KVCT&model=NBS&sts=2024-01-01T00%3A00Z&ets=2025-01-01T00%3A00Z&format=csv",
+   "sha256": "e1dd122cf5fbedbe4c8a1231534dabb2b615d15d79d079b1001d1da470481009",
+   "bytes": 825123,
+   "retrieved_at": "2026-12-15T23:15:44Z"
+  },
+  "mos/NBS/KVCT_2025.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KVCT&model=NBS&sts=2025-01-01T00%3A00Z&ets=2026-01-01T00%3A00Z&format=csv",
+   "sha256": "aa7a1b7e66398ddbf5729e9c7373eb2b86a4c67976c0609f1e69e0d9270d8f88",
+   "bytes": 815660,
+   "retrieved_at": "2026-12-15T23:15:50Z"
+  },
+  "mos/NBS/KVCT_2026.csv.gz": {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py?station=KVCT&model=NBS&sts=2026-01-01T00%3A00Z&ets=2026-12-01T00%3A00Z&format=csv",
+   "sha256": "0fc0e60c4e4df4321047a8e3c789e6ec06eca8909b2269b911ed9d9144b30f77",
+   "bytes": 786367,
+   "retrieved_at": "2026-12-15T23:15:57Z"
+  }
+ }
+}

@@ -132,7 +132,7 @@ class NetworkFeed:
         """The newest complete morning run of each model from the day before delivery."""
         eve = day - timedelta(days=1)
         parts = []
-        for model, cycles in (("GFS", (12, 6, 0)), ("NBS", (13, 12, 7, 6, 1, 0))):
+        for model, cycles in (("GFS", (12, 6, 0)), ("NBS", (12, 13, 6, 7, 0, 1))):
             for cycle in cycles:
                 run = datetime(eve.year, eve.month, eve.day, cycle, tzinfo=UTC)
                 table = mos.fetch_run(self.http, model, run, ALL_STATIONS, self._weather_pace)
