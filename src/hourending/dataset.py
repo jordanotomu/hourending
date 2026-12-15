@@ -96,7 +96,7 @@ def build_subregion(raw: Path) -> pd.DataFrame:
     An hour counts only if all eight zones are present and none has jumped to less than half or
     more than double the same hour a day either side.
     """
-    table = pd.concat([eia930.read_subregion(p) for p in _csvs(raw, "SUBREGION")])
+    table: pd.DataFrame = pd.concat([eia930.read_subregion(p) for p in _csvs(raw, "SUBREGION")])
     table = table.reindex(pd.date_range(table.index[0], table.index[-1], freq="h"))[list(ZONES)]
     nearby = pd.concat([table.shift(24), table.shift(-24)]).groupby(level=0).mean()
     plausible = (table > 0.5 * nearby) & (table < 2 * nearby) | nearby.isna()
@@ -147,7 +147,8 @@ def morning_runs(forecasts: pd.DataFrame) -> pd.DataFrame:
     """Keep runs the issue job could have used, out to the end of the following Central day."""
     lead = forecasts["valid"] - forecasts["run"]
     keep = (forecasts["run"].dt.hour <= LAST_RUN_HOUR) & (lead <= pd.Timedelta(hours=54))
-    return forecasts[keep]
+    morning: pd.DataFrame = forecasts.loc[keep]
+    return morning
 
 
 def build_weather(raw: Path) -> pd.DataFrame:

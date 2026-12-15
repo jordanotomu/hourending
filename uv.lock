@@ -106,6 +106,7 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "httpx" },
+    { name = "joblib" },
     { name = "numpy" },
     { name = "pandas" },
     { name = "pyarrow" },
@@ -126,6 +127,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "httpx", specifier = ">=0.28" },
+    { name = "joblib", specifier = ">=1.4" },
     { name = "numpy", specifier = ">=2.2" },
     { name = "pandas", specifier = ">=2.3,<4" },
     { name = "pyarrow", specifier = ">=19" },

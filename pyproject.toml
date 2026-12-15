@@ -8,6 +8,7 @@ authors = [{ name = "Jordan Otomu" }]
 requires-python = ">=3.13,<3.14"
 dependencies = [
     "httpx>=0.28",
+    "joblib>=1.4",
     "numpy>=2.2",
     "pandas>=2.3,<4",
     "pyarrow>=19",
@@ -50,7 +51,7 @@ mypy_path = "src"
 warn_unreachable = true
 
 [[tool.mypy.overrides]]
-module = ["sklearn.*", "python_calamine.*", "pyarrow.*"]
+module = ["joblib.*", "sklearn.*", "python_calamine.*", "pyarrow.*"]
 ignore_missing_imports = true
 
 [tool.pytest.ini_options]

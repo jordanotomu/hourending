@@ -123,5 +123,5 @@ def read(path: Path, month: str) -> pd.DataFrame:
         parts.append(values[central.dt.strftime("%Y-%m") == month])
     if not parts:
         raise ValueError(f"{path.name}: no zone sheets in {list(sheets)}")
-    combined = pd.concat(parts, ignore_index=True)
-    return combined.drop_duplicates(["hour", "zone"])
+    combined: pd.DataFrame = pd.concat(parts, ignore_index=True)
+    return combined[~combined.duplicated(["hour", "zone"])]
