@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Method | hourending</title>
+  <meta name="description" content="What the model knows at 14:30, how it forecasts, and how it was kept honest.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script type="module" src="/src/pages/method.ts"></script>
+</head>
+<body>
+  <!-- header -->
+  <main id="main">
+    <section class="lead">
+      <h1>How the forecast is made, and kept honest</h1>
+      <p class="intro">Forecast every hour of tomorrow, Central time, for Texas and its eight weather zones. Issue it by 14:30 today. Use nothing that was not public by then.</p>
+    </section>
+
+    <section class="split">
+      <div class="aside">
+        <h2>What is known at 14:30</h2>
+        <p>ERCOT's own forecast for tomorrow comes out at 14:30, so that is the deadline both are held to.</p>
+      </div>
+      <figure>
+        <div class="scroll-x" id="known" tabindex="0" role="region" aria-label="Timeline, scrolls sideways on small screens"></div>
+        <figcaption>ERCOT's forecasters see this morning's load. This model does not use it, because the archives do not record when each hour became public, and an input that cannot be shown to have been on time is not used.</figcaption>
+      </figure>
+    </section>
+
+    <section class="split">
+      <div class="aside"><h2>The model</h2></div>
+      <div class="prose">
+        <p>Each zone gets its own forecast, in two steps. The system forecast is their sum.</p>
+        <ol>
+          <li><b>A regression for each hour of the day.</b> Load against temperature, humidity, wind, cloud, weekday, holidays and season. Temperature bends at fixed points, so heating and cooling have their own slopes. It is then shifted by how far off it has been over the past week.</li>
+          <li><b>Boosted trees on what is left.</b> They see the same weather, plus the regression's recent errors, and learn where it goes wrong. Five sets of trees give the middle of the forecast and the edges of the two ranges.</li>
+        </ol>
+        <p>Everything is refitted on the first of each month, because Texas load is growing quickly and a model from two years ago is already wrong.</p>
+      </div>
+    </section>
+
+    <section class="split">
+      <div class="aside"><h2>Why the ranges can be trusted</h2></div>
+      <div class="prose">
+        <p>A model's own idea of its uncertainty is usually too narrow. So each day the ranges are checked against recent outcomes and moved until they would have held the right share of them. This is conformal calibration. It assumes nothing about the shape of the errors, only that the next few days resemble the last few months.</p>
+        <p>That assumption fails exactly when it matters most: in the first days of weather the recent past does not contain.</p>
+      </div>
+    </section>
+
+    <section class="split">
+      <div class="aside"><h2>Why not just use the actual weather?</h2></div>
+      <div class="prose">
+        <p>Because nobody has it the day before. Testing on measured weather is the most common way load forecasts are made to look good. This project trains and tests on the bulletins the National Weather Service issued at the time, stored by the hour of the run.</p>
+        <p>The backtest page shows what perfect weather would be worth.</p>
+      </div>
+    </section>
+
+    <section class="split">
+      <div class="aside"><h2>How cheating was ruled out</h2></div>
+      <div class="prose">
+        <ul>
+          <li>Every input carries the time it became public. One that is late raises an error, so a leaking model cannot be built.</li>
+          <li>A test replaces everything published after the deadline with garbage and requires the forecast not to change by a single bit.</li>
+          <li>Choices were made on 2019 to 2021. The test years needed a frozen configuration to open, and each opening is logged in the repository.</li>
+          <li>Both forecasts are scored on the same hours of the same series: the one ERCOT's forecast is aimed at.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="split">
+      <div class="aside"><h2>The live record</h2></div>
+      <div class="prose">
+        <p>A scheduled job issues tomorrow's forecast around midday and commits it. Nothing is edited afterwards, and the commit history proves it. If the job runs late, the forecast is marked late and left out of the averages. If it does not run, the day is missing.</p>
+        <p>The full write-up, with every experiment that was tried, is in the <a href="https://github.com/jordanotomu/hourending/tree/main/docs">repository's docs</a>.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site">
+    <p>Data: ERCOT, EIA-930, and National Weather Service bulletins archived by the Iowa Environmental Mesonet. Not affiliated with ERCOT. Do not use this to operate anything.</p>
+    <p><a href="https://github.com/jordanotomu/hourending">Source and full write-up</a></p>
+  </footer>
+</body>
+</html>

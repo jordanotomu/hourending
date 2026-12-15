@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The live record against ERCOT | hourending</title>
+  <meta name="description" content="Every forecast issued before the day began, scored against what happened and against ERCOT.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script type="module" src="/src/pages/record.ts"></script>
+</head>
+<body>
+  <!-- header -->
+  <main id="main">
+    <section class="lead">
+      <h1>Live record against ERCOT</h1>
+      <p class="intro">Each forecast here was committed before its day began, and no file is ever edited. ERCOT is scored on its 14:30 issue, the last before the same deadline.</p>
+    </section>
+    <div id="record"></div>
+  </main>
+  <footer class="site">
+    <p>Data: ERCOT, EIA-930, and National Weather Service bulletins archived by the Iowa Environmental Mesonet. Not affiliated with ERCOT. Do not use this to operate anything.</p>
+    <p><a href="https://github.com/jordanotomu/hourending">Source and full write-up</a></p>
+  </footer>
+</body>
+</html>

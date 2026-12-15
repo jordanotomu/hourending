@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Texas electricity demand for tomorrow, hour by hour | hourending</title>
+  <meta name="description" content="Day-ahead hourly electricity demand forecasts for Texas, scored every day against the grid operator.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script type="module" src="/src/pages/forecast.ts"></script>
+</head>
+<body>
+  <!-- header -->
+  <main id="main">
+    <section class="lead">
+      <h1 id="title">Texas electricity demand, hour by hour</h1>
+      <p id="status" class="status"></p>
+    </section>
+    <div id="strip"></div>
+    <section class="split" id="summary"></section>
+    <section id="zones"></section>
+  </main>
+  <footer class="site">
+    <p>Data: ERCOT, EIA-930, and National Weather Service bulletins archived by the Iowa Environmental Mesonet. Not affiliated with ERCOT. Do not use this to operate anything.</p>
+    <p><a href="https://github.com/jordanotomu/hourending">Source and full write-up</a></p>
+  </footer>
+</body>
+</html>
