@@ -1,5 +1,65 @@
 {
  "files": {
+  "ghcnh/KABI_2017.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2017/psv/GHCNh_USW00013962_2017.psv",
+   "sha256": "59e3e483b773b15e98a4f3ecfdb71414e9aad7c4d9aa7aa3e4cc3730fd49e7f0",
+   "bytes": 64304,
+   "retrieved_at": "2026-12-15T23:02:25Z"
+  },
+  "ghcnh/KABI_2018.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2018/psv/GHCNh_USW00013962_2018.psv",
+   "sha256": "29a4df89ae2366fefba46081da0780eae8d904cba4d7aa7f22801384056837f7",
+   "bytes": 65870,
+   "retrieved_at": "2026-12-15T23:02:28Z"
+  },
+  "ghcnh/KABI_2019.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2019/psv/GHCNh_USW00013962_2019.psv",
+   "sha256": "04455391bc52acb11c33191f23056429e47bbdc7250c2bc37d765aa19a53d9f3",
+   "bytes": 65536,
+   "retrieved_at": "2026-12-15T23:02:31Z"
+  },
+  "ghcnh/KABI_2020.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2020/psv/GHCNh_USW00013962_2020.psv",
+   "sha256": "097ba8c3b66c425e3b3d1563ce355ef1e40a1148f2b3b4c84439a7937c6dc2b8",
+   "bytes": 66327,
+   "retrieved_at": "2026-12-15T23:02:34Z"
+  },
+  "ghcnh/KABI_2021.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2021/psv/GHCNh_USW00013962_2021.psv",
+   "sha256": "428dd7cbab346e1a1cb45b3720904578cebef68bd265fba9b3d8ff6b8c9db4c6",
+   "bytes": 66181,
+   "retrieved_at": "2026-12-15T23:02:38Z"
+  },
+  "ghcnh/KABI_2022.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2022/psv/GHCNh_USW00013962_2022.psv",
+   "sha256": "3ac44c7fc8104b85274af595b6e0cce21b29b6f5d3b72154e1a15f0ef215a7b5",
+   "bytes": 64437,
+   "retrieved_at": "2026-12-15T23:02:41Z"
+  },
+  "ghcnh/KABI_2023.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2023/psv/GHCNh_USW00013962_2023.psv",
+   "sha256": "cd71d5d1db4d85356a7078db902df2323b4043f77fe26f017f4ed84bab36659a",
+   "bytes": 66288,
+   "retrieved_at": "2026-12-15T23:02:44Z"
+  },
+  "ghcnh/KABI_2024.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2024/psv/GHCNh_USW00013962_2024.psv",
+   "sha256": "de0c6fd75395149f8f9f35fb4a3713a66ff1ad1d5c1d13222011324cbb3a79cc",
+   "bytes": 70828,
+   "retrieved_at": "2026-12-15T23:02:49Z"
+  },
+  "ghcnh/KABI_2025.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2025/psv/GHCNh_USW00013962_2025.psv",
+   "sha256": "7653155629d8b12c1c4305be8b34cd85c33d994795a04f9d925b0775ac786f6c",
+   "bytes": 69756,
+   "retrieved_at": "2026-12-15T23:02:53Z"
+  },
+  "ghcnh/KABI_2026.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2026/psv/GHCNh_USW00013962_2026.psv",
+   "sha256": "b3f5922b7ae79777b227749844b97cf84144e43c6f1603ca06108342a3f3e13f",
+   "bytes": 234250,
+   "retrieved_at": "2026-12-15T23:03:00Z"
+  },
   "ghcnh/KACT_2017.csv.gz": {
    "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2017/psv/GHCNh_USW00013959_2017.psv",
    "sha256": "c08ea02488eaec5565781db623259335a757fe9355b13475ae5ed1bf609bb375",
@@ -11,6 +71,234 @@
    "sha256": "d939837cefa8363a10cb24727386afe9746dadbf9fd36e16931a13acca92519e",
    "bytes": 69015,
    "retrieved_at": "2026-12-15T22:57:58Z"
+  },
+  "ghcnh/KACT_2019.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2019/psv/GHCNh_USW00013959_2019.psv",
+   "sha256": "92c755a85aef2b44fb4d0aedaecf9ea2af4bd102a14e7777cd3e631605b2a137",
+   "bytes": 68021,
+   "retrieved_at": "2026-12-15T22:58:01Z"
+  },
+  "ghcnh/KACT_2020.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2020/psv/GHCNh_USW00013959_2020.psv",
+   "sha256": "f3e971c9661e8362369733b7b4f4794d5c2fcbfc36729d0af1d960263d825dff",
+   "bytes": 69331,
+   "retrieved_at": "2026-12-15T22:58:04Z"
+  },
+  "ghcnh/KACT_2021.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2021/psv/GHCNh_USW00013959_2021.psv",
+   "sha256": "fd2a33d0576b73605759ae9e667ed28f6a51cc2455ecf21a004f17c80603b408",
+   "bytes": 68738,
+   "retrieved_at": "2026-12-15T22:58:08Z"
+  },
+  "ghcnh/KACT_2022.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2022/psv/GHCNh_USW00013959_2022.psv",
+   "sha256": "6d7602f82d8e21cfaf201f3cc259d36fd0ad735d1cf547f517f7778bb9c3ffa5",
+   "bytes": 65398,
+   "retrieved_at": "2026-12-15T22:58:11Z"
+  },
+  "ghcnh/KACT_2023.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2023/psv/GHCNh_USW00013959_2023.psv",
+   "sha256": "b8e0f357ea89d7e93afb47072f4239acfc68c9b8369968d9d760149041e7fdd0",
+   "bytes": 67724,
+   "retrieved_at": "2026-12-15T22:58:14Z"
+  },
+  "ghcnh/KACT_2024.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2024/psv/GHCNh_USW00013959_2024.psv",
+   "sha256": "cc24a0aceb3a511ac40cf82c705a9d7ebbd2a394a6024866cfa2dfcf0d5959b3",
+   "bytes": 73019,
+   "retrieved_at": "2026-12-15T22:58:17Z"
+  },
+  "ghcnh/KACT_2025.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2025/psv/GHCNh_USW00013959_2025.psv",
+   "sha256": "12efea0545ac6735a682e7e76270084d8a5ab9f2f9df74ad8ab48ab00e02040c",
+   "bytes": 62180,
+   "retrieved_at": "2026-12-15T22:58:25Z"
+  },
+  "ghcnh/KACT_2026.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2026/psv/GHCNh_USW00013959_2026.psv",
+   "sha256": "5f1709ede63ae992eb0d7e8bf733ca852b9ce5a34ce14c2ef61f56ae7d5489db",
+   "bytes": 242924,
+   "retrieved_at": "2026-12-15T22:58:34Z"
+  },
+  "ghcnh/KAUS_2017.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2017/psv/GHCNh_USW00013904_2017.psv",
+   "sha256": "5c1088c1966dc79c28bb2b975ec7817a078abb8f8ce1b40e9b5428eea16987f9",
+   "bytes": 63554,
+   "retrieved_at": "2026-12-15T23:01:04Z"
+  },
+  "ghcnh/KAUS_2018.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2018/psv/GHCNh_USW00013904_2018.psv",
+   "sha256": "472e207d41c92a07fcc7f9926e035afa05da9c5363ce8f6bf78fd490b3ddbae8",
+   "bytes": 63763,
+   "retrieved_at": "2026-12-15T23:01:07Z"
+  },
+  "ghcnh/KAUS_2019.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2019/psv/GHCNh_USW00013904_2019.psv",
+   "sha256": "de11cc39ec035a01b4d48cff0b6e489e8fa111fbf08ef58c7360fcedb27a3c1c",
+   "bytes": 62317,
+   "retrieved_at": "2026-12-15T23:01:10Z"
+  },
+  "ghcnh/KAUS_2020.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2020/psv/GHCNh_USW00013904_2020.psv",
+   "sha256": "53e00990246cb9895846b1070ce77fb44dea9c00c2800c6afd79c8f362072833",
+   "bytes": 61404,
+   "retrieved_at": "2026-12-15T23:01:14Z"
+  },
+  "ghcnh/KAUS_2021.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2021/psv/GHCNh_USW00013904_2021.psv",
+   "sha256": "c2ced21b5c0b5418041f6a6dbd8c14dba48adb8fb0225d619eb11ab1660acbc7",
+   "bytes": 62334,
+   "retrieved_at": "2026-12-15T23:01:18Z"
+  },
+  "ghcnh/KAUS_2022.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2022/psv/GHCNh_USW00013904_2022.psv",
+   "sha256": "c17d1d90d1fdf23138b40676c415b7db655c21b1b5f28c4dc2798d1d9a82f29f",
+   "bytes": 60091,
+   "retrieved_at": "2026-12-15T23:01:22Z"
+  },
+  "ghcnh/KAUS_2023.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2023/psv/GHCNh_USW00013904_2023.psv",
+   "sha256": "614dc5f74c9333c2c396d484bf22e015ea07c5ae6e13cea009512a13dd147f54",
+   "bytes": 60101,
+   "retrieved_at": "2026-12-15T23:01:26Z"
+  },
+  "ghcnh/KAUS_2024.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2024/psv/GHCNh_USW00013904_2024.psv",
+   "sha256": "1bc3d94e2811ced8b7eb9545d4f4bf596a9e7c5cf7740f921b7dc7ec7f799382",
+   "bytes": 60268,
+   "retrieved_at": "2026-12-15T23:01:30Z"
+  },
+  "ghcnh/KAUS_2025.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2025/psv/GHCNh_USW00013904_2025.psv",
+   "sha256": "ceb0add14c5c6f96b1c4935415f2c3bcee3def899f69255d21be84bb864c4d37",
+   "bytes": 59614,
+   "retrieved_at": "2026-12-15T23:01:34Z"
+  },
+  "ghcnh/KAUS_2026.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2026/psv/GHCNh_USW00013904_2026.psv",
+   "sha256": "f3ff0454150c27ecb2fb86c5a828096aba33a7f0fbaca8ec7bfa998993016baf",
+   "bytes": 213750,
+   "retrieved_at": "2026-12-15T23:01:42Z"
+  },
+  "ghcnh/KBRO_2017.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2017/psv/GHCNh_USW00012919_2017.psv",
+   "sha256": "e5d0c1ef42cfd4e7fcc463bd6bbe765db526d7f2730f4e72f53f49c435d52e61",
+   "bytes": 63460,
+   "retrieved_at": "2026-12-15T23:00:34Z"
+  },
+  "ghcnh/KBRO_2018.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2018/psv/GHCNh_USW00012919_2018.psv",
+   "sha256": "5897b332c57aceb58980a4c286c863f6c19895a0c369a03adf933144a68ffd63",
+   "bytes": 65570,
+   "retrieved_at": "2026-12-15T23:00:36Z"
+  },
+  "ghcnh/KBRO_2019.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2019/psv/GHCNh_USW00012919_2019.psv",
+   "sha256": "ebad980178b661be878f0696203b8e2d75c7d484d195cb52528f29cd48960dee",
+   "bytes": 66401,
+   "retrieved_at": "2026-12-15T23:00:39Z"
+  },
+  "ghcnh/KBRO_2020.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2020/psv/GHCNh_USW00012919_2020.psv",
+   "sha256": "e25f03f626cf86e736e36bc68afad9480cc32443c86cce9a0e9e29c94650e5ca",
+   "bytes": 65801,
+   "retrieved_at": "2026-12-15T23:00:41Z"
+  },
+  "ghcnh/KBRO_2021.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2021/psv/GHCNh_USW00012919_2021.psv",
+   "sha256": "abd8db48dcdaad4cfb9d9c665d621b9df207fe09208333e29f2bf9f41b2368ad",
+   "bytes": 67658,
+   "retrieved_at": "2026-12-15T23:00:45Z"
+  },
+  "ghcnh/KBRO_2022.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2022/psv/GHCNh_USW00012919_2022.psv",
+   "sha256": "d1d02fe579c218751aca75e1db7d127c143b84ff8ed8d6d0f114aedd82b08b30",
+   "bytes": 64111,
+   "retrieved_at": "2026-12-15T23:00:47Z"
+  },
+  "ghcnh/KBRO_2023.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2023/psv/GHCNh_USW00012919_2023.psv",
+   "sha256": "04ced9201c1c7be271c004283c19766dc2fb9a0b79d96a8f0018c3d2f09b993a",
+   "bytes": 65470,
+   "retrieved_at": "2026-12-15T23:00:50Z"
+  },
+  "ghcnh/KBRO_2024.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2024/psv/GHCNh_USW00012919_2024.psv",
+   "sha256": "308b00c5f9a5a1a1a96f4dbad9a41f115b4bc810efd3d14b9e4b743958ca9389",
+   "bytes": 67437,
+   "retrieved_at": "2026-12-15T23:00:52Z"
+  },
+  "ghcnh/KBRO_2025.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2025/psv/GHCNh_USW00012919_2025.psv",
+   "sha256": "e96d280917a70b089180a859e02b997978b271421c2047bf55ef08a6305d67c2",
+   "bytes": 74648,
+   "retrieved_at": "2026-12-15T23:00:55Z"
+  },
+  "ghcnh/KBRO_2026.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2026/psv/GHCNh_USW00012919_2026.psv",
+   "sha256": "259616d9484839698950f4fb9a3eda6b50ca0b05c9b0aaa66d8ae6a47745952d",
+   "bytes": 253110,
+   "retrieved_at": "2026-12-15T23:01:02Z"
+  },
+  "ghcnh/KCRP_2017.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2017/psv/GHCNh_USW00012924_2017.psv",
+   "sha256": "05c8a96217c5f8048defd153373c6344bc74aa5d09026f2e61e4ef41cdcfa44e",
+   "bytes": 65464,
+   "retrieved_at": "2026-12-15T22:59:07Z"
+  },
+  "ghcnh/KCRP_2018.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2018/psv/GHCNh_USW00012924_2018.psv",
+   "sha256": "0ce8ef04ff1efa689fe8ca21e3665baec7f5f428356b5726a252bd0a8fc78783",
+   "bytes": 67823,
+   "retrieved_at": "2026-12-15T22:59:10Z"
+  },
+  "ghcnh/KCRP_2019.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2019/psv/GHCNh_USW00012924_2019.psv",
+   "sha256": "ad1b81788c139d355944e052d8edbcea74c973dcd101ec68957226ddcbed790d",
+   "bytes": 68019,
+   "retrieved_at": "2026-12-15T22:59:13Z"
+  },
+  "ghcnh/KCRP_2020.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2020/psv/GHCNh_USW00012924_2020.psv",
+   "sha256": "25cfafb18b5bc04cb3936b26e89ce25528b60506fef589e8a22737c06e26ee9c",
+   "bytes": 68230,
+   "retrieved_at": "2026-12-15T22:59:15Z"
+  },
+  "ghcnh/KCRP_2021.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2021/psv/GHCNh_USW00012924_2021.psv",
+   "sha256": "68795d07c6208e065002db128f1e8e25e0bdb42b777ea47d6e54fc14e0978b21",
+   "bytes": 69262,
+   "retrieved_at": "2026-12-15T22:59:18Z"
+  },
+  "ghcnh/KCRP_2022.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2022/psv/GHCNh_USW00012924_2022.psv",
+   "sha256": "7e20a4f5dfbc93b30831013667dfb3faac33321bab7af2bf229d8f50a6f589e6",
+   "bytes": 67434,
+   "retrieved_at": "2026-12-15T22:59:21Z"
+  },
+  "ghcnh/KCRP_2023.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2023/psv/GHCNh_USW00012924_2023.psv",
+   "sha256": "29994535d897945eb3265dd42bc8dfbf6e538fc2b61be80cee8b0ffee2f4b82c",
+   "bytes": 66312,
+   "retrieved_at": "2026-12-15T22:59:24Z"
+  },
+  "ghcnh/KCRP_2024.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2024/psv/GHCNh_USW00012924_2024.psv",
+   "sha256": "4f735f6a4892f3f7a0276d86da137c95801fc264f3045a8fdcfb3e91ea68eb50",
+   "bytes": 71947,
+   "retrieved_at": "2026-12-15T22:59:27Z"
+  },
+  "ghcnh/KCRP_2025.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2025/psv/GHCNh_USW00012924_2025.psv",
+   "sha256": "036e6e57a644ab027430495fbbf94721af350ece58c76d3b15311d4b023d5306",
+   "bytes": 70163,
+   "retrieved_at": "2026-12-15T22:59:30Z"
+  },
+  "ghcnh/KCRP_2026.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2026/psv/GHCNh_USW00012924_2026.psv",
+   "sha256": "add3824536a5ffe91b0e7bd87ffc437ea7eb11567107019640cf457e1df84bed",
+   "bytes": 263797,
+   "retrieved_at": "2026-12-15T22:59:37Z"
   },
   "ghcnh/KDFW_2017.csv.gz": {
    "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2017/psv/GHCNh_USW00003927_2017.psv",
@@ -312,6 +600,66 @@
    "bytes": 39507,
    "retrieved_at": "2026-12-15T22:55:55Z"
   },
+  "ghcnh/KJCT_2017.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2017/psv/GHCNh_USW00013973_2017.psv",
+   "sha256": "f98d805e21c7b3b21741794e215f1d376252a61ea2373dea7aa5d33e33d5abcb",
+   "bytes": 67627,
+   "retrieved_at": "2026-12-15T23:03:37Z"
+  },
+  "ghcnh/KJCT_2018.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2018/psv/GHCNh_USW00013973_2018.psv",
+   "sha256": "b777b538501aa9eda70de658c8a6ab7c20ab3314ad29c24ce58a576556dfe452",
+   "bytes": 69311,
+   "retrieved_at": "2026-12-15T23:03:40Z"
+  },
+  "ghcnh/KJCT_2019.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2019/psv/GHCNh_USW00013973_2019.psv",
+   "sha256": "1a725d0cda09fba90c597d3ec8567a47cdfe778c8a1d9b8d48704b85747201e1",
+   "bytes": 66931,
+   "retrieved_at": "2026-12-15T23:03:42Z"
+  },
+  "ghcnh/KJCT_2020.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2020/psv/GHCNh_USW00013973_2020.psv",
+   "sha256": "5f69dfd98c3a85b0c31a3b8bcbc18a8e3f9037194d2d332dc44223c1b2ef1bf0",
+   "bytes": 67305,
+   "retrieved_at": "2026-12-15T23:03:45Z"
+  },
+  "ghcnh/KJCT_2021.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2021/psv/GHCNh_USW00013973_2021.psv",
+   "sha256": "27cbf5d91497ee66eb4793b019352a35e511393cffb68bb94235764d8620d6b9",
+   "bytes": 68091,
+   "retrieved_at": "2026-12-15T23:03:48Z"
+  },
+  "ghcnh/KJCT_2022.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2022/psv/GHCNh_USW00013973_2022.psv",
+   "sha256": "48fb95759356d2e7211f866ff2b4f0bc5b580e576842d0a74ff080c2cdceffeb",
+   "bytes": 65048,
+   "retrieved_at": "2026-12-15T23:03:50Z"
+  },
+  "ghcnh/KJCT_2023.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2023/psv/GHCNh_USW00013973_2023.psv",
+   "sha256": "665ce2a65eada88d53715a57460161db7310abfaf89c818118610a3a36f3bf64",
+   "bytes": 66450,
+   "retrieved_at": "2026-12-15T23:03:53Z"
+  },
+  "ghcnh/KJCT_2024.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2024/psv/GHCNh_USW00013973_2024.psv",
+   "sha256": "e5d4a1002c6e3524b220ef9eb958b478a8e06eab1bfc82a28cb4954394d345e1",
+   "bytes": 72172,
+   "retrieved_at": "2026-12-15T23:03:55Z"
+  },
+  "ghcnh/KJCT_2025.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2025/psv/GHCNh_USW00013973_2025.psv",
+   "sha256": "0ce7009e87bbc95be7855976e87c67fcb6927399bd451a0655fb079e14f504ec",
+   "bytes": 70195,
+   "retrieved_at": "2026-12-15T23:03:58Z"
+  },
+  "ghcnh/KJCT_2026.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2026/psv/GHCNh_USW00013973_2026.psv",
+   "sha256": "b6098d71d1f386929929b0c49fd5c071c1f335e6a02665fcc9ca76120bedf1d9",
+   "bytes": 269897,
+   "retrieved_at": "2026-12-15T23:04:03Z"
+  },
   "ghcnh/KLFK_2017.csv.gz": {
    "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2017/psv/GHCNh_USW00093987_2017.psv",
    "sha256": "25d1ff5b859f6129a92e1e8c4a6f0d78789913e4a464920b3384f3c55cb69c92",
@@ -371,6 +719,66 @@
    "sha256": "9e5c27306262f18a3c4c3b0ca059180f5641aae1edd2beb93cf468517671af37",
    "bytes": 250955,
    "retrieved_at": "2026-12-15T22:55:04Z"
+  },
+  "ghcnh/KLRD_2017.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2017/psv/GHCNh_USW00012907_2017.psv",
+   "sha256": "a4620c4461516f220240c1424a1b771e6bf1dd84874da1f97dad647a7d5c208f",
+   "bytes": 58377,
+   "retrieved_at": "2026-12-15T23:00:10Z"
+  },
+  "ghcnh/KLRD_2018.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2018/psv/GHCNh_USW00012907_2018.psv",
+   "sha256": "9ead2067b229e5c9886572485af20b2f4dfecf07c4acf7d0e503bd00735c74c9",
+   "bytes": 61885,
+   "retrieved_at": "2026-12-15T23:00:13Z"
+  },
+  "ghcnh/KLRD_2019.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2019/psv/GHCNh_USW00012907_2019.psv",
+   "sha256": "9a5479ba6dfb1238cf447c7dea7ca5cb566b78afae4e33276cf6e9b247354cf3",
+   "bytes": 61300,
+   "retrieved_at": "2026-12-15T23:00:15Z"
+  },
+  "ghcnh/KLRD_2020.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2020/psv/GHCNh_USW00012907_2020.psv",
+   "sha256": "da400c7d95cfcd061698a10153e847d192c8b19c457425661f8166a1b1449d6e",
+   "bytes": 60076,
+   "retrieved_at": "2026-12-15T23:00:18Z"
+  },
+  "ghcnh/KLRD_2021.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2021/psv/GHCNh_USW00012907_2021.psv",
+   "sha256": "af5fbcbb28691a2295cab4fb9c7cddc4d218788f461f990337cea71c501a4d41",
+   "bytes": 60151,
+   "retrieved_at": "2026-12-15T23:00:20Z"
+  },
+  "ghcnh/KLRD_2022.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2022/psv/GHCNh_USW00012907_2022.psv",
+   "sha256": "457aff63622e00a73a7829773595d800d08e46d6e6236f9df6f28e3e5ba4d214",
+   "bytes": 61307,
+   "retrieved_at": "2026-12-15T23:00:23Z"
+  },
+  "ghcnh/KLRD_2023.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2023/psv/GHCNh_USW00012907_2023.psv",
+   "sha256": "8fe0286724a8786285888453d9af1d179939ed251a94e377e63bac000396d82a",
+   "bytes": 60493,
+   "retrieved_at": "2026-12-15T23:00:25Z"
+  },
+  "ghcnh/KLRD_2024.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2024/psv/GHCNh_USW00012907_2024.psv",
+   "sha256": "9036539f94d7ee1a471614c37999bab81386a1ea978e43c832abce6e8a92f3e8",
+   "bytes": 59915,
+   "retrieved_at": "2026-12-15T23:00:27Z"
+  },
+  "ghcnh/KLRD_2025.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2025/psv/GHCNh_USW00012907_2025.psv",
+   "sha256": "ccf33158b8047da84637bccffd9a81c251918f4d0e5fb3ba7cfef84dbc8f4c3a",
+   "bytes": 58909,
+   "retrieved_at": "2026-12-15T23:00:29Z"
+  },
+  "ghcnh/KLRD_2026.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2026/psv/GHCNh_USW00012907_2026.psv",
+   "sha256": "27a57637476dfd4de3d128700bb553402109e37097eea6c92cad72721032e22d",
+   "bytes": 55883,
+   "retrieved_at": "2026-12-15T23:00:31Z"
   },
   "ghcnh/KMAF_2017.csv.gz": {
    "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2017/psv/GHCNh_USW00023023_2017.psv",
@@ -432,6 +840,126 @@
    "bytes": 263816,
    "retrieved_at": "2026-12-15T22:55:34Z"
   },
+  "ghcnh/KMFE_2017.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2017/psv/GHCNh_USW00012959_2017.psv",
+   "sha256": "fce4f56cb246886d8ac4be740292f9599e68742bce4074e6e9afa214f4a2da13",
+   "bytes": 63582,
+   "retrieved_at": "2026-12-15T22:59:39Z"
+  },
+  "ghcnh/KMFE_2018.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2018/psv/GHCNh_USW00012959_2018.psv",
+   "sha256": "ead944b3fd2256b40f240b073933af5d4a74f2cc2bf48cdf1486fb8d76b5a4e4",
+   "bytes": 65495,
+   "retrieved_at": "2026-12-15T22:59:42Z"
+  },
+  "ghcnh/KMFE_2019.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2019/psv/GHCNh_USW00012959_2019.psv",
+   "sha256": "bac839f51f82fa18a1845a660d164b5feb745c7ad4c6c609a2f1ea7189d7b65a",
+   "bytes": 65515,
+   "retrieved_at": "2026-12-15T22:59:45Z"
+  },
+  "ghcnh/KMFE_2020.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2020/psv/GHCNh_USW00012959_2020.psv",
+   "sha256": "b61f903fb2a08fe1d7bac3bccc0b0995a34cd6d39222036d164472a801466c10",
+   "bytes": 64078,
+   "retrieved_at": "2026-12-15T22:59:48Z"
+  },
+  "ghcnh/KMFE_2021.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2021/psv/GHCNh_USW00012959_2021.psv",
+   "sha256": "92fc66f60345d1863a11aa6ba2d6455e9f59c1019030b0479e97d494f1778044",
+   "bytes": 67701,
+   "retrieved_at": "2026-12-15T22:59:50Z"
+  },
+  "ghcnh/KMFE_2022.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2022/psv/GHCNh_USW00012959_2022.psv",
+   "sha256": "488be84830d8458c418f00ac9f1f6b752fcce716ccac0d09face847f969793d4",
+   "bytes": 65457,
+   "retrieved_at": "2026-12-15T22:59:53Z"
+  },
+  "ghcnh/KMFE_2023.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2023/psv/GHCNh_USW00012959_2023.psv",
+   "sha256": "bc139874c0017db6e916a5dd30a733e311a8750383b8241e8b5164be0dda1edc",
+   "bytes": 65441,
+   "retrieved_at": "2026-12-15T22:59:56Z"
+  },
+  "ghcnh/KMFE_2024.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2024/psv/GHCNh_USW00012959_2024.psv",
+   "sha256": "aaaec90c6b30f1fc2289862911abad66bb3ab17f433f3c94df5ce7c307753847",
+   "bytes": 66573,
+   "retrieved_at": "2026-12-15T22:59:59Z"
+  },
+  "ghcnh/KMFE_2025.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2025/psv/GHCNh_USW00012959_2025.psv",
+   "sha256": "9f31d70e2fe0732a2a8567372a5d84f5faba2809961e6135c7e2433343369bf6",
+   "bytes": 65501,
+   "retrieved_at": "2026-12-15T23:00:02Z"
+  },
+  "ghcnh/KMFE_2026.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2026/psv/GHCNh_USW00012959_2026.psv",
+   "sha256": "1331a24abb6083ce9eeb207830b9fada61372e4a0eddd021bb77032790f1e8db",
+   "bytes": 267808,
+   "retrieved_at": "2026-12-15T23:00:08Z"
+  },
+  "ghcnh/KMWL_2017.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2017/psv/GHCNh_USW00093985_2017.psv",
+   "sha256": "0ba551e6ba3611a033b79347719f6066cf5e0f7a4d586e5c8b8a194d911a0ffa",
+   "bytes": 62305,
+   "retrieved_at": "2026-12-15T22:58:37Z"
+  },
+  "ghcnh/KMWL_2018.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2018/psv/GHCNh_USW00093985_2018.psv",
+   "sha256": "a08092cc8b73ef1f41d4351a80b97a63f85b8fa43bc7bf2c9a2e168ab9942a1c",
+   "bytes": 64657,
+   "retrieved_at": "2026-12-15T22:58:40Z"
+  },
+  "ghcnh/KMWL_2019.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2019/psv/GHCNh_USW00093985_2019.psv",
+   "sha256": "95b08658768e550dd2ebbd13c70d24e3e7b004faecc57b3216b99a3485bd7151",
+   "bytes": 64097,
+   "retrieved_at": "2026-12-15T22:58:43Z"
+  },
+  "ghcnh/KMWL_2020.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2020/psv/GHCNh_USW00093985_2020.psv",
+   "sha256": "ebbb77a0ef895ad221babca83aa220ac27529d4f0604543059f741e6b44f6e50",
+   "bytes": 63144,
+   "retrieved_at": "2026-12-15T22:58:46Z"
+  },
+  "ghcnh/KMWL_2021.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2021/psv/GHCNh_USW00093985_2021.psv",
+   "sha256": "605d873e862e02dd1c90c3c5d8173529b0385e40da896b64a300b01de80cad8e",
+   "bytes": 64384,
+   "retrieved_at": "2026-12-15T22:58:49Z"
+  },
+  "ghcnh/KMWL_2022.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2022/psv/GHCNh_USW00093985_2022.psv",
+   "sha256": "c25891e8080f72de65deaddd854f0d4d0dd49e94250c01086a4fcd259118c6e9",
+   "bytes": 60828,
+   "retrieved_at": "2026-12-15T22:58:51Z"
+  },
+  "ghcnh/KMWL_2023.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2023/psv/GHCNh_USW00093985_2023.psv",
+   "sha256": "9f605b3a56ceb5974bc0f7e145601967ced278b360287021b3a033a892d99611",
+   "bytes": 62182,
+   "retrieved_at": "2026-12-15T22:58:54Z"
+  },
+  "ghcnh/KMWL_2024.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2024/psv/GHCNh_USW00093985_2024.psv",
+   "sha256": "c5266ac25771b5f82a9d231b6446cdfca3f1163cb60808c721832c96072143c0",
+   "bytes": 62638,
+   "retrieved_at": "2026-12-15T22:58:56Z"
+  },
+  "ghcnh/KMWL_2025.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2025/psv/GHCNh_USW00093985_2025.psv",
+   "sha256": "07e95a82c448e6e268e41560e794a62137dea3fb44dd31ee83d642a55928ae1e",
+   "bytes": 62157,
+   "retrieved_at": "2026-12-15T22:58:58Z"
+  },
+  "ghcnh/KMWL_2026.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2026/psv/GHCNh_USW00093985_2026.psv",
+   "sha256": "49ed15e259bf65216a0cc3a04a455fdbb1d1cd2c5fdb4f139abd7529a485b555",
+   "bytes": 262520,
+   "retrieved_at": "2026-12-15T22:59:05Z"
+  },
   "ghcnh/KPRX_2017.csv.gz": {
    "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2017/psv/GHCNh_USW00093955_2017.psv",
    "sha256": "08a191c04c732ba7d7b1a15f0d254b766ab789ad22ee15c26fabc541ad666cca",
@@ -491,6 +1019,126 @@
    "sha256": "b85e83324529b5a254903be97ffe535acc26259cdd84b0909b8854ef5c130329",
    "bytes": 53125,
    "retrieved_at": "2026-12-15T22:57:14Z"
+  },
+  "ghcnh/KSAT_2017.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2017/psv/GHCNh_USW00012921_2017.psv",
+   "sha256": "19e6158b7b106d924a15563720800e2e9dc32c7c89230fcbbd1a2f7674092e64",
+   "bytes": 70851,
+   "retrieved_at": "2026-12-15T23:01:46Z"
+  },
+  "ghcnh/KSAT_2018.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2018/psv/GHCNh_USW00012921_2018.psv",
+   "sha256": "2bd24502a4a88a9a269201c0e2fa8e0c753dace6162dae1feeee446621b88b22",
+   "bytes": 72334,
+   "retrieved_at": "2026-12-15T23:01:50Z"
+  },
+  "ghcnh/KSAT_2019.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2019/psv/GHCNh_USW00012921_2019.psv",
+   "sha256": "5c2461dc6a6f39ece663574b07b7b4b4145e8ed545a922cdaf4a08ffbd371663",
+   "bytes": 71588,
+   "retrieved_at": "2026-12-15T23:01:53Z"
+  },
+  "ghcnh/KSAT_2020.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2020/psv/GHCNh_USW00012921_2020.psv",
+   "sha256": "e1e27063774ed650205d2f84f94244a8f1b55f14778aee77317f9917eb220287",
+   "bytes": 71220,
+   "retrieved_at": "2026-12-15T23:01:57Z"
+  },
+  "ghcnh/KSAT_2021.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2021/psv/GHCNh_USW00012921_2021.psv",
+   "sha256": "98422a5cedfd1169783a10da6b994733b84a087f5b96fc33bbcca559533dfa03",
+   "bytes": 72755,
+   "retrieved_at": "2026-12-15T23:02:01Z"
+  },
+  "ghcnh/KSAT_2022.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2022/psv/GHCNh_USW00012921_2022.psv",
+   "sha256": "6a5fb8162499308d1d9c37c8cccf1fb7eb6479e40a589f3ce7df1ce3bef26fd0",
+   "bytes": 69867,
+   "retrieved_at": "2026-12-15T23:02:05Z"
+  },
+  "ghcnh/KSAT_2023.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2023/psv/GHCNh_USW00012921_2023.psv",
+   "sha256": "6f28b884b5dbfefce3c27af2996c27b26112b6404b453568627a97586ffd0b62",
+   "bytes": 69367,
+   "retrieved_at": "2026-12-15T23:02:08Z"
+  },
+  "ghcnh/KSAT_2024.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2024/psv/GHCNh_USW00012921_2024.psv",
+   "sha256": "208b8bed085a19515b10cea5d141ca4d313d09ea0865170ef01cea03c8b176c3",
+   "bytes": 71472,
+   "retrieved_at": "2026-12-15T23:02:11Z"
+  },
+  "ghcnh/KSAT_2025.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2025/psv/GHCNh_USW00012921_2025.psv",
+   "sha256": "ea135bbbb5e12b86d20419bbd47a69489fb218b9b3af3aec42729e98d3a106ae",
+   "bytes": 68900,
+   "retrieved_at": "2026-12-15T23:02:14Z"
+  },
+  "ghcnh/KSAT_2026.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2026/psv/GHCNh_USW00012921_2026.psv",
+   "sha256": "66fa020b959d619fc590a2627d9847ad89d879c54b9d928c9df05ab7c4c24930",
+   "bytes": 256630,
+   "retrieved_at": "2026-12-15T23:02:22Z"
+  },
+  "ghcnh/KSJT_2017.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2017/psv/GHCNh_USW00023034_2017.psv",
+   "sha256": "81b6e76fed5f38843cb44e19f383627ff727dc3d1c139d3c11f8db46edb9ef92",
+   "bytes": 66436,
+   "retrieved_at": "2026-12-15T23:03:03Z"
+  },
+  "ghcnh/KSJT_2018.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2018/psv/GHCNh_USW00023034_2018.psv",
+   "sha256": "e8b5a4803ceb398d355b324ab3e01bd6ce78e0943428e76e64f815155d9e4c19",
+   "bytes": 67576,
+   "retrieved_at": "2026-12-15T23:03:07Z"
+  },
+  "ghcnh/KSJT_2019.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2019/psv/GHCNh_USW00023034_2019.psv",
+   "sha256": "7d1e4f73990e218ad90d0a1c2a2657917456963ab1c6b8d98133bd6991e9fe44",
+   "bytes": 65109,
+   "retrieved_at": "2026-12-15T23:03:10Z"
+  },
+  "ghcnh/KSJT_2020.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2020/psv/GHCNh_USW00023034_2020.psv",
+   "sha256": "b11bd9d7d72c4c0bb8f9fe47ca5e9a7e64f8d6d3fe4bc329f82f7652104f13ce",
+   "bytes": 66876,
+   "retrieved_at": "2026-12-15T23:03:13Z"
+  },
+  "ghcnh/KSJT_2021.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2021/psv/GHCNh_USW00023034_2021.psv",
+   "sha256": "0784d7e1d0011310198e91b000ed8fd76dedefb6489956be1cd37d981db1f88c",
+   "bytes": 67473,
+   "retrieved_at": "2026-12-15T23:03:16Z"
+  },
+  "ghcnh/KSJT_2022.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2022/psv/GHCNh_USW00023034_2022.psv",
+   "sha256": "132a80f31a14a556f73c697b7fc304a5e6dd9b1ba7ab2d4cdb7d682abbfcd407",
+   "bytes": 63884,
+   "retrieved_at": "2026-12-15T23:03:19Z"
+  },
+  "ghcnh/KSJT_2023.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2023/psv/GHCNh_USW00023034_2023.psv",
+   "sha256": "dfdeb385bac4198c59369b4325e050afcf2cd356fd4190382d1060431e413698",
+   "bytes": 65672,
+   "retrieved_at": "2026-12-15T23:03:22Z"
+  },
+  "ghcnh/KSJT_2024.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2024/psv/GHCNh_USW00023034_2024.psv",
+   "sha256": "a9ae6a803f8742cbaf8b6df06f20def83db29ad4a91523786f43a7badade22d0",
+   "bytes": 70159,
+   "retrieved_at": "2026-12-15T23:03:25Z"
+  },
+  "ghcnh/KSJT_2025.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2025/psv/GHCNh_USW00023034_2025.psv",
+   "sha256": "fd56b10487f4abab7a34c4e55193b9f4b82b6b0ef59c1cc6787b85421e9e3631",
+   "bytes": 69272,
+   "retrieved_at": "2026-12-15T23:03:28Z"
+  },
+  "ghcnh/KSJT_2026.csv.gz": {
+   "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2026/psv/GHCNh_USW00023034_2026.psv",
+   "sha256": "47b418a96b250247033330bfa043f68175af1e4470c5024ec34b5f04b0fb12e2",
+   "bytes": 268282,
+   "retrieved_at": "2026-12-15T23:03:34Z"
   },
   "ghcnh/KSPS_2017.csv.gz": {
    "url": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/2017/psv/GHCNh_USW00013966_2017.psv",
