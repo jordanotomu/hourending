@@ -1,14 +1,16 @@
+import gzip
 import io
 import json
 import zipfile
 from datetime import date
+from pathlib import Path
 
 import pandas as pd
 import pytest
 
 from hourending import clock, holidays
 from hourending.fetch import SourceError
-from hourending.sources import eia930, ercot_history, ercot_live, mos
+from hourending.sources import eia930, ercot_history, ercot_live, ghcnh, mos
 from hourending.zones import SERIES, ZONES
 
 
@@ -123,3 +125,18 @@ def test_observed_holidays() -> None:
     assert holidays.observed(date(2021, 7, 5))
     assert holidays.observed(date(2026, 7, 3))
     assert not holidays.observed(date(2024, 7, 5))
+
+
+def test_observations_are_converted_and_filed_under_the_nearest_hour(tmp_path: Path) -> None:
+    path = tmp_path / "KDFW_2021.csv.gz"
+    body = (
+        "DATE,temperature,dew_point_temperature,wind_speed\n"
+        "2021-07-01T17:53:00,35.0,20.0,5.0\n"
+        "2021-07-01T18:53:00,99.0,20.0,5.0\n"
+    )
+    path.write_bytes(gzip.compress(body.encode()))
+    table = ghcnh.read(path)
+    row = table.loc[pd.Timestamp("2021-07-01 18:00", tz="UTC")]
+    assert row["tmp"] == pytest.approx(95)
+    assert row["wsp"] == pytest.approx(9.72, abs=0.01)
+    assert table["tmp"].isna().tolist() == [False, True], "99 C is not a temperature"
