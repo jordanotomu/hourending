@@ -1,0 +1,94 @@
+{
+ "files": {
+  "native_load/2012.xls": {
+   "url": "https://www.ercot.com/files/docs/2015/10/22/2012_ercot_hourly_load_data.xls",
+   "sha256": "4fa9078ed7427345eba5e505ae7fd1c2977c15726a4feb58204f035b00af7793",
+   "bytes": 1804288,
+   "retrieved_at": "2026-12-15T22:36:31Z"
+  },
+  "native_load/2013.xls": {
+   "url": "https://www.ercot.com/files/docs/2015/10/22/2013_ercot_hourly_load_data.xls",
+   "sha256": "d160bb43ae815a040198d172bdaa65aae155eb426d20565aed7f822a9c32ed20",
+   "bytes": 1799680,
+   "retrieved_at": "2026-12-15T22:36:33Z"
+  },
+  "native_load/2014.xls": {
+   "url": "https://www.ercot.com/files/docs/2015/10/22/2014_ercot_hourly_load_data.xls",
+   "sha256": "e695f6e739c4dd83e48cb61941d4818ee6b0d90ff9183c8c152ba27a688fd94f",
+   "bytes": 1799680,
+   "retrieved_at": "2026-12-15T22:36:36Z"
+  },
+  "native_load/2015.xls": {
+   "url": "https://www.ercot.com/files/docs/2016/01/07/native_load_2015.xls",
+   "sha256": "d1ceb649236e02bc7ca08a3934c1a5f39bfc1df9c007e4d5288038e753d4dcc3",
+   "bytes": 1799680,
+   "retrieved_at": "2026-12-15T22:36:37Z"
+  },
+  "native_load/2016.zip": {
+   "url": "https://www.ercot.com/files/docs/2017/01/10/native_Load_2016.zip",
+   "sha256": "419bfd7ddb8a496273febab70e8958c0e6c51fbd638cc300e109d4e9c470d5e3",
+   "bytes": 1122112,
+   "retrieved_at": "2026-12-15T22:36:39Z"
+  },
+  "native_load/2017.zip": {
+   "url": "https://www.ercot.com/files/docs/2018/01/09/native_load_2017.zip",
+   "sha256": "6daf8e47e8145a1bce2ad41aecbfcadf59b2d0441f51e1b23c252e19d1e7bd28",
+   "bytes": 1119759,
+   "retrieved_at": "2026-12-15T22:36:41Z"
+  },
+  "native_load/2018.zip": {
+   "url": "https://www.ercot.com/files/docs/2019/01/07/native_load_2018.zip",
+   "sha256": "c57da4b5927a920eb8e160cf8927ec0e8f6a11f5e02962f4c9850787f13e2474",
+   "bytes": 1093121,
+   "retrieved_at": "2026-12-15T22:36:43Z"
+  },
+  "native_load/2019.zip": {
+   "url": "https://www.ercot.com/files/docs/2020/01/09/Native_Load_2019.zip",
+   "sha256": "f99a5a9ed299523c23935487761f5e446ec4dddf0be0e1da931487be09681654",
+   "bytes": 1092646,
+   "retrieved_at": "2026-12-15T22:36:44Z"
+  },
+  "native_load/2020.zip": {
+   "url": "https://www.ercot.com/files/docs/2021/01/12/Native_Load_2020.zip",
+   "sha256": "a02195b9a8b79540d78362039cca30c95922e485828908dcd25c50c2dae4489a",
+   "bytes": 1099986,
+   "retrieved_at": "2026-12-15T22:36:46Z"
+  },
+  "native_load/2021.zip": {
+   "url": "https://www.ercot.com/files/docs/2021/11/12/Native_Load_2021.zip",
+   "sha256": "63d77e711fbcf838aff1666df475cd86a1fa939ad8aecd60a1bfe5039c4e5b91",
+   "bytes": 1094567,
+   "retrieved_at": "2026-12-15T22:36:48Z"
+  },
+  "native_load/2022.zip": {
+   "url": "https://www.ercot.com/files/docs/2022/02/08/Native_Load_2022.zip",
+   "sha256": "a90335ab621a5ad719bc885b27d7fd7ed0c90de0ad3f72736c30c26ada89a2ce",
+   "bytes": 1093481,
+   "retrieved_at": "2026-12-15T22:36:49Z"
+  },
+  "native_load/2023.zip": {
+   "url": "https://www.ercot.com/files/docs/2023/02/09/Native_Load_2023.zip",
+   "sha256": "34e7067d3273f56be42ce469e23747cff0db736d668519070ad63674c3ddecd4",
+   "bytes": 1091030,
+   "retrieved_at": "2026-12-15T22:36:51Z"
+  },
+  "native_load/2024.zip": {
+   "url": "https://www.ercot.com/files/docs/2024/02/06/Native_Load_2024.zip",
+   "sha256": "fe6dacd721ae66bdef63f9d755c4219ab6bc06361ef2044627fb45424c427198",
+   "bytes": 1088476,
+   "retrieved_at": "2026-12-15T22:36:53Z"
+  },
+  "native_load/2025.zip": {
+   "url": "https://www.ercot.com/files/docs/2025/02/11/Native_Load_2025.zip",
+   "sha256": "20f6699f4d1f577561e9581ce370a39b0b7af339c2c263c99c7b7fd605580854",
+   "bytes": 1085085,
+   "retrieved_at": "2026-12-15T22:36:54Z"
+  },
+  "native_load/2026.zip": {
+   "url": "https://www.ercot.com/files/docs/2026/02/10/Native_Load_2026.zip",
+   "sha256": "daa15165d6393bef89b97fc8e081b9419a3536107871ecd1229d4ff7eda24f1c",
+   "bytes": 996173,
+   "retrieved_at": "2026-12-15T22:36:56Z"
+  }
+ }
+}
