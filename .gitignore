@@ -1,0 +1,18 @@
+# Raw downloads and everything derived from them. `make reproduce` rebuilds both.
+data/raw/
+data/processed/
+.cache/
+
+.venv/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+
+node_modules/
+site/dist/
+site/test-results/
+site/playwright-report/
+.DS_Store
