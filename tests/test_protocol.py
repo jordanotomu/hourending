@@ -17,7 +17,7 @@ def test_frozen_configuration_round_trips(tmp_path: Path) -> None:
 def test_hand_edited_configuration_is_refused(tmp_path: Path) -> None:
     path = tmp_path / "frozen.json"
     protocol.freeze(Config(), path)
-    path.write_text(path.read_text().replace('"ridge": 3.0', '"ridge": 4.0'))
+    path.write_text(path.read_text().replace('"ridge": 1.0', '"ridge": 4.0'))
     with pytest.raises(protocol.SealedError, match="fingerprint"):
         protocol.frozen(path)
 

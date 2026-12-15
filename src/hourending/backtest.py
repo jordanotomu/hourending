@@ -55,15 +55,25 @@ def log_load(panel: Panel, series: str) -> np.ndarray:
 
 
 def regression_chain(
-    panel: Panel, series: str, first: date, stop: date, config: Config
+    panel: Panel,
+    series: str,
+    first: date,
+    stop: date,
+    config: Config,
+    last_refit: date | None = None,
 ) -> np.ndarray:
-    """Out-of-sample log forecasts from the regression for every day in [first, stop)."""
+    """Out-of-sample log forecasts from the regression for every day in [first, stop).
+
+    `last_refit` stops the monthly retraining at that date, for the ablation that needs it.
+    """
     x = models.regression_design(panel, series, config.regression).cube()
     y = log_load(panel, series)
     base = np.full_like(y, np.nan)
+    coefficients = np.empty(0)
     for fold in month_folds(panel, first, stop):
-        rows = window(fold, config.regression.window_days)
-        coefficients = models.fit_regression(x, y, rows, config.regression)
+        if last_refit is None or fold.first <= last_refit:
+            rows = window(fold, config.regression.window_days)
+            coefficients = models.fit_regression(x, y, rows, config.regression)
         base[fold.rows] = models.predict_regression(coefficients, x[fold.rows])
     return base
 
@@ -80,8 +90,15 @@ class Stage:
     earliest: int
 
 
-def prepare(panel: Panel, series: str, chain_from: date, stop: date, config: Config) -> Stage:
-    base = regression_chain(panel, series, chain_from, stop, config)
+def prepare(
+    panel: Panel,
+    series: str,
+    chain_from: date,
+    stop: date,
+    config: Config,
+    last_refit: date | None = None,
+) -> Stage:
+    base = regression_chain(panel, series, chain_from, stop, config, last_refit)
     error = log_load(panel, series) - base
     level = models.recent_level(error, config.boosting.level_days)
     features = models.boosting_features(panel, series, base, error)

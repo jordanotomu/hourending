@@ -1,0 +1,63 @@
+name: Daily forecast
+
+# Three chances a day, all safe to repeat. Scheduled runs on free runners often start late, so the
+# first is well before the 14:30 Central deadline in both summer and winter time (19:30 or 20:30 UTC).
+on:
+  schedule:
+    - cron: "17 17 * * *" # issue tomorrow's forecast: 12:17 in summer, 11:17 in winter
+    - cron: "43 18 * * *" # again, in case the first run was skipped or a source was down
+    - cron: "41 21 * * *" # after the deadline: file ERCOT's 14:30 forecast; a first issue now is marked late
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+
+      - name: Score finished days and issue tomorrow's forecast
+        run: uv run --locked --no-dev hourending daily
+
+      - name: Commit the record
+        # Keep whatever was collected even if issuing failed, then let the failure show.
+        if: always()
+        run: scripts/commit-record.sh
+
+      - name: Write the site's data
+        run: uv run --locked --no-dev hourending export
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - name: Build the site
+        working-directory: site
+        run: |
+          npm ci
+          npm run build
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site/dist
+      - id: deploy
+        uses: actions/deploy-pages@v5

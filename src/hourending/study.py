@@ -15,11 +15,22 @@ from typing import Any, Final
 import numpy as np
 import pandas as pd
 
-from hourending import backtest, conformal, dataset, evaluate, live, models, panel, paths, protocol
+from hourending import (
+    backtest,
+    conformal,
+    dataset,
+    evaluate,
+    live,
+    metrics,
+    panel,
+    paths,
+    protocol,
+)
 from hourending.evaluate import Period
 from hourending.models import QUANTILES, Config
 from hourending.panel import Panel
 from hourending.sources import ghcnh
+from hourending.weather import ZONE_WEIGHT
 from hourending.zones import SERIES, STATIONS, SYSTEM, ZONES
 
 PREDICTIONS: Final = paths.PROCESSED / "predictions.parquet"
@@ -186,19 +197,12 @@ def observed_weather(whole: Panel) -> Panel:
                 members.append((hourly + hourly.shift(1)) / 2)
             mean = pd.concat(members, axis=1).mean(axis=1)
             zones[zone] = panel.to_grid(mean, whole.days)
-        weights = {z: w for z, w in _zone_weights().items()}
-        system = sum(zones[z] * weights[z] for z in ZONES)
-        for key, seen in {**zones, SYSTEM: np.asarray(system)}.items():
+        system = np.sum([zones[z] * ZONE_WEIGHT[z] for z in ZONES], axis=0)
+        for key, seen in {**zones, SYSTEM: system}.items():
             for source in ("GFS", "NBS"):
                 forecast = whole.weather[(source, variable, key)]
                 air[(source, variable, key)] = np.where(np.isnan(seen), forecast, seen)
     return replace(whole, weather=air)
-
-
-def _zone_weights() -> dict[str, float]:
-    from hourending.weather import ZONE_WEIGHT
-
-    return dict(ZONE_WEIGHT)
 
 
 def without(whole: Panel, source: str) -> Panel:
@@ -206,11 +210,82 @@ def without(whole: Panel, source: str) -> Panel:
     return replace(whole, weather=air)
 
 
-def median_forecast(
-    whole: Panel, first: date, stop: date, config: Config, series: str = SYSTEM
-) -> np.ndarray:
-    out = backtest.run(whole, [series], first, stop, protocol.CHAIN_FROM, config, (0.5,))
-    return np.exp(out[series].quantiles[..., 0])
+def bottom_up(whole: Panel, first: date, stop: date, config: Config) -> np.ndarray:
+    """System median as the published model makes it: the sum of the eight zone medians, in MW."""
+    out = backtest.run(whole, ZONES, first, stop, protocol.CHAIN_FROM, config, (0.5,))
+    total: np.ndarray = np.sum([np.exp(out[z].quantiles[..., 0]) for z in ZONES], axis=0)
+    return total
 
 
-__all__ = ["models", "predict", "score"]
+def direct(whole: Panel, first: date, stop: date, config: Config) -> np.ndarray:
+    out = backtest.run(whole, [SYSTEM], first, stop, protocol.CHAIN_FROM, config, (0.5,))
+    return np.exp(out[SYSTEM].quantiles[..., 0])
+
+
+def never_retrained(whole: Panel, first: date, stop: date, config: Config) -> np.ndarray:
+    """Fitted once, before the period starts, and left alone."""
+    fold = backtest.month_folds(whole, first, stop)[0]
+    stale = backtest.Fold(first, fold.train_stop, whole.slice(first, stop))
+    total = np.zeros((len(whole.days), 24))
+    for zone in ZONES:
+        stage = backtest.prepare(whole, zone, protocol.CHAIN_FROM, stop, config, last_refit=first)
+        total[stale.rows] += np.exp(backtest.boost_quantile(stage, stale, config, 0.5))
+    return total
+
+
+def ablate() -> None:
+    """Rerun the test period with one part changed at a time.
+
+    These explain the published model. None of them fed back into it.
+    """
+    config = protocol.frozen()
+    table = pd.read_parquet(PREDICTIONS)
+    tables = dataset.read()
+    first, stop = protocol.TEST
+    whole = full_panel(tables, stop)
+    rows = whole.slice(first, stop)
+    scored = period(table, SYSTEM, first, stop)
+
+    def error(grid: np.ndarray) -> float:
+        return round(metrics.mape(scored.actual, grid[rows]), 3)
+
+    yearly = replace(config, boosting=replace(config.boosting, window_days=365))
+    out = [
+        {
+            "name": "The model as published",
+            "note": "Sum of eight zones, two weather sources, retrained monthly",
+            "mape": round(metrics.mape(scored.actual, scored.points["model"]), 3),
+        },
+        {
+            "name": "Perfect weather",
+            "note": "Measured temperature, humidity and wind in place of the forecast. Impossible "
+            "in practice: it shows how much of the error belongs to the weather forecast",
+            "mape": error(bottom_up(observed_weather(whole), first, stop, config)),
+        },
+        {
+            "name": "One model of the total",
+            "note": "Average Texas weather instead of eight zones",
+            "mape": error(direct(whole, first, stop, config)),
+        },
+        {
+            "name": "GFS MOS only",
+            "note": "Without the National Blend of Models",
+            "mape": error(bottom_up(without(whole, "NBS"), first, stop, config)),
+        },
+        {
+            "name": "No boosting",
+            "note": "The hourly regression alone",
+            "mape": round(metrics.mape(scored.actual, scored.points["regression"]), 3),
+        },
+        {
+            "name": "One year of training data",
+            "note": "Boosting window cut from the chosen length to 365 days",
+            "mape": error(bottom_up(whole, first, stop, yearly)),
+        },
+        {
+            "name": "Never retrained",
+            "note": "Fitted once on data to December 2021 and left alone for five years",
+            "mape": error(never_retrained(whole, first, stop, config)),
+        },
+    ]
+    write_json(paths.RESULTS / "ablations.json", out)

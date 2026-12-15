@@ -37,9 +37,9 @@ _EPOCH: Final = date(2012, 1, 1)
 
 @dataclass(frozen=True)
 class RegressionConfig:
-    window_days: int = 1461
+    window_days: int = 1826
     half_life_days: float = 730
-    ridge: float = 3.0
+    ridge: float = 1.0
     weather: str = "mix"  # "gfs", "nbs" or "mix", the mean of whichever bulletins exist
 
 
@@ -47,12 +47,12 @@ class RegressionConfig:
 class BoostingConfig:
     window_days: int = 1461
     half_life_days: float = 730
-    iterations: int = 300
-    learning_rate: float = 0.04
-    leaves: int = 15
-    min_leaf: int = 60
-    l2: float = 5.0
-    max_features: float = 0.5
+    iterations: int = 400
+    learning_rate: float = 0.03
+    leaves: int = 20
+    min_leaf: int = 200
+    l2: float = 20.0
+    max_features: float = 0.3
     level_days: int = 7
 
 
@@ -233,6 +233,11 @@ def recent_level(error: np.ndarray, level_days: int) -> np.ndarray:
     )
 
 
+def day_mean(values: np.ndarray) -> np.ndarray:
+    """Each day's mean over its known hours, repeated across the day."""
+    return _by_day(_row_mean(values))
+
+
 def _row_mean(values: np.ndarray) -> np.ndarray:
     present = ~np.isnan(values)
     count = present.sum(axis=1)
@@ -280,7 +285,7 @@ def boosting_features(panel: Panel, series: str, base: np.ndarray, error: np.nda
     out.add("base_shape", base - _by_day(base.mean(axis=1)), weather_at)
     for k in (2, 3, 7, 8, 14):
         out.add(f"error_lag{k}", lag(error, k), lag_times(load_at, k))
-    daily = _by_day(_row_mean(error))
+    daily = day_mean(error)
     for k in (2, 3, 7):
         out.add(f"error_day_lag{k}", lag(daily, k), lag_times(load_at, k))
     for last in (4, 8, 29):
