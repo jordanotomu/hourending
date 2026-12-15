@@ -11,16 +11,18 @@ from __future__ import annotations
 import gzip
 import io
 from collections.abc import Iterator
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
 from typing import Final
 from urllib.parse import urlencode
 
+import httpx
 import pandas as pd
 
-from hourending.fetch import Pacer, Store
+from hourending.fetch import Pacer, SourceError, Store, get
 
 BASE: Final = "https://mesonet.agron.iastate.edu/cgi-bin/request/mos.py"
+API: Final = "https://mesonet.agron.iastate.edu/api/1/mos.txt"
 FIRST_YEAR: Final = {"GFS": 2013, "NBS": 2018}
 
 #: How long after the nominal run time each bulletin is assumed to be public. GFS MOS goes out
@@ -52,6 +54,30 @@ def jobs(stations: tuple[str, ...], end: date) -> Iterator[tuple[str, str]]:
                     f"mos/{model}/{station}_{year}.csv.gz",
                     url(station, model, f"{year}-01-01T00:00Z", f"{stop}T00:00Z"),
                 )
+
+
+def fetch_run(
+    http: httpx.Client, model: str, run: datetime, stations: tuple[str, ...], pacer: Pacer
+) -> pd.DataFrame:
+    """One run for many stations, from the archive's current-data service."""
+    parts = []
+    for i in range(0, len(stations), 6):  # its limit per request
+        query = urlencode(
+            {
+                "station": stations[i : i + 6],
+                "model": model,
+                "runtime": f"{run:%Y-%m-%dT%H:%M:%SZ}",
+            },
+            doseq=True,
+        )
+        try:
+            body = get(http, f"{API}?{query}", pacer, attempts=4).content
+        except SourceError as exc:
+            if "HTTP 404" in str(exc):  # the run is not in yet
+                continue
+            raise
+        parts.append(parse(body))
+    return pd.concat(parts, ignore_index=True) if parts else pd.DataFrame()
 
 
 def check_csv(body: bytes) -> bytes:

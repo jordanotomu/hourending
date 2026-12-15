@@ -124,6 +124,29 @@ class SeriesForecast:
     quantiles: np.ndarray
 
 
+def fit_folds(
+    panel: Panel,
+    series: Iterable[str],
+    folds: list[Fold],
+    chain_from: date,
+    stop: date,
+    config: Config,
+    quantiles: tuple[float, ...] = QUANTILES,
+    jobs: int = -1,
+) -> dict[str, SeriesForecast]:
+    """Forecast the days of the given folds for each series. Fits run in parallel."""
+    names = list(series)
+    stages = {s: prepare(panel, s, chain_from, stop, config) for s in names}
+    keys = [(s, f, q) for s in names for f in folds for q in range(len(quantiles))]
+    fitted: list[np.ndarray] = Parallel(n_jobs=jobs)(
+        delayed(boost_quantile)(stages[s], f, config, quantiles[q]) for s, f, q in keys
+    )
+    out = {s: np.full((len(panel.days), 24, len(quantiles)), np.nan) for s in names}
+    for (s, fold, q), values in zip(keys, fitted, strict=True):
+        out[s][fold.rows, :, q] = values
+    return {s: SeriesForecast(s, stages[s].base + stages[s].level, in_order(out[s])) for s in names}
+
+
 def run(
     panel: Panel,
     series: Iterable[str],
@@ -134,18 +157,9 @@ def run(
     quantiles: tuple[float, ...] = QUANTILES,
     jobs: int = -1,
 ) -> dict[str, SeriesForecast]:
-    """Forecast every day in [first, stop) for each series. Fits run in parallel."""
-    names = list(series)
-    stages = {s: prepare(panel, s, chain_from, stop, config) for s in names}
+    """Forecast every day in [first, stop)."""
     folds = month_folds(panel, first, stop)
-    keys = [(s, f, q) for s in names for f in folds for q in range(len(quantiles))]
-    fitted: list[np.ndarray] = Parallel(n_jobs=jobs)(
-        delayed(boost_quantile)(stages[s], f, config, quantiles[q]) for s, f, q in keys
-    )
-    out = {s: np.full((len(panel.days), 24, len(quantiles)), np.nan) for s in names}
-    for (s, fold, q), values in zip(keys, fitted, strict=True):
-        out[s][fold.rows, :, q] = values
-    return {s: SeriesForecast(s, stages[s].base + stages[s].level, in_order(out[s])) for s in names}
+    return fit_folds(panel, series, folds, chain_from, stop, config, quantiles, jobs)
 
 
 def naive(panel: Panel, series: str) -> np.ndarray:
