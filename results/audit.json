@@ -91,13 +91,6 @@
  },
  "archived_issue": [
   {
-   "day": "2026-12-09",
-   "nearest_issues_mean_abs_mw": {
-    "14:30": 0.25,
-    "15:30": 39.52
-   }
-  },
-  {
    "day": "2026-12-10",
    "nearest_issues_mean_abs_mw": {
     "14:30": 0.21,
@@ -138,6 +131,55 @@
     "14:30": 0.26,
     "15:30": 44.75
    }
+  },
+  {
+   "day": "2026-12-16",
+   "nearest_issues_mean_abs_mw": {
+    "14:30": 0.25,
+    "13:30": 30.12
+   }
+  }
+ ],
+ "weather_error_system_mean": {
+  "GFS": {
+   "mean_absolute_error_f": 1.32,
+   "bias_f": -0.09
+  },
+  "NBS": {
+   "mean_absolute_error_f": 1.23,
+   "bias_f": 0.07
+  }
+ },
+ "scramble": [
+  {
+   "day": "2023-08-10",
+   "loads_replaced": 29041,
+   "bulletin_rows_replaced": 2716141,
+   "largest_change_mw": 0.0
+  },
+  {
+   "day": "2024-01-16",
+   "loads_replaced": 25224,
+   "bulletin_rows_replaced": 2359345,
+   "largest_change_mw": 0.0
+  },
+  {
+   "day": "2025-11-27",
+   "loads_replaced": 8880,
+   "bulletin_rows_replaced": 833646,
+   "largest_change_mw": 0.0
+  },
+  {
+   "day": "2022-06-01",
+   "loads_replaced": 39481,
+   "bulletin_rows_replaced": 3692077,
+   "largest_change_mw": 0.0
+  },
+  {
+   "day": "2025-03-09",
+   "loads_replaced": 15192,
+   "bulletin_rows_replaced": 1421727,
+   "largest_change_mw": 0.0
   }
  ]
 }

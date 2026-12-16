@@ -20,7 +20,7 @@ ERCOT publishes three hourly histories that should agree and do not:
 - **EIA's single demand column** for ERCOT. It matches operational load within about 50 MW until late 2024, sits 700 to 950 MW below it through most of 2025, and matches again in 2026.
 - **Settled native load**, published monthly. It sits 260 MW below operational load in 2023, 340 in 2024 and 710 in 2025, on average.
 
-It matters because ERCOT's forecast aims at one of them. Measured by its own average error in 2025, ERCOT's forecast is 71 MW low against operational load, but 639 MW high against native load and 662 MW high against EIA's column. A forecaster does not run a steady 1% bias for a year by accident: operational load is the target.
+It matters because ERCOT's forecast aims at one of them. Measured by its own average error in 2025, ERCOT's forecast is 69 MW low against operational load, but 641 MW high against native load and 661 MW high against EIA's column. A forecaster does not run a steady 1% bias for a year by accident: operational load is the target.
 
 So operational load is what this project trains on and scores both forecasts against. Scoring against native load would have handed the model a head start it did not earn. The backtest page shows that table too, labelled.
 
