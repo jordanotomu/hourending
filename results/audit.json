@@ -1,0 +1,143 @@
+{
+ "load_series": {
+  "2019": {
+   "hours": 5257,
+   "ercot_bias_vs_operational": 172.0,
+   "ercot_mape_vs_operational": 2.22,
+   "ercot_bias_vs_native": 134.0,
+   "ercot_mape_vs_native": 2.23,
+   "ercot_bias_vs_eia_demand": 173.0,
+   "ercot_mape_vs_eia_demand": 2.22,
+   "operational_minus_native": -37.0,
+   "operational_minus_eia_demand": 1.0
+  },
+  "2020": {
+   "hours": 8783,
+   "ercot_bias_vs_operational": 130.0,
+   "ercot_mape_vs_operational": 2.21,
+   "ercot_bias_vs_native": 45.0,
+   "ercot_mape_vs_native": 2.2,
+   "ercot_bias_vs_eia_demand": 131.0,
+   "ercot_mape_vs_eia_demand": 2.21,
+   "operational_minus_native": -85.0,
+   "operational_minus_eia_demand": 1.0
+  },
+  "2021": {
+   "hours": 8744,
+   "ercot_bias_vs_operational": 310.0,
+   "ercot_mape_vs_operational": 2.88,
+   "ercot_bias_vs_native": 291.0,
+   "ercot_mape_vs_native": 2.86,
+   "ercot_bias_vs_eia_demand": 312.0,
+   "ercot_mape_vs_eia_demand": 2.88,
+   "operational_minus_native": -19.0,
+   "operational_minus_eia_demand": 2.0
+  },
+  "2022": {
+   "hours": 8760,
+   "ercot_bias_vs_operational": 109.0,
+   "ercot_mape_vs_operational": 2.79,
+   "ercot_bias_vs_native": 194.0,
+   "ercot_mape_vs_native": 2.75,
+   "ercot_bias_vs_eia_demand": 112.0,
+   "ercot_mape_vs_eia_demand": 2.79,
+   "operational_minus_native": 85.0,
+   "operational_minus_eia_demand": 2.0
+  },
+  "2023": {
+   "hours": 8760,
+   "ercot_bias_vs_operational": 265.0,
+   "ercot_mape_vs_operational": 2.61,
+   "ercot_bias_vs_native": 525.0,
+   "ercot_mape_vs_native": 2.65,
+   "ercot_bias_vs_eia_demand": 266.0,
+   "ercot_mape_vs_eia_demand": 2.6,
+   "operational_minus_native": 260.0,
+   "operational_minus_eia_demand": 0.0
+  },
+  "2024": {
+   "hours": 8784,
+   "ercot_bias_vs_operational": 98.0,
+   "ercot_mape_vs_operational": 2.15,
+   "ercot_bias_vs_native": 441.0,
+   "ercot_mape_vs_native": 2.18,
+   "ercot_bias_vs_eia_demand": 199.0,
+   "ercot_mape_vs_eia_demand": 2.16,
+   "operational_minus_native": 343.0,
+   "operational_minus_eia_demand": 101.0
+  },
+  "2025": {
+   "hours": 8653,
+   "ercot_bias_vs_operational": -69.0,
+   "ercot_mape_vs_operational": 2.25,
+   "ercot_bias_vs_native": 641.0,
+   "ercot_mape_vs_native": 2.41,
+   "ercot_bias_vs_eia_demand": 661.0,
+   "ercot_mape_vs_eia_demand": 2.46,
+   "operational_minus_native": 710.0,
+   "operational_minus_eia_demand": 730.0
+  },
+  "2026": {
+   "hours": 7977,
+   "ercot_bias_vs_operational": 105.0,
+   "ercot_mape_vs_operational": 1.72,
+   "ercot_bias_vs_native": 86.0,
+   "ercot_mape_vs_native": 1.71,
+   "ercot_bias_vs_eia_demand": 107.0,
+   "ercot_mape_vs_eia_demand": 1.71,
+   "operational_minus_native": -19.0,
+   "operational_minus_eia_demand": 2.0
+  }
+ },
+ "archived_issue": [
+  {
+   "day": "2026-12-09",
+   "nearest_issues_mean_abs_mw": {
+    "14:30": 0.25,
+    "15:30": 39.52
+   }
+  },
+  {
+   "day": "2026-12-10",
+   "nearest_issues_mean_abs_mw": {
+    "14:30": 0.21,
+    "15:30": 42.44
+   }
+  },
+  {
+   "day": "2026-12-11",
+   "nearest_issues_mean_abs_mw": {
+    "14:30": 0.27,
+    "13:30": 27.02
+   }
+  },
+  {
+   "day": "2026-12-12",
+   "nearest_issues_mean_abs_mw": {
+    "14:30": 0.24,
+    "13:30": 37.07
+   }
+  },
+  {
+   "day": "2026-12-13",
+   "nearest_issues_mean_abs_mw": {
+    "14:30": 0.28,
+    "13:30": 14.74
+   }
+  },
+  {
+   "day": "2026-12-14",
+   "nearest_issues_mean_abs_mw": {
+    "14:30": 0.24,
+    "13:30": 29.98
+   }
+  },
+  {
+   "day": "2026-12-15",
+   "nearest_issues_mean_abs_mw": {
+    "14:30": 0.26,
+    "15:30": 44.75
+   }
+  }
+ ]
+}

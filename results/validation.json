@@ -1,0 +1,1070 @@
+{
+ "references": {
+  "ercot": {
+   "mape": 2.337,
+   "2019": 2.35,
+   "2020": 2.213,
+   "2021": 2.451
+  },
+  "naive": {
+   "mape": 9.23,
+   "2019": 9.936,
+   "2020": 9.115,
+   "2021": 8.616
+  },
+  "vanilla": {
+   "mape": 3.739,
+   "2019": 3.775,
+   "2020": 3.517,
+   "2021": 3.929
+  }
+ },
+ "trials": [
+  {
+   "name": "starting point",
+   "group": "start",
+   "config": {
+    "regression": {
+     "window_days": 1826,
+     "half_life_days": 730,
+     "ridge": 1.0,
+     "weather": "mix"
+    },
+    "boosting": {
+     "window_days": 1461,
+     "half_life_days": 730,
+     "iterations": 400,
+     "learning_rate": 0.03,
+     "leaves": 20,
+     "min_leaf": 200,
+     "l2": 20.0,
+     "max_features": 0.3,
+     "level_days": 7
+    },
+    "calibration": {
+     "window_days": 120,
+     "neighbours": 1
+    }
+   },
+   "regression": {
+    "mape": 2.365,
+    "2019": 2.392,
+    "2020": 2.424,
+    "2021": 2.278
+   },
+   "model": {
+    "mape": 2.231,
+    "2019": 2.261,
+    "2020": 2.282,
+    "2021": 2.149
+   },
+   "zones": {
+    "COAST": 3.191,
+    "EAST": 4.081,
+    "FWEST": 2.861,
+    "NORTH": 5.193,
+    "NCENT": 3.487,
+    "SOUTH": 3.15,
+    "SCENT": 3.527,
+    "WEST": 6.765
+   },
+   "seconds": 106
+  },
+  {
+   "name": "one model of the system total",
+   "group": "structure",
+   "config": {
+    "regression": {
+     "window_days": 1826,
+     "half_life_days": 730,
+     "ridge": 1.0,
+     "weather": "mix"
+    },
+    "boosting": {
+     "window_days": 1461,
+     "half_life_days": 730,
+     "iterations": 400,
+     "learning_rate": 0.03,
+     "leaves": 20,
+     "min_leaf": 200,
+     "l2": 20.0,
+     "max_features": 0.3,
+     "level_days": 7
+    },
+    "calibration": {
+     "window_days": 120,
+     "neighbours": 1
+    }
+   },
+   "regression": {
+    "mape": 2.6,
+    "2019": 2.703,
+    "2020": 2.578,
+    "2021": 2.519
+   },
+   "model": {
+    "mape": 2.43,
+    "2019": 2.489,
+    "2020": 2.426,
+    "2021": 2.374
+   },
+   "zones": {
+    "ERCOT": 2.43
+   },
+   "seconds": 12
+  },
+  {
+   "name": "weather: GFS MOS only in the regression",
+   "group": "weather",
+   "config": {
+    "regression": {
+     "window_days": 1826,
+     "half_life_days": 730,
+     "ridge": 1.0,
+     "weather": "gfs"
+    },
+    "boosting": {
+     "window_days": 1461,
+     "half_life_days": 730,
+     "iterations": 400,
+     "learning_rate": 0.03,
+     "leaves": 20,
+     "min_leaf": 200,
+     "l2": 20.0,
+     "max_features": 0.3,
+     "level_days": 7
+    },
+    "calibration": {
+     "window_days": 120,
+     "neighbours": 1
+    }
+   },
+   "regression": {
+    "mape": 2.5,
+    "2019": 2.489,
+    "2020": 2.578,
+    "2021": 2.432
+   },
+   "model": {
+    "mape": 2.373,
+    "2019": 2.383,
+    "2020": 2.449,
+    "2021": 2.287
+   },
+   "zones": {
+    "COAST": 3.395,
+    "EAST": 4.29,
+    "FWEST": 2.848,
+    "NORTH": 5.275,
+    "NCENT": 3.678,
+    "SOUTH": 3.395,
+    "SCENT": 3.87,
+    "WEST": 6.813
+   },
+   "seconds": 88
+  },
+  {
+   "name": "weather: National Blend only in the regression",
+   "group": "weather",
+   "config": {
+    "regression": {
+     "window_days": 1826,
+     "half_life_days": 730,
+     "ridge": 1.0,
+     "weather": "nbs"
+    },
+    "boosting": {
+     "window_days": 1461,
+     "half_life_days": 730,
+     "iterations": 400,
+     "learning_rate": 0.03,
+     "leaves": 20,
+     "min_leaf": 200,
+     "l2": 20.0,
+     "max_features": 0.3,
+     "level_days": 7
+    },
+    "calibration": {
+     "window_days": 120,
+     "neighbours": 1
+    }
+   },
+   "regression": {
+    "mape": 2.421,
+    "2019": 2.525,
+    "2020": 2.446,
+    "2021": 2.291
+   },
+   "model": {
+    "mape": 2.243,
+    "2019": 2.333,
+    "2020": 2.282,
+    "2021": 2.113
+   },
+   "zones": {
+    "COAST": 3.234,
+    "EAST": 4.109,
+    "FWEST": 2.926,
+    "NORTH": 5.269,
+    "NCENT": 3.539,
+    "SOUTH": 3.168,
+    "SCENT": 3.511,
+    "WEST": 6.839
+   },
+   "seconds": 88
+  },
+  {
+   "name": "recent level over 2 days",
+   "group": "level",
+   "config": {
+    "regression": {
+     "window_days": 1826,
+     "half_life_days": 730,
+     "ridge": 1.0,
+     "weather": "mix"
+    },
+    "boosting": {
+     "window_days": 1461,
+     "half_life_days": 730,
+     "iterations": 400,
+     "learning_rate": 0.03,
+     "leaves": 20,
+     "min_leaf": 200,
+     "l2": 20.0,
+     "max_features": 0.3,
+     "level_days": 2
+    },
+    "calibration": {
+     "window_days": 120,
+     "neighbours": 1
+    }
+   },
+   "regression": {
+    "mape": 2.493,
+    "2019": 2.533,
+    "2020": 2.545,
+    "2021": 2.399
+   },
+   "model": {
+    "mape": 2.163,
+    "2019": 2.195,
+    "2020": 2.219,
+    "2021": 2.073
+   },
+   "zones": {
+    "COAST": 3.155,
+    "EAST": 3.943,
+    "FWEST": 2.799,
+    "NORTH": 5.093,
+    "NCENT": 3.426,
+    "SOUTH": 3.064,
+    "SCENT": 3.446,
+    "WEST": 6.625
+   },
+   "seconds": 88
+  },
+  {
+   "name": "recent level over 3 days",
+   "group": "level",
+   "config": {
+    "regression": {
+     "window_days": 1826,
+     "half_life_days": 730,
+     "ridge": 1.0,
+     "weather": "mix"
+    },
+    "boosting": {
+     "window_days": 1461,
+     "half_life_days": 730,
+     "iterations": 400,
+     "learning_rate": 0.03,
+     "leaves": 20,
+     "min_leaf": 200,
+     "l2": 20.0,
+     "max_features": 0.3,
+     "level_days": 3
+    },
+    "calibration": {
+     "window_days": 120,
+     "neighbours": 1
+    }
+   },
+   "regression": {
+    "mape": 2.455,
+    "2019": 2.506,
+    "2020": 2.504,
+    "2021": 2.354
+   },
+   "model": {
+    "mape": 2.211,
+    "2019": 2.262,
+    "2020": 2.272,
+    "2021": 2.096
+   },
+   "zones": {
+    "COAST": 3.19,
+    "EAST": 4.014,
+    "FWEST": 2.822,
+    "NORTH": 5.086,
+    "NCENT": 3.5,
+    "SOUTH": 3.127,
+    "SCENT": 3.502,
+    "WEST": 6.725
+   },
+   "seconds": 88
+  },
+  {
+   "name": "recent level over 4 days",
+   "group": "level",
+   "config": {
+    "regression": {
+     "window_days": 1826,
+     "half_life_days": 730,
+     "ridge": 1.0,
+     "weather": "mix"
+    },
+    "boosting": {
+     "window_days": 1461,
+     "half_life_days": 730,
+     "iterations": 400,
+     "learning_rate": 0.03,
+     "leaves": 20,
+     "min_leaf": 200,
+     "l2": 20.0,
+     "max_features": 0.3,
+     "level_days": 4
+    },
+    "calibration": {
+     "window_days": 120,
+     "neighbours": 1
+    }
+   },
+   "regression": {
+    "mape": 2.423,
+    "2019": 2.464,
+    "2020": 2.471,
+    "2021": 2.332
+   },
+   "model": {
+    "mape": 2.25,
+    "2019": 2.3,
+    "2020": 2.303,
+    "2021": 2.146
+   },
+   "zones": {
+    "COAST": 3.224,
+    "EAST": 4.093,
+    "FWEST": 2.864,
+    "NORTH": 5.178,
+    "NCENT": 3.553,
+    "SOUTH": 3.172,
+    "SCENT": 3.549,
+    "WEST": 6.755
+   },
+   "seconds": 88
+  },
+  {
+   "name": "recent level over 14 days",
+   "group": "level",
+   "config": {
+    "regression": {
+     "window_days": 1826,
+     "half_life_days": 730,
+     "ridge": 1.0,
+     "weather": "mix"
+    },
+    "boosting": {
+     "window_days": 1461,
+     "half_life_days": 730,
+     "iterations": 400,
+     "learning_rate": 0.03,
+     "leaves": 20,
+     "min_leaf": 200,
+     "l2": 20.0,
+     "max_features": 0.3,
+     "level_days": 14
+    },
+    "calibration": {
+     "window_days": 120,
+     "neighbours": 1
+    }
+   },
+   "regression": {
+    "mape": 2.389,
+    "2019": 2.375,
+    "2020": 2.395,
+    "2021": 2.396
+   },
+   "model": {
+    "mape": 2.279,
+    "2019": 2.262,
+    "2020": 2.309,
+    "2021": 2.267
+   },
+   "zones": {
+    "COAST": 3.275,
+    "EAST": 4.144,
+    "FWEST": 2.944,
+    "NORTH": 5.152,
+    "NCENT": 3.534,
+    "SOUTH": 3.166,
+    "SCENT": 3.541,
+    "WEST": 6.79
+   },
+   "seconds": 87
+  },
+  {
+   "name": "boosting window 3 years",
+   "group": "boosting",
+   "config": {
+    "regression": {
+     "window_days": 1826,
+     "half_life_days": 730,
+     "ridge": 1.0,
+     "weather": "mix"
+    },
+    "boosting": {
+     "window_days": 1096,
+     "half_life_days": 730,
+     "iterations": 400,
+     "learning_rate": 0.03,
+     "leaves": 20,
+     "min_leaf": 200,
+     "l2": 20.0,
+     "max_features": 0.3,
+     "level_days": 7
+    },
+    "calibration": {
+     "window_days": 120,
+     "neighbours": 1
+    }
+   },
+   "regression": {
+    "mape": 2.365,
+    "2019": 2.392,
+    "2020": 2.424,
+    "2021": 2.278
+   },
+   "model": {
+    "mape": 2.237,
+    "2019": 2.261,
+    "2020": 2.301,
+    "2021": 2.146
+   },
+   "zones": {
+    "COAST": 3.234,
+    "EAST": 4.062,
+    "FWEST": 2.875,
+    "NORTH": 5.147,
+    "NCENT": 3.485,
+    "SOUTH": 3.172,
+    "SCENT": 3.551,
+    "WEST": 6.778
+   },
+   "seconds": 73
+  },
+  {
+   "name": "boosting window 6 years",
+   "group": "boosting",
+   "config": {
+    "regression": {
+     "window_days": 1826,
+     "half_life_days": 730,
+     "ridge": 1.0,
+     "weather": "mix"
+    },
+    "boosting": {
+     "window_days": 2191,
+     "half_life_days": 730,
+     "iterations": 400,
+     "learning_rate": 0.03,
+     "leaves": 20,
+     "min_leaf": 200,
+     "l2": 20.0,
+     "max_features": 0.3,
+     "level_days": 7
+    },
+    "calibration": {
+     "window_days": 120,
+     "neighbours": 1
+    }
+   },
+   "regression": {
+    "mape": 2.365,
+    "2019": 2.392,
+    "2020": 2.424,
+    "2021": 2.278
+   },
+   "model": {
+    "mape": 2.229,
+    "2019": 2.257,
+    "2020": 2.286,
+    "2021": 2.142
+   },
+   "zones": {
+    "COAST": 3.198,
+    "EAST": 4.051,
+    "FWEST": 2.83,
+    "NORTH": 5.187,
+    "NCENT": 3.49,
+    "SOUTH": 3.125,
+    "SCENT": 3.522,
+    "WEST": 6.73
+   },
+   "seconds": 108
+  },
+  {
+   "name": "boosting half-life 1 year",
+   "group": "boosting",
+   "config": {
+    "regression": {
+     "window_days": 1826,
+     "half_life_days": 730,
+     "ridge": 1.0,
+     "weather": "mix"
+    },
+    "boosting": {
+     "window_days": 1461,
+     "half_life_days": 365,
+     "iterations": 400,
+     "learning_rate": 0.03,
+     "leaves": 20,
+     "min_leaf": 200,
+     "l2": 20.0,
+     "max_features": 0.3,
+     "level_days": 7
+    },
+    "calibration": {
+     "window_days": 120,
+     "neighbours": 1
+    }
+   },
+   "regression": {
+    "mape": 2.365,
+    "2019": 2.392,
+    "2020": 2.424,
+    "2021": 2.278
+   },
+   "model": {
+    "mape": 2.243,
+    "2019": 2.277,
+    "2020": 2.29,
+    "2021": 2.161
+   },
+   "zones": {
+    "COAST": 3.217,
+    "EAST": 4.066,
+    "FWEST": 2.865,
+    "NORTH": 5.309,
+    "NCENT": 3.503,
+    "SOUTH": 3.153,
+    "SCENT": 3.537,
+    "WEST": 6.755
+   },
+   "seconds": 88
+  },
+  {
+   "name": "800 trees",
+   "group": "boosting",
+   "config": {
+    "regression": {
+     "window_days": 1826,
+     "half_life_days": 730,
+     "ridge": 1.0,
+     "weather": "mix"
+    },
+    "boosting": {
+     "window_days": 1461,
+     "half_life_days": 730,
+     "iterations": 800,
+     "learning_rate": 0.03,
+     "leaves": 20,
+     "min_leaf": 200,
+     "l2": 20.0,
+     "max_features": 0.3,
+     "level_days": 7
+    },
+    "calibration": {
+     "window_days": 120,
+     "neighbours": 1
+    }
+   },
+   "regression": {
+    "mape": 2.365,
+    "2019": 2.392,
+    "2020": 2.424,
+    "2021": 2.278
+   },
+   "model": {
+    "mape": 2.22,
+    "2019": 2.246,
+    "2020": 2.259,
+    "2021": 2.152
+   },
+   "zones": {
+    "COAST": 3.217,
+    "EAST": 4.084,
+    "FWEST": 2.871,
+    "NORTH": 5.209,
+    "NCENT": 3.466,
+    "SOUTH": 3.139,
+    "SCENT": 3.537,
+    "WEST": 6.813
+   },
+   "seconds": 160
+  },
+  {
+   "name": "40 leaves",
+   "group": "boosting",
+   "config": {
+    "regression": {
+     "window_days": 1826,
+     "half_life_days": 730,
+     "ridge": 1.0,
+     "weather": "mix"
+    },
+    "boosting": {
+     "window_days": 1461,
+     "half_life_days": 730,
+     "iterations": 400,
+     "learning_rate": 0.03,
+     "leaves": 40,
+     "min_leaf": 200,
+     "l2": 20.0,
+     "max_features": 0.3,
+     "level_days": 7
+    },
+    "calibration": {
+     "window_days": 120,
+     "neighbours": 1
+    }
+   },
+   "regression": {
+    "mape": 2.365,
+    "2019": 2.392,
+    "2020": 2.424,
+    "2021": 2.278
+   },
+   "model": {
+    "mape": 2.234,
+    "2019": 2.256,
+    "2020": 2.281,
+    "2021": 2.164
+   },
+   "zones": {
+    "COAST": 3.219,
+    "EAST": 4.071,
+    "FWEST": 2.861,
+    "NORTH": 5.235,
+    "NCENT": 3.476,
+    "SOUTH": 3.146,
+    "SCENT": 3.535,
+    "WEST": 6.771
+   },
+   "seconds": 114
+  },
+  {
+   "name": "min leaf 80",
+   "group": "boosting",
+   "config": {
+    "regression": {
+     "window_days": 1826,
+     "half_life_days": 730,
+     "ridge": 1.0,
+     "weather": "mix"
+    },
+    "boosting": {
+     "window_days": 1461,
+     "half_life_days": 730,
+     "iterations": 400,
+     "learning_rate": 0.03,
+     "leaves": 20,
+     "min_leaf": 80,
+     "l2": 20.0,
+     "max_features": 0.3,
+     "level_days": 7
+    },
+    "calibration": {
+     "window_days": 120,
+     "neighbours": 1
+    }
+   },
+   "regression": {
+    "mape": 2.365,
+    "2019": 2.392,
+    "2020": 2.424,
+    "2021": 2.278
+   },
+   "model": {
+    "mape": 2.236,
+    "2019": 2.273,
+    "2020": 2.284,
+    "2021": 2.149
+   },
+   "zones": {
+    "COAST": 3.21,
+    "EAST": 4.072,
+    "FWEST": 2.851,
+    "NORTH": 5.209,
+    "NCENT": 3.481,
+    "SOUTH": 3.138,
+    "SCENT": 3.549,
+    "WEST": 6.754
+   },
+   "seconds": 87
+  },
+  {
+   "name": "60% of features per split",
+   "group": "boosting",
+   "config": {
+    "regression": {
+     "window_days": 1826,
+     "half_life_days": 730,
+     "ridge": 1.0,
+     "weather": "mix"
+    },
+    "boosting": {
+     "window_days": 1461,
+     "half_life_days": 730,
+     "iterations": 400,
+     "learning_rate": 0.03,
+     "leaves": 20,
+     "min_leaf": 200,
+     "l2": 20.0,
+     "max_features": 0.6,
+     "level_days": 7
+    },
+    "calibration": {
+     "window_days": 120,
+     "neighbours": 1
+    }
+   },
+   "regression": {
+    "mape": 2.365,
+    "2019": 2.392,
+    "2020": 2.424,
+    "2021": 2.278
+   },
+   "model": {
+    "mape": 2.237,
+    "2019": 2.267,
+    "2020": 2.281,
+    "2021": 2.16
+   },
+   "zones": {
+    "COAST": 3.2,
+    "EAST": 4.081,
+    "FWEST": 2.86,
+    "NORTH": 5.201,
+    "NCENT": 3.5,
+    "SOUTH": 3.147,
+    "SCENT": 3.537,
+    "WEST": 6.777
+   },
+   "seconds": 90
+  },
+  {
+   "name": "regression window 3 years",
+   "group": "regression",
+   "config": {
+    "regression": {
+     "window_days": 1096,
+     "half_life_days": 730,
+     "ridge": 1.0,
+     "weather": "mix"
+    },
+    "boosting": {
+     "window_days": 1461,
+     "half_life_days": 730,
+     "iterations": 400,
+     "learning_rate": 0.03,
+     "leaves": 20,
+     "min_leaf": 200,
+     "l2": 20.0,
+     "max_features": 0.3,
+     "level_days": 7
+    },
+    "calibration": {
+     "window_days": 120,
+     "neighbours": 1
+    }
+   },
+   "regression": {
+    "mape": 8.507,
+    "2019": 2.42,
+    "2020": 2.416,
+    "2021": 20.941
+   },
+   "model": {
+    "mape": 8.309,
+    "2019": 2.303,
+    "2020": 2.302,
+    "2021": 20.575
+   },
+   "zones": {
+    "COAST": 29.668,
+    "EAST": 4.198,
+    "FWEST": 2.805,
+    "NORTH": 5.208,
+    "NCENT": 3.538,
+    "SOUTH": 3.177,
+    "SCENT": 3.55,
+    "WEST": 6.802
+   },
+   "seconds": 84
+  },
+  {
+   "name": "regression half-life 1 year",
+   "group": "regression",
+   "config": {
+    "regression": {
+     "window_days": 1826,
+     "half_life_days": 365,
+     "ridge": 1.0,
+     "weather": "mix"
+    },
+    "boosting": {
+     "window_days": 1461,
+     "half_life_days": 730,
+     "iterations": 400,
+     "learning_rate": 0.03,
+     "leaves": 20,
+     "min_leaf": 200,
+     "l2": 20.0,
+     "max_features": 0.3,
+     "level_days": 7
+    },
+    "calibration": {
+     "window_days": 120,
+     "neighbours": 1
+    }
+   },
+   "regression": {
+    "mape": 2.358,
+    "2019": 2.398,
+    "2020": 2.402,
+    "2021": 2.273
+   },
+   "model": {
+    "mape": 2.25,
+    "2019": 2.288,
+    "2020": 2.293,
+    "2021": 2.169
+   },
+   "zones": {
+    "COAST": 3.285,
+    "EAST": 4.17,
+    "FWEST": 2.845,
+    "NORTH": 5.342,
+    "NCENT": 3.506,
+    "SOUTH": 3.16,
+    "SCENT": 3.552,
+    "WEST": 6.832
+   },
+   "seconds": 87
+  },
+  {
+   "name": "ridge penalty 5",
+   "group": "regression",
+   "config": {
+    "regression": {
+     "window_days": 1826,
+     "half_life_days": 730,
+     "ridge": 5.0,
+     "weather": "mix"
+    },
+    "boosting": {
+     "window_days": 1461,
+     "half_life_days": 730,
+     "iterations": 400,
+     "learning_rate": 0.03,
+     "leaves": 20,
+     "min_leaf": 200,
+     "l2": 20.0,
+     "max_features": 0.3,
+     "level_days": 7
+    },
+    "calibration": {
+     "window_days": 120,
+     "neighbours": 1
+    }
+   },
+   "regression": {
+    "mape": 2.374,
+    "2019": 2.406,
+    "2020": 2.429,
+    "2021": 2.284
+   },
+   "model": {
+    "mape": 2.237,
+    "2019": 2.272,
+    "2020": 2.283,
+    "2021": 2.152
+   },
+   "zones": {
+    "COAST": 3.179,
+    "EAST": 4.059,
+    "FWEST": 2.838,
+    "NORTH": 5.19,
+    "NCENT": 3.486,
+    "SOUTH": 3.127,
+    "SCENT": 3.523,
+    "WEST": 6.721
+   },
+   "seconds": 88
+  },
+  {
+   "name": "plus this morning's load, hours 1 to 10",
+   "group": "not used",
+   "config": {
+    "regression": {
+     "window_days": 1826,
+     "half_life_days": 730,
+     "ridge": 1.0,
+     "weather": "mix"
+    },
+    "boosting": {
+     "window_days": 1461,
+     "half_life_days": 730,
+     "iterations": 400,
+     "learning_rate": 0.03,
+     "leaves": 20,
+     "min_leaf": 200,
+     "l2": 20.0,
+     "max_features": 0.3,
+     "level_days": 7
+    },
+    "calibration": {
+     "window_days": 120,
+     "neighbours": 1
+    }
+   },
+   "regression": {
+    "mape": 2.365,
+    "2019": 2.392,
+    "2020": 2.424,
+    "2021": 2.278
+   },
+   "model": {
+    "mape": 2.157,
+    "2019": 2.162,
+    "2020": 2.214,
+    "2021": 2.093
+   },
+   "zones": {
+    "COAST": 3.163,
+    "EAST": 4.038,
+    "FWEST": 2.848,
+    "NORTH": 5.193,
+    "NCENT": 3.444,
+    "SOUTH": 3.092,
+    "SCENT": 3.444,
+    "WEST": 6.695
+   },
+   "seconds": 91
+  },
+  {
+   "name": "recent level over 1 day",
+   "group": "level",
+   "kind": "zones",
+   "config": {
+    "regression": {
+     "window_days": 1826,
+     "half_life_days": 730,
+     "ridge": 1.0,
+     "weather": "mix"
+    },
+    "boosting": {
+     "window_days": 1461,
+     "half_life_days": 730,
+     "iterations": 400,
+     "learning_rate": 0.03,
+     "leaves": 20,
+     "min_leaf": 200,
+     "l2": 20.0,
+     "max_features": 0.3,
+     "level_days": 1
+    },
+    "calibration": {
+     "window_days": 120,
+     "neighbours": 1
+    }
+   },
+   "regression": {
+    "mape": 2.56,
+    "2019": 2.605,
+    "2020": 2.609,
+    "2021": 2.463
+   },
+   "model": {
+    "mape": 2.155,
+    "2019": 2.181,
+    "2020": 2.211,
+    "2021": 2.072
+   },
+   "zones": {
+    "COAST": 3.167,
+    "EAST": 3.952,
+    "FWEST": 2.818,
+    "NORTH": 5.05,
+    "NCENT": 3.424,
+    "SOUTH": 3.08,
+    "SCENT": 3.452,
+    "WEST": 6.661
+   },
+   "seconds": 90
+  },
+  {
+   "name": "trees on 2-day and 7-day levels, averaged",
+   "group": "level",
+   "kind": "pair",
+   "config": {
+    "regression": {
+     "window_days": 1826,
+     "half_life_days": 730,
+     "ridge": 1.0,
+     "weather": "mix"
+    },
+    "boosting": {
+     "window_days": 1461,
+     "half_life_days": 730,
+     "iterations": 400,
+     "learning_rate": 0.03,
+     "leaves": 20,
+     "min_leaf": 200,
+     "l2": 20.0,
+     "max_features": 0.3,
+     "level_days": 2
+    },
+    "calibration": {
+     "window_days": 120,
+     "neighbours": 1
+    }
+   },
+   "regression": {
+    "mape": 2.493,
+    "2019": 2.533,
+    "2020": 2.545,
+    "2021": 2.399
+   },
+   "model": {
+    "mape": 2.173,
+    "2019": 2.205,
+    "2020": 2.23,
+    "2021": 2.082
+   },
+   "zones": {
+    "COAST": 3.128,
+    "EAST": 3.975,
+    "FWEST": 2.785,
+    "NORTH": 5.086,
+    "NCENT": 3.414,
+    "SOUTH": 3.069,
+    "SCENT": 3.446,
+    "WEST": 6.639
+   },
+   "seconds": 176
+  }
+ ],
+ "calibration": []
+}
