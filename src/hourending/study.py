@@ -210,6 +210,12 @@ def without(whole: Panel, source: str) -> Panel:
     return replace(whole, weather=air)
 
 
+def overnight(tables: dataset.Tables, stop: date) -> Panel:
+    """The panel as it would be with only the 00Z and 01Z bulletins."""
+    early = tables.weather[tables.weather["run"].dt.hour <= 1]
+    return panel.build(tables.load, early, protocol.PANEL_FROM, stop)
+
+
 def bottom_up(whole: Panel, first: date, stop: date, config: Config) -> np.ndarray:
     """System median as the published model makes it: the sum of the eight zone medians, in MW."""
     out = backtest.run(whole, ZONES, first, stop, protocol.CHAIN_FROM, config, (0.5,))
@@ -261,6 +267,12 @@ def ablate() -> None:
             "note": "Measured temperature, humidity and wind in place of the forecast. Impossible "
             "in practice: it shows how much of the error belongs to the weather forecast",
             "mape": error(bottom_up(observed_weather(whole), first, stop, config)),
+        },
+        {
+            "name": "Weather 12 hours older",
+            "note": "The overnight runs instead of the morning ones. A leak would show up as a "
+            "cliff here; honest forecasts fade gradually",
+            "mape": error(bottom_up(overnight(tables, stop), first, stop, config)),
         },
         {
             "name": "One model of the total",

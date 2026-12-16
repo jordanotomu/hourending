@@ -40,7 +40,6 @@ void start(async () => {
   };
   const index: StripIndex = {
     months: [{ month: "kit", start: month.start, hours, kind: "backtest" }],
-    observedThrough: "",
     issue: { at: new Date(Date.parse(month.start) + (now - 1) * 3_600_000).toISOString(), day: "", late: false },
   };
   const strip = new Strip(index, () => Promise.resolve(month));

@@ -100,6 +100,10 @@ def main() -> None:
     ablate = commands.add_parser("ablate", help="rerun the test period with one part changed")
     ablate.set_defaults(run=lambda _: study.ablate())
 
+    writing = commands.add_parser("writeup", help="fill the tables in README.md and docs/")
+    writing.add_argument("--check", action="store_true", help="fail if any table is out of date")
+    writing.set_defaults(run=_writeup)
+
     history = commands.add_parser("history", help="write the data the daily job starts from")
     history.set_defaults(run=_history)
 
@@ -117,6 +121,14 @@ def main() -> None:
     except (protocol.SealedError, FileNotFoundError) as exc:
         print(f"hourending: {exc}", file=sys.stderr)
         raise SystemExit(1) from exc
+
+
+def _writeup(args: argparse.Namespace) -> None:
+    stale = writeup.run(args.check)
+    for path in stale:
+        print(f"{'out of date' if args.check else 'updated'}: {path.relative_to(paths.ROOT)}")
+    if args.check and stale:
+        raise SystemExit(1)
 
 
 def _export(args: argparse.Namespace) -> None:

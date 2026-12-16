@@ -5,8 +5,6 @@ export type Kind = "backtest" | "reconstructed" | "live";
 
 export interface StripIndex {
   months: { month: string; start: string; hours: number; kind: Kind }[];
-  /** UTC hour-ending of the first hour that had no actual when the site was built. */
-  observedThrough: string;
   issue: { at: string; day: string; late: boolean } | null;
 }
 

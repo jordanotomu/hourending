@@ -16,3 +16,10 @@ site/dist/
 site/test-results/
 site/playwright-report/
 .DS_Store
+
+# Rebuilt from live/ by every site build.
+site/public/data/tomorrow.json
+site/public/data/record.json
+site/public/data/strip/index.json
+site/public/data/strip/*-live.json
+site/public/data/strip/*-reconstructed.json

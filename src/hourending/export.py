@@ -157,12 +157,10 @@ def daily(ledger: Ledger | None = None, folder: Path = DATA) -> None:
             )
 
     latest = ledger.read("forecasts", newest)
-    actual_days = ledger.days("actuals")
     _write(
         folder / "strip" / "index.json",
         {
             "months": months,
-            "observedThrough": _iso(clock.day_hours(actual_days[-1])[-1]),
             "issue": {
                 "at": latest["issued_at"], "day": latest["day"], "late": latest["late"],
             },

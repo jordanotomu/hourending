@@ -1,17 +1,39 @@
-"""Checks behind two claims in docs/DATA.md: which load ERCOT's forecast aims at, and which of its
-hourly issues EIA archives. Results go to results/audit.json."""
+"""Checks behind claims in docs/DATA.md and docs/LEAKAGE.md: which load ERCOT's forecast aims at,
+which of its hourly issues EIA archives, how wrong the weather bulletins were, and whether the real
+model on real data ignores everything published after the deadline. Results: results/audit.json."""
 
 from __future__ import annotations
 
 import json
-from datetime import timedelta
-from typing import Any
+from datetime import date, timedelta
+from typing import Any, Final
 
+import numpy as np
 import pandas as pd
 
-from hourending import clock, fetch, paths
+from hourending import (
+    backtest,
+    clock,
+    conformal,
+    dataset,
+    fetch,
+    models,
+    panel,
+    paths,
+    protocol,
+    study,
+)
 from hourending.sources import eia930, ercot_live
-from hourending.zones import SYSTEM
+from hourending.zones import SERIES, SYSTEM
+
+#: A summer peak, a freeze, a holiday, a month's first day and a clock change.
+SCRAMBLE_DAYS: Final = (
+    date(2023, 8, 10),
+    date(2024, 1, 16),
+    date(2025, 11, 27),
+    date(2022, 6, 1),
+    date(2025, 3, 9),
+)
 
 
 def load_series() -> dict[str, dict[str, float]]:
@@ -80,8 +102,82 @@ def archived_issue() -> list[dict[str, Any]]:
     return out
 
 
+def scramble(days: tuple[date, ...] = SCRAMBLE_DAYS) -> list[dict[str, Any]]:
+    """The leakage test of tests/test_leakage.py on the real data and the published model.
+
+    For each day, everything published after its deadline is replaced with garbage and the whole
+    pipeline is rerun. Only whether the forecast moved is recorded, not how good it was.
+    """
+    config = protocol.frozen()
+    tables = dataset.read()
+    out = []
+    for day in days:
+        due = clock.deadline(day)
+        load, weather = tables.load.copy(), tables.weather.copy()
+        delivery = clock.delivery_dates(pd.DatetimeIndex(load.index))
+        public = pd.DatetimeIndex([dataset.load_published(d) for d in delivery])
+        load.loc[public > due] *= 3.0
+        late = weather["published"] > due
+        weather.loc[late, ["tmp", "dpt", "wsp", "sky"]] = 1.0
+        clean = _one_day(tables.load, tables.weather, day, config)
+        dirty = _one_day(load, weather, day, config)
+        out.append(
+            {
+                "day": str(day),
+                "loads_replaced": int((public > due).sum()),
+                "bulletin_rows_replaced": int(late.sum()),
+                "largest_change_mw": float(np.abs(clean - dirty).max()),
+            }
+        )
+    return out
+
+
+def _one_day(
+    load: pd.DataFrame, weather: pd.DataFrame, day: date, config: models.Config
+) -> np.ndarray:
+    """Calibrated system quantiles for one day, calibrated on that month and the one before."""
+    whole = panel.build(load, weather, protocol.PANEL_FROM, day + timedelta(days=20))
+    first = (pd.Timestamp(day).replace(day=1) - pd.DateOffset(months=1)).date()
+    stop = day + timedelta(days=20)
+    out = backtest.run(whole, SERIES, first, stop, protocol.CHAIN_FROM, config)
+    at = whole.position(day)
+    fixed = conformal.calibrate(
+        out[SYSTEM].quantiles,
+        backtest.log_load(whole, SYSTEM),
+        slice(at, at + 1),
+        config.calibration,
+    )
+    return np.exp(fixed)
+
+
+def weather_error() -> dict[str, Any]:
+    """How wrong the bulletins were, against what stations later measured.
+
+    If near-actual weather had slipped in, these errors would be close to zero.
+    """
+    whole = panel.build(
+        dataset.read().load, dataset.read().weather, protocol.PANEL_FROM, protocol.TEST[1]
+    )
+    seen = study.observed_weather(whole)
+    rows = whole.slice(*protocol.TEST)
+    out: dict[str, Any] = {}
+    for source in ("GFS", "NBS"):
+        key = (source, "tmp", SYSTEM)
+        gap = whole.weather[key][rows] - seen.weather[key][rows]
+        out[source] = {
+            "mean_absolute_error_f": round(float(np.nanmean(np.abs(gap))), 2),
+            "bias_f": round(float(np.nanmean(gap)), 2),
+        }
+    return out
+
+
 def run() -> None:
-    body = {"load_series": load_series(), "archived_issue": archived_issue()}
     path = paths.RESULTS / "audit.json"
+    body = {
+        "load_series": load_series(),
+        "archived_issue": archived_issue(),
+        "weather_error_system_mean": weather_error(),
+        "scramble": scramble(),
+    }
     path.parent.mkdir(exist_ok=True)
     path.write_text(json.dumps(body, indent=1) + "\n")

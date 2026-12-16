@@ -44,7 +44,7 @@ class Trial:
     name: str
     group: str
     config: Config = START
-    kind: str = "zones"  # "zones", "direct" or "morning"
+    kind: str = "zones"  # "zones", "direct", "pair" or "morning"
 
 
 def regression(**change: Any) -> Config:
@@ -74,6 +74,8 @@ TRIALS: Final = (
     Trial("regression window 3 years", "regression", regression(window_days=1096)),
     Trial("regression half-life 1 year", "regression", regression(half_life_days=365)),
     Trial("ridge penalty 5", "regression", regression(ridge=5.0)),
+    Trial("recent level over 1 day", "level", boosting(level_days=1)),
+    Trial("trees on 2-day and 7-day levels, averaged", "level", boosting(level_days=2), "pair"),
     Trial("plus this morning's load, hours 1 to 10", "not used", kind="morning"),
 )
 
@@ -129,28 +131,37 @@ def with_morning(b: Bench, stages: dict[str, Stage]) -> dict[str, Stage]:
     }
 
 
-def run_trial(b: Bench, trial: Trial) -> dict[str, Any]:
-    began = time.monotonic()
+def median_grids(
+    b: Bench, config: Config, names: list[str], morning: bool = False
+) -> tuple[dict[str, np.ndarray], np.ndarray]:
+    """Median forecast of each series over validation, and the regression's total, in MW."""
     first, stop = protocol.VALIDATION
-    names = [SYSTEM] if trial.kind == "direct" else list(ZONES)
-    stages = {
-        s: backtest.prepare(b.whole, s, protocol.CHAIN_FROM, stop, trial.config) for s in names
-    }
-    if trial.kind == "morning":
+    stages = {s: backtest.prepare(b.whole, s, protocol.CHAIN_FROM, stop, config) for s in names}
+    if morning:
         stages = with_morning(b, stages)
-    folds = backtest.month_folds(b.whole, first, stop)
-    keys = [(s, f) for s in names for f in folds]
+    keys = [(s, f) for s in names for f in backtest.month_folds(b.whole, first, stop)]
     fitted = Parallel(n_jobs=-1)(
-        delayed(backtest.boost_quantile)(stages[s], f, trial.config, 0.5) for s, f in keys
+        delayed(backtest.boost_quantile)(stages[s], f, config, 0.5) for s, f in keys
     )
     grids = {s: np.full(b.whole.load[SYSTEM].shape, np.nan) for s in names}
     for (s, fold), values in zip(keys, fitted, strict=True):
         grids[s][fold.rows] = np.exp(values)
-    boosted = np.sum([grids[s][b.rows] for s in names], axis=0)
     plain = np.sum([np.exp(stages[s].base + stages[s].level)[b.rows] for s in names], axis=0)
+    return grids, plain
+
+
+def run_trial(b: Bench, trial: Trial) -> dict[str, Any]:
+    began = time.monotonic()
+    names = [SYSTEM] if trial.kind == "direct" else list(ZONES)
+    grids, plain = median_grids(b, trial.config, names, morning=trial.kind == "morning")
+    if trial.kind == "pair":
+        other, _ = median_grids(b, START, names)
+        grids = {s: (grids[s] + other[s]) / 2 for s in names}
+    boosted = np.sum([grids[s][b.rows] for s in names], axis=0)
     return {
         "name": trial.name,
         "group": trial.group,
+        "kind": trial.kind,
         "config": asdict(trial.config),
         "regression": result(b, plain),
         "model": result(b, boosted),
@@ -198,10 +209,15 @@ def calibration_trials(b: Bench, config: Config) -> list[dict[str, Any]]:
 
 
 def run(say: Callable[[str], None] = print) -> None:
+    """Run every trial not already in the results file."""
     b = bench()
     body: dict[str, Any] = {"references": references(b), "trials": [], "calibration": []}
-    say(f"references {body['references']}")
+    if OUTPUT.exists():
+        body = json.loads(OUTPUT.read_text())
+    finished = {t["name"] for t in body["trials"]}
     for trial in TRIALS:
+        if trial.name in finished:
+            continue
         done = run_trial(b, trial)
         body["trials"].append(done)
         say(f"{done['name']}: {done['model']} (regression {done['regression']['mape']})")
