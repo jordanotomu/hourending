@@ -1,0 +1,26 @@
+{
+  "fingerprint": "d0cebee5d278",
+  "config": {
+    "regression": {
+      "window_days": 1826,
+      "half_life_days": 730,
+      "ridge": 1.0,
+      "weather": "mix"
+    },
+    "boosting": {
+      "window_days": 1461,
+      "half_life_days": 730,
+      "iterations": 400,
+      "learning_rate": 0.03,
+      "leaves": 20,
+      "min_leaf": 200,
+      "l2": 20.0,
+      "max_features": 0.3,
+      "level_days": 1
+    },
+    "calibration": {
+      "window_days": 365,
+      "neighbours": 2
+    }
+  }
+}

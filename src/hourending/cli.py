@@ -21,6 +21,7 @@ from hourending import (
     protocol,
     study,
     tune,
+    writeup,
 )
 
 
@@ -87,6 +88,11 @@ def main() -> None:
 
     tuning = commands.add_parser("tune", help="run every validation trial (about 40 minutes)")
     tuning.set_defaults(run=lambda _: tune.run())
+
+    settling = commands.add_parser(
+        "settle", help="choose settings from the trials, tune calibration, freeze (validation only)"
+    )
+    settling.set_defaults(run=lambda _: print(f"frozen: {tune.settle()}"))
 
     predict = commands.add_parser("predict", help="rolling backtest of every model and zone")
     predict.set_defaults(run=lambda _: study.predict())

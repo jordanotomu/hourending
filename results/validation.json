@@ -1064,7 +1064,236 @@
     "WEST": 6.639
    },
    "seconds": 176
+  },
+  {
+   "name": "chosen together",
+   "group": "chosen",
+   "kind": "zones",
+   "config": {
+    "regression": {
+     "window_days": 1826,
+     "half_life_days": 730,
+     "ridge": 1.0,
+     "weather": "mix"
+    },
+    "boosting": {
+     "window_days": 1461,
+     "half_life_days": 730,
+     "iterations": 400,
+     "learning_rate": 0.03,
+     "leaves": 20,
+     "min_leaf": 200,
+     "l2": 20.0,
+     "max_features": 0.3,
+     "level_days": 1
+    },
+    "calibration": {
+     "window_days": 120,
+     "neighbours": 1
+    }
+   },
+   "regression": {
+    "mape": 2.56,
+    "2019": 2.605,
+    "2020": 2.609,
+    "2021": 2.463
+   },
+   "model": {
+    "mape": 2.155,
+    "2019": 2.181,
+    "2020": 2.211,
+    "2021": 2.072
+   },
+   "zones": {
+    "COAST": 3.167,
+    "EAST": 3.952,
+    "FWEST": 2.818,
+    "NORTH": 5.05,
+    "NCENT": 3.424,
+    "SOUTH": 3.08,
+    "SCENT": 3.452,
+    "WEST": 6.661
+   },
+   "seconds": 91
   }
  ],
- "calibration": []
+ "calibration": [
+  {
+   "name": "uncalibrated",
+   "setting": null,
+   "coverage80": 68.32,
+   "coverage95": 87.25,
+   "below80": 15.0,
+   "above80": 16.67,
+   "width80": 2611.0,
+   "width95": 4270.8,
+   "pinball": 230.05
+  },
+  {
+   "name": "45 days, 1 hour either side",
+   "setting": {
+    "window_days": 45,
+    "neighbours": 1
+   },
+   "coverage80": 78.91,
+   "coverage95": 93.92,
+   "below80": 10.64,
+   "above80": 10.45,
+   "width80": 3353.5,
+   "width95": 6443.7,
+   "pinball": 227.98
+  },
+  {
+   "name": "45 days, 2 hours either side",
+   "setting": {
+    "window_days": 45,
+    "neighbours": 2
+   },
+   "coverage80": 78.84,
+   "coverage95": 93.82,
+   "below80": 10.62,
+   "above80": 10.54,
+   "width80": 3309.4,
+   "width95": 6300.0,
+   "pinball": 227.32
+  },
+  {
+   "name": "90 days, 1 hour either side",
+   "setting": {
+    "window_days": 90,
+    "neighbours": 1
+   },
+   "coverage80": 79.04,
+   "coverage95": 94.94,
+   "below80": 10.44,
+   "above80": 10.52,
+   "width80": 3285.4,
+   "width95": 6369.6,
+   "pinball": 225.25
+  },
+  {
+   "name": "90 days, 2 hours either side",
+   "setting": {
+    "window_days": 90,
+    "neighbours": 2
+   },
+   "coverage80": 79.24,
+   "coverage95": 94.62,
+   "below80": 10.32,
+   "above80": 10.44,
+   "width80": 3280.7,
+   "width95": 6057.0,
+   "pinball": 224.65
+  },
+  {
+   "name": "120 days, 1 hour either side",
+   "setting": {
+    "window_days": 120,
+    "neighbours": 1
+   },
+   "coverage80": 79.58,
+   "coverage95": 94.63,
+   "below80": 10.06,
+   "above80": 10.36,
+   "width80": 3315.0,
+   "width95": 5803.5,
+   "pinball": 222.72
+  },
+  {
+   "name": "120 days, 2 hours either side",
+   "setting": {
+    "window_days": 120,
+    "neighbours": 2
+   },
+   "coverage80": 79.67,
+   "coverage95": 94.61,
+   "below80": 10.05,
+   "above80": 10.27,
+   "width80": 3314.1,
+   "width95": 5752.6,
+   "pinball": 222.49
+  },
+  {
+   "name": "180 days, 1 hour either side",
+   "setting": {
+    "window_days": 180,
+    "neighbours": 1
+   },
+   "coverage80": 79.74,
+   "coverage95": 94.72,
+   "below80": 9.92,
+   "above80": 10.34,
+   "width80": 3355.2,
+   "width95": 5821.6,
+   "pinball": 223.03
+  },
+  {
+   "name": "180 days, 2 hours either side",
+   "setting": {
+    "window_days": 180,
+    "neighbours": 2
+   },
+   "coverage80": 79.84,
+   "coverage95": 94.73,
+   "below80": 9.86,
+   "above80": 10.3,
+   "width80": 3353.2,
+   "width95": 5798.9,
+   "pinball": 222.87
+  },
+  {
+   "name": "365 days, 1 hour either side",
+   "setting": {
+    "window_days": 365,
+    "neighbours": 1
+   },
+   "coverage80": 80.46,
+   "coverage95": 95.04,
+   "below80": 9.42,
+   "above80": 10.12,
+   "width80": 3413.4,
+   "width95": 5860.3,
+   "pinball": 222.56
+  },
+  {
+   "name": "365 days, 2 hours either side",
+   "setting": {
+    "window_days": 365,
+    "neighbours": 2
+   },
+   "coverage80": 80.33,
+   "coverage95": 95.03,
+   "below80": 9.47,
+   "above80": 10.2,
+   "width80": 3399.2,
+   "width95": 5844.8,
+   "pinball": 222.38
+  }
+ ],
+ "chosen": {
+  "fingerprint": "d0cebee5d278",
+  "config": {
+   "regression": {
+    "window_days": 1826,
+    "half_life_days": 730,
+    "ridge": 1.0,
+    "weather": "mix"
+   },
+   "boosting": {
+    "window_days": 1461,
+    "half_life_days": 730,
+    "iterations": 400,
+    "learning_rate": 0.03,
+    "leaves": 20,
+    "min_leaf": 200,
+    "l2": 20.0,
+    "max_features": 0.3,
+    "level_days": 1
+   },
+   "calibration": {
+    "window_days": 365,
+    "neighbours": 2
+   }
+  }
+ }
 }

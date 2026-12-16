@@ -1,8 +1,9 @@
 """Model choice on validation data: every trial that was run, with its result.
 
 Each trial changes one thing about a starting point and is scored on 2019 to 2021 only. Results go
-to results/validation.json, including the ones that did not help. `docs/EXPERIMENTS.md` explains
-what was decided from them.
+to results/validation.json, including the ones that did not help. `settle` applies a fixed rule to
+pick the settings, tunes calibration on them and freezes the result. `docs/EXPERIMENTS.md`
+explains what was decided.
 """
 
 from __future__ import annotations
@@ -193,9 +194,10 @@ def calibration_trials(b: Bench, config: Config) -> list[dict[str, Any]]:
     actual = b.whole.load[SYSTEM][scored]
     trials = []
 
-    def add(name: str, bands: np.ndarray) -> None:
+    def add(name: str, bands: np.ndarray, setting: CalibrationConfig | None = None) -> None:
         p = evaluate.Period(b.whole.days[scored], actual.copy(), {}, np.exp(bands), np.zeros(1))
-        trials.append({"name": name, **evaluate.interval_scores(p)})
+        chosen = asdict(setting) if setting else None
+        trials.append({"name": name, "setting": chosen, **evaluate.interval_scores(p)})
 
     add("uncalibrated", raw[scored])
     for window in (45, 90, 120, 180, 365):
@@ -204,6 +206,7 @@ def calibration_trials(b: Bench, config: Config) -> list[dict[str, Any]]:
             add(
                 f"{window} days, {near} hour{'s' if near > 1 else ''} either side",
                 conformal.calibrate(raw, log_actual, scored, setting),
+                setting,
             )
     return trials
 
@@ -224,11 +227,58 @@ def run(say: Callable[[str], None] = print) -> None:
         study.write_json(OUTPUT, body)
 
 
-def settle(config: Config, name: str = "chosen together") -> None:
-    """Check the chosen settings in combination, tune calibration on them, and freeze."""
+#: A change is kept only if it beats the starting point by this many MAPE points on validation.
+#: Smaller gains are within what a different random seed or one more month would undo.
+KEEP_GAIN: Final = 0.02
+
+
+def choose(trials: list[dict[str, Any]]) -> Config:
+    """The best single change from each group, kept if it clears `KEEP_GAIN`.
+
+    The rule was fixed before it was applied. Trials marked "not used" are ineligible: they price
+    an input that cannot pass the guard.
+    """
+    start = next(t for t in trials if t["group"] == "start")
+    config = START
+    groups = {t["group"] for t in trials} - {"start", "chosen", "not used", "structure"}
+    for group in sorted(groups):
+        members = [t for t in trials if t["group"] == group and t.get("kind", "zones") == "zones"]
+        best = min(members, key=lambda t: t["model"]["mape"])
+        if start["model"]["mape"] - best["model"]["mape"] >= KEEP_GAIN:
+            config = Config(
+                regression=replace(config.regression, **_changed(best, "regression")),
+                boosting=replace(config.boosting, **_changed(best, "boosting")),
+            )
+    return config
+
+
+def _changed(trial: dict[str, Any], part: str) -> dict[str, Any]:
+    default = asdict(START)[part]
+    return {k: v for k, v in trial["config"][part].items() if v != default[k]}
+
+
+def pick_calibration(trials: list[dict[str, Any]]) -> CalibrationConfig:
+    """Lowest pinball loss among windows within two points of 80% and 95%; else the closest."""
+
+    def miss(t: dict[str, Any]) -> float:
+        return float(max(abs(t["coverage80"] - 80), abs(t["coverage95"] - 95)))
+
+    candidates = [t for t in trials if t["setting"]]
+    near = [t for t in candidates if miss(t) <= 2]
+    best = min(near, key=lambda t: t["pinball"]) if near else min(candidates, key=miss)
+    return CalibrationConfig(**best["setting"])
+
+
+def settle(name: str = "chosen together") -> Config:
+    """Apply the rule, check the chosen settings in combination, tune calibration, and freeze."""
     b = bench()
     body = json.loads(OUTPUT.read_text())
     body["trials"] = [t for t in body["trials"] if t["name"] != name]
+    config = choose(body["trials"])
     body["trials"].append(run_trial(b, Trial(name, "chosen", config)))
     body["calibration"] = calibration_trials(b, config)
+    config = replace(config, calibration=pick_calibration(body["calibration"]))
+    body["chosen"] = {"fingerprint": protocol.fingerprint(config), "config": asdict(config)}
     study.write_json(OUTPUT, body)
+    protocol.freeze(config)
+    return config
