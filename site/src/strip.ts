@@ -403,14 +403,15 @@ export class Strip {
       el("path", { d: bandPath(part("p2_5"), part("p97_5"), x, y), fill: color.bandWide, class: "tint" }),
       el("path", { d: bandPath(part("p10"), part("p90"), x, y), fill, class: "tint" }),
     );
-    // Print: the date on every midnight, hours along the foot, the scale repeated every other day.
+    // Print: the date on every midnight, hours along the foot, the scale repeated every other day
+    // (every day on a phone, where one screen holds only about three days).
     midnights.forEach((p, k) => {
       const i = Math.round(p / w);
       const instant = this.start + (from + i) * HOUR;
       out.append(printed(dayLabel(instant), p + 5, 12, { class: "printed strong" }));
       const kind = Object.values(KIND)[this.kinds[from + i] ?? 0] ?? "";
       out.append(printed(kind, p + 5, TOP - 5));
-      if (k % 2 === 0 && w >= 6 || k % 3 === 0) {
+      if (k % 2 === 0 || w < 6) {
         for (const v of ticks(...this.range, 10))
           if (y(v) > TOP + 14) out.append(printed(`${v} GW`, p + 5, y(v) - 4));
         out.append(
