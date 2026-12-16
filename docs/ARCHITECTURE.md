@@ -22,7 +22,7 @@ ERCOT, EIA-930, IEM archive
 
 **One engine for backtest and live.** `live.py` builds the same panel and calls the same `fit_folds` as the backtest, for the current month. The alternative, a separate slim inference path, is how live systems drift from the numbers that justified them. A test compares the two.
 
-**The model is retrained in the job, not stored.** Each run fits the month's 45 sets of trees from the committed history plus the live files. @@JOBTIME@@ Storing models would mean committing several megabytes of binaries a month, or depending on a cache that can vanish. This way the repository is the whole state, and any past forecast can be recomputed from it.
+**The model is retrained in the job, not stored.** Each run fits the month's 45 sets of trees from the committed history plus the live files. Storing models would mean committing several megabytes of binaries a month, or depending on a cache that can vanish. This way the repository is the whole state, and any past forecast can be recomputed from it.
 
 **Monthly refits, daily calibration.** Refitting daily costs thirty times more in the backtest, and the regression's recent-error correction already tracks growth between refits.
 
@@ -56,7 +56,7 @@ If ERCOT's site refuses the runner, EIA-930 supplies both load and ERCOT's forec
 | `src/hourending/` | The package. `cli.py` lists the commands |
 | `tests/` | Leakage, live job, models, readers. Runs offline on synthetic data |
 | `config/frozen.json` | The chosen settings and their fingerprint |
-| `results/` | Validation trials, backtest scores, ablations, audits, and the log of test runs |
+| `results/` | Validation trials, backtest scores, audits, and the log of test runs |
 | `history/` | Compact training data the daily job starts from |
 | `live/` | The record |
 | `site/` | The website |

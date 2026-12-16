@@ -22,7 +22,7 @@ Three kinds of input, all public by the deadline ([LEAKAGE.md](LEAKAGE.md)):
 
 **Recent error.** How far the regression has been off in the last few days with known load. This is how the model follows growth: a new data centre in West Texas is not in any calendar, but it is in yesterday's residual.
 
-**Why not actual weather?** It is the most common way to make a load forecast look good. On the day, nobody has it. The gap between forecast and measured weather is a real part of the problem, so it stays in. The ablation table prices it.
+**Why not actual weather?** It is the most common way to make a load forecast look good. On the day, nobody has it. The gap between forecast and measured weather is a real part of the problem, so it stays in. A perfect-weather ablation was meant to price it; it is not working yet.
 
 ## The model
 

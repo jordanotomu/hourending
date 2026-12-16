@@ -243,6 +243,9 @@ def ablate() -> None:
     """Rerun the test period with one part changed at a time.
 
     These explain the published model. None of them fed back into it.
+
+    The perfect-weather run (`observed_weather`) is left out: on the test period its forecasts
+    diverge to absurd values, a fault in the observed-weather panel that is not yet found.
     """
     config = protocol.frozen()
     table = pd.read_parquet(PREDICTIONS)
@@ -261,12 +264,6 @@ def ablate() -> None:
             "name": "The model as published",
             "note": "Sum of eight zones, two weather sources, retrained monthly",
             "mape": round(metrics.mape(scored.actual, scored.points["model"]), 3),
-        },
-        {
-            "name": "Perfect weather",
-            "note": "Measured temperature, humidity and wind in place of the forecast. Impossible "
-            "in practice: it shows how much of the error belongs to the weather forecast",
-            "mape": error(bottom_up(observed_weather(whole), first, stop, config)),
         },
         {
             "name": "Weather 12 hours older",

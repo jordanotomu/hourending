@@ -9,7 +9,7 @@ Everything is public and needs no key. `make fetch` downloads it into `data/raw`
 | ERCOT's zone forecasts and candidate models | [Monthly metrics workbooks](https://www.ercot.com/gridinfo/load/forecast) | Feb 2022 to Feb 2026 | Zone comparison |
 | Native load by zone | [ERCOT load history](https://www.ercot.com/gridinfo/load/load_hist) | 2012 on | Training before May 2019, and a sensitivity check |
 | Forecast weather as issued | [IEM archive](https://mesonet.agron.iastate.edu/mos/) of GFS MOS and the National Blend (NBM) | 2013 and Nov 2018 on | Features |
-| Observed weather | NOAA GHCN hourly | 2017 on | One labelled ablation, nothing else |
+| Observed weather | NOAA GHCN hourly | 2017 on | The weather-error audit, nothing else |
 | Recent load and forecasts | ERCOT's public report list (MIS) | last 31 and 7 days | The daily job |
 
 ## Which load is the truth?

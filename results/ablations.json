@@ -1,0 +1,37 @@
+[
+ {
+  "name": "The model as published",
+  "note": "Sum of eight zones, two weather sources, retrained monthly",
+  "mape": 1.805
+ },
+ {
+  "name": "Weather 12 hours older",
+  "note": "The overnight runs instead of the morning ones. A leak would show up as a cliff here; honest forecasts fade gradually",
+  "mape": 1.906
+ },
+ {
+  "name": "One model of the total",
+  "note": "Average Texas weather instead of eight zones",
+  "mape": 2.018
+ },
+ {
+  "name": "GFS MOS only",
+  "note": "Without the National Blend of Models",
+  "mape": 1.952
+ },
+ {
+  "name": "No boosting",
+  "note": "The hourly regression alone",
+  "mape": 2.084
+ },
+ {
+  "name": "One year of training data",
+  "note": "Boosting window cut from the chosen length to 365 days",
+  "mape": 1.882
+ },
+ {
+  "name": "Never retrained",
+  "note": "Fitted once on data to December 2021 and left alone for five years",
+  "mape": 3.112
+ }
+]
