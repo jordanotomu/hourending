@@ -1,1 +1,3 @@
 {"at": "2026-12-16T21:54:44Z", "config": "d0cebee5d278", "reason": "first and only planned opening of the test period, frozen config d0cebee5d278"}
+{"at": "2026-12-17T04:43:28Z", "config": "51d871167151", "study": "4cp", "reason": "first and only planned opening of the 4CP test summers 2022-2026, settings 51d871167151 chosen on 2016-2021"}
+{"at": "2026-12-17T04:48:09Z", "config": "51d871167151", "study": "4cp", "reason": "second opening, same settings 51d871167151: rerun only to store the per-day test probabilities for the site; no method change"}

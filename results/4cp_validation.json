@@ -1,0 +1,6323 @@
+{
+ "rule": "lowest Brier score on 2016-2021",
+ "trials": [
+  {
+   "settings": {
+    "trailing_days": 7,
+    "analog_weeks": 2,
+    "anchor": 0.0,
+    "draws": 4000
+   },
+   "summers": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "days": 732,
+   "peaks": 24,
+   "brier": {
+    "model": 0.04611,
+    "climatology": 0.03171,
+    "skill": -0.454,
+    "model_rule": 0.18443,
+    "ercot_rule": 0.21585
+   },
+   "reliability": [
+    {
+     "from": 0.0,
+     "to": 0.02,
+     "days": 396,
+     "mean_probability": 0.003,
+     "observed": 0.0,
+     "peaks": 0
+    },
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "days": 87,
+     "mean_probability": 0.035,
+     "observed": 0.011,
+     "peaks": 1
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "days": 62,
+     "mean_probability": 0.073,
+     "observed": 0.065,
+     "peaks": 4
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "days": 65,
+     "mean_probability": 0.141,
+     "observed": 0.046,
+     "peaks": 3
+    },
+    {
+     "from": 0.2,
+     "to": 0.3,
+     "days": 28,
+     "mean_probability": 0.238,
+     "observed": 0.036,
+     "peaks": 1
+    },
+    {
+     "from": 0.3,
+     "to": 0.5,
+     "days": 60,
+     "mean_probability": 0.405,
+     "observed": 0.133,
+     "peaks": 8
+    },
+    {
+     "from": 0.5,
+     "to": 1.0,
+     "days": 34,
+     "mean_probability": 0.627,
+     "observed": 0.206,
+     "peaks": 7
+    }
+   ],
+   "thresholds": {
+    "0.1": {
+     "days_per_summer": 31.2,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 36,
+       "caught": 4
+      },
+      "2017": {
+       "days": 34,
+       "caught": 2
+      },
+      "2018": {
+       "days": 24,
+       "caught": 4
+      },
+      "2019": {
+       "days": 29,
+       "caught": 3
+      },
+      "2020": {
+       "days": 30,
+       "caught": 3
+      },
+      "2021": {
+       "days": 34,
+       "caught": 3
+      }
+     }
+    },
+    "0.2": {
+     "days_per_summer": 20.3,
+     "caught_per_summer": 2.67,
+     "caught": 16,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 19,
+       "caught": 2
+      },
+      "2017": {
+       "days": 29,
+       "caught": 2
+      },
+      "2018": {
+       "days": 17,
+       "caught": 3
+      },
+      "2019": {
+       "days": 17,
+       "caught": 3
+      },
+      "2020": {
+       "days": 20,
+       "caught": 3
+      },
+      "2021": {
+       "days": 20,
+       "caught": 3
+      }
+     }
+    },
+    "0.3": {
+     "days_per_summer": 15.7,
+     "caught_per_summer": 2.5,
+     "caught": 15,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 15,
+       "caught": 2
+      },
+      "2017": {
+       "days": 21,
+       "caught": 2
+      },
+      "2018": {
+       "days": 13,
+       "caught": 3
+      },
+      "2019": {
+       "days": 11,
+       "caught": 2
+      },
+      "2020": {
+       "days": 16,
+       "caught": 3
+      },
+      "2021": {
+       "days": 18,
+       "caught": 3
+      }
+     }
+    }
+   },
+   "rules": {
+    "model": {
+     "days_per_summer": 24.8,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 29,
+       "caught": 2
+      },
+      "2018": {
+       "days": 21,
+       "caught": 3
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "ercot": {
+     "days_per_summer": 28.7,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 29,
+       "caught": 3
+      },
+      "2017": {
+       "days": 39,
+       "caught": 4
+      },
+      "2018": {
+       "days": 23,
+       "caught": 3
+      },
+      "2019": {
+       "days": 29,
+       "caught": 2
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 28,
+       "caught": 3
+      }
+     }
+    },
+    "ercot_missing_days": 2
+   },
+   "peak_hour": {
+    "model": {
+     "exact": 0.833,
+     "within_one": 0.958
+    },
+    "ercot": {
+     "exact": 0.875,
+     "within_one": 0.958
+    },
+    "actual_hourly_peak": {
+     "exact": 0.875,
+     "within_one": 1.0
+    }
+   },
+   "mean_probability_on_4cp_days": 0.364
+  },
+  {
+   "settings": {
+    "trailing_days": 7,
+    "analog_weeks": 4,
+    "anchor": 0.0,
+    "draws": 4000
+   },
+   "summers": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "days": 732,
+   "peaks": 24,
+   "brier": {
+    "model": 0.04423,
+    "climatology": 0.03171,
+    "skill": -0.395,
+    "model_rule": 0.18443,
+    "ercot_rule": 0.21585
+   },
+   "reliability": [
+    {
+     "from": 0.0,
+     "to": 0.02,
+     "days": 388,
+     "mean_probability": 0.003,
+     "observed": 0.0,
+     "peaks": 0
+    },
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "days": 94,
+     "mean_probability": 0.035,
+     "observed": 0.011,
+     "peaks": 1
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "days": 63,
+     "mean_probability": 0.072,
+     "observed": 0.063,
+     "peaks": 4
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "days": 68,
+     "mean_probability": 0.148,
+     "observed": 0.044,
+     "peaks": 3
+    },
+    {
+     "from": 0.2,
+     "to": 0.3,
+     "days": 28,
+     "mean_probability": 0.241,
+     "observed": 0.036,
+     "peaks": 1
+    },
+    {
+     "from": 0.3,
+     "to": 0.5,
+     "days": 66,
+     "mean_probability": 0.403,
+     "observed": 0.152,
+     "peaks": 10
+    },
+    {
+     "from": 0.5,
+     "to": 1.0,
+     "days": 25,
+     "mean_probability": 0.642,
+     "observed": 0.2,
+     "peaks": 5
+    }
+   ],
+   "thresholds": {
+    "0.1": {
+     "days_per_summer": 31.2,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 37,
+       "caught": 4
+      },
+      "2017": {
+       "days": 33,
+       "caught": 2
+      },
+      "2018": {
+       "days": 23,
+       "caught": 4
+      },
+      "2019": {
+       "days": 29,
+       "caught": 3
+      },
+      "2020": {
+       "days": 30,
+       "caught": 3
+      },
+      "2021": {
+       "days": 35,
+       "caught": 3
+      }
+     }
+    },
+    "0.2": {
+     "days_per_summer": 19.8,
+     "caught_per_summer": 2.67,
+     "caught": 16,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 17,
+       "caught": 2
+      },
+      "2017": {
+       "days": 28,
+       "caught": 2
+      },
+      "2018": {
+       "days": 15,
+       "caught": 3
+      },
+      "2019": {
+       "days": 17,
+       "caught": 3
+      },
+      "2020": {
+       "days": 22,
+       "caught": 3
+      },
+      "2021": {
+       "days": 20,
+       "caught": 3
+      }
+     }
+    },
+    "0.3": {
+     "days_per_summer": 15.2,
+     "caught_per_summer": 2.5,
+     "caught": 15,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 15,
+       "caught": 2
+      },
+      "2017": {
+       "days": 20,
+       "caught": 2
+      },
+      "2018": {
+       "days": 12,
+       "caught": 3
+      },
+      "2019": {
+       "days": 11,
+       "caught": 2
+      },
+      "2020": {
+       "days": 15,
+       "caught": 3
+      },
+      "2021": {
+       "days": 18,
+       "caught": 3
+      }
+     }
+    }
+   },
+   "rules": {
+    "model": {
+     "days_per_summer": 24.8,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 29,
+       "caught": 2
+      },
+      "2018": {
+       "days": 21,
+       "caught": 3
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "ercot": {
+     "days_per_summer": 28.7,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 29,
+       "caught": 3
+      },
+      "2017": {
+       "days": 39,
+       "caught": 4
+      },
+      "2018": {
+       "days": 23,
+       "caught": 3
+      },
+      "2019": {
+       "days": 29,
+       "caught": 2
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 28,
+       "caught": 3
+      }
+     }
+    },
+    "ercot_missing_days": 2
+   },
+   "peak_hour": {
+    "model": {
+     "exact": 0.833,
+     "within_one": 0.958
+    },
+    "ercot": {
+     "exact": 0.875,
+     "within_one": 0.958
+    },
+    "actual_hourly_peak": {
+     "exact": 0.875,
+     "within_one": 1.0
+    }
+   },
+   "mean_probability_on_4cp_days": 0.351
+  },
+  {
+   "settings": {
+    "trailing_days": 7,
+    "analog_weeks": 6,
+    "anchor": 0.0,
+    "draws": 4000
+   },
+   "summers": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "days": 732,
+   "peaks": 24,
+   "brier": {
+    "model": 0.04288,
+    "climatology": 0.03171,
+    "skill": -0.352,
+    "model_rule": 0.18443,
+    "ercot_rule": 0.21585
+   },
+   "reliability": [
+    {
+     "from": 0.0,
+     "to": 0.02,
+     "days": 387,
+     "mean_probability": 0.003,
+     "observed": 0.0,
+     "peaks": 0
+    },
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "days": 88,
+     "mean_probability": 0.034,
+     "observed": 0.023,
+     "peaks": 2
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "days": 70,
+     "mean_probability": 0.071,
+     "observed": 0.043,
+     "peaks": 3
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "days": 67,
+     "mean_probability": 0.146,
+     "observed": 0.045,
+     "peaks": 3
+    },
+    {
+     "from": 0.2,
+     "to": 0.3,
+     "days": 32,
+     "mean_probability": 0.242,
+     "observed": 0.031,
+     "peaks": 1
+    },
+    {
+     "from": 0.3,
+     "to": 0.5,
+     "days": 67,
+     "mean_probability": 0.398,
+     "observed": 0.164,
+     "peaks": 11
+    },
+    {
+     "from": 0.5,
+     "to": 1.0,
+     "days": 21,
+     "mean_probability": 0.65,
+     "observed": 0.19,
+     "peaks": 4
+    }
+   ],
+   "thresholds": {
+    "0.1": {
+     "days_per_summer": 31.2,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 37,
+       "caught": 4
+      },
+      "2017": {
+       "days": 34,
+       "caught": 2
+      },
+      "2018": {
+       "days": 24,
+       "caught": 4
+      },
+      "2019": {
+       "days": 29,
+       "caught": 3
+      },
+      "2020": {
+       "days": 30,
+       "caught": 3
+      },
+      "2021": {
+       "days": 33,
+       "caught": 3
+      }
+     }
+    },
+    "0.2": {
+     "days_per_summer": 20.0,
+     "caught_per_summer": 2.67,
+     "caught": 16,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 20,
+       "caught": 2
+      },
+      "2017": {
+       "days": 28,
+       "caught": 2
+      },
+      "2018": {
+       "days": 15,
+       "caught": 3
+      },
+      "2019": {
+       "days": 17,
+       "caught": 3
+      },
+      "2020": {
+       "days": 20,
+       "caught": 3
+      },
+      "2021": {
+       "days": 20,
+       "caught": 3
+      }
+     }
+    },
+    "0.3": {
+     "days_per_summer": 14.7,
+     "caught_per_summer": 2.5,
+     "caught": 15,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 15,
+       "caught": 2
+      },
+      "2017": {
+       "days": 20,
+       "caught": 2
+      },
+      "2018": {
+       "days": 12,
+       "caught": 3
+      },
+      "2019": {
+       "days": 11,
+       "caught": 2
+      },
+      "2020": {
+       "days": 13,
+       "caught": 3
+      },
+      "2021": {
+       "days": 17,
+       "caught": 3
+      }
+     }
+    }
+   },
+   "rules": {
+    "model": {
+     "days_per_summer": 24.8,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 29,
+       "caught": 2
+      },
+      "2018": {
+       "days": 21,
+       "caught": 3
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "ercot": {
+     "days_per_summer": 28.7,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 29,
+       "caught": 3
+      },
+      "2017": {
+       "days": 39,
+       "caught": 4
+      },
+      "2018": {
+       "days": 23,
+       "caught": 3
+      },
+      "2019": {
+       "days": 29,
+       "caught": 2
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 28,
+       "caught": 3
+      }
+     }
+    },
+    "ercot_missing_days": 2
+   },
+   "peak_hour": {
+    "model": {
+     "exact": 0.833,
+     "within_one": 0.958
+    },
+    "ercot": {
+     "exact": 0.875,
+     "within_one": 0.958
+    },
+    "actual_hourly_peak": {
+     "exact": 0.875,
+     "within_one": 1.0
+    }
+   },
+   "mean_probability_on_4cp_days": 0.341
+  },
+  {
+   "settings": {
+    "trailing_days": 14,
+    "analog_weeks": 2,
+    "anchor": 0.0,
+    "draws": 4000
+   },
+   "summers": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "days": 732,
+   "peaks": 24,
+   "brier": {
+    "model": 0.04322,
+    "climatology": 0.03171,
+    "skill": -0.363,
+    "model_rule": 0.18443,
+    "ercot_rule": 0.21585
+   },
+   "reliability": [
+    {
+     "from": 0.0,
+     "to": 0.02,
+     "days": 393,
+     "mean_probability": 0.003,
+     "observed": 0.0,
+     "peaks": 0
+    },
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "days": 83,
+     "mean_probability": 0.032,
+     "observed": 0.024,
+     "peaks": 2
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "days": 75,
+     "mean_probability": 0.072,
+     "observed": 0.013,
+     "peaks": 1
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "days": 53,
+     "mean_probability": 0.141,
+     "observed": 0.057,
+     "peaks": 3
+    },
+    {
+     "from": 0.2,
+     "to": 0.3,
+     "days": 30,
+     "mean_probability": 0.242,
+     "observed": 0.067,
+     "peaks": 2
+    },
+    {
+     "from": 0.3,
+     "to": 0.5,
+     "days": 53,
+     "mean_probability": 0.388,
+     "observed": 0.057,
+     "peaks": 3
+    },
+    {
+     "from": 0.5,
+     "to": 1.0,
+     "days": 45,
+     "mean_probability": 0.61,
+     "observed": 0.289,
+     "peaks": 13
+    }
+   ],
+   "thresholds": {
+    "0.1": {
+     "days_per_summer": 30.2,
+     "caught_per_summer": 3.5,
+     "caught": 21,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 32,
+       "caught": 4
+      },
+      "2017": {
+       "days": 32,
+       "caught": 3
+      },
+      "2018": {
+       "days": 28,
+       "caught": 4
+      },
+      "2019": {
+       "days": 27,
+       "caught": 3
+      },
+      "2020": {
+       "days": 29,
+       "caught": 4
+      },
+      "2021": {
+       "days": 33,
+       "caught": 3
+      }
+     }
+    },
+    "0.2": {
+     "days_per_summer": 21.3,
+     "caught_per_summer": 3.0,
+     "caught": 18,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 22,
+       "caught": 3
+      },
+      "2017": {
+       "days": 27,
+       "caught": 2
+      },
+      "2018": {
+       "days": 20,
+       "caught": 4
+      },
+      "2019": {
+       "days": 16,
+       "caught": 3
+      },
+      "2020": {
+       "days": 18,
+       "caught": 3
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "0.3": {
+     "days_per_summer": 16.3,
+     "caught_per_summer": 2.67,
+     "caught": 16,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 15,
+       "caught": 2
+      },
+      "2017": {
+       "days": 20,
+       "caught": 2
+      },
+      "2018": {
+       "days": 13,
+       "caught": 4
+      },
+      "2019": {
+       "days": 13,
+       "caught": 2
+      },
+      "2020": {
+       "days": 18,
+       "caught": 3
+      },
+      "2021": {
+       "days": 19,
+       "caught": 3
+      }
+     }
+    }
+   },
+   "rules": {
+    "model": {
+     "days_per_summer": 24.8,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 29,
+       "caught": 2
+      },
+      "2018": {
+       "days": 21,
+       "caught": 3
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "ercot": {
+     "days_per_summer": 28.7,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 29,
+       "caught": 3
+      },
+      "2017": {
+       "days": 39,
+       "caught": 4
+      },
+      "2018": {
+       "days": 23,
+       "caught": 3
+      },
+      "2019": {
+       "days": 29,
+       "caught": 2
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 28,
+       "caught": 3
+      }
+     }
+    },
+    "ercot_missing_days": 2
+   },
+   "peak_hour": {
+    "model": {
+     "exact": 0.833,
+     "within_one": 0.958
+    },
+    "ercot": {
+     "exact": 0.875,
+     "within_one": 0.958
+    },
+    "actual_hourly_peak": {
+     "exact": 0.875,
+     "within_one": 1.0
+    }
+   },
+   "mean_probability_on_4cp_days": 0.438
+  },
+  {
+   "settings": {
+    "trailing_days": 14,
+    "analog_weeks": 4,
+    "anchor": 0.0,
+    "draws": 4000
+   },
+   "summers": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "days": 732,
+   "peaks": 24,
+   "brier": {
+    "model": 0.0415,
+    "climatology": 0.03171,
+    "skill": -0.309,
+    "model_rule": 0.18443,
+    "ercot_rule": 0.21585
+   },
+   "reliability": [
+    {
+     "from": 0.0,
+     "to": 0.02,
+     "days": 393,
+     "mean_probability": 0.003,
+     "observed": 0.0,
+     "peaks": 0
+    },
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "days": 82,
+     "mean_probability": 0.033,
+     "observed": 0.024,
+     "peaks": 2
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "days": 72,
+     "mean_probability": 0.073,
+     "observed": 0.014,
+     "peaks": 1
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "days": 61,
+     "mean_probability": 0.144,
+     "observed": 0.049,
+     "peaks": 3
+    },
+    {
+     "from": 0.2,
+     "to": 0.3,
+     "days": 30,
+     "mean_probability": 0.24,
+     "observed": 0.067,
+     "peaks": 2
+    },
+    {
+     "from": 0.3,
+     "to": 0.5,
+     "days": 59,
+     "mean_probability": 0.399,
+     "observed": 0.085,
+     "peaks": 5
+    },
+    {
+     "from": 0.5,
+     "to": 1.0,
+     "days": 35,
+     "mean_probability": 0.609,
+     "observed": 0.314,
+     "peaks": 11
+    }
+   ],
+   "thresholds": {
+    "0.1": {
+     "days_per_summer": 30.8,
+     "caught_per_summer": 3.5,
+     "caught": 21,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 35,
+       "caught": 4
+      },
+      "2017": {
+       "days": 33,
+       "caught": 3
+      },
+      "2018": {
+       "days": 28,
+       "caught": 4
+      },
+      "2019": {
+       "days": 27,
+       "caught": 3
+      },
+      "2020": {
+       "days": 30,
+       "caught": 4
+      },
+      "2021": {
+       "days": 32,
+       "caught": 3
+      }
+     }
+    },
+    "0.2": {
+     "days_per_summer": 20.7,
+     "caught_per_summer": 3.0,
+     "caught": 18,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 20,
+       "caught": 3
+      },
+      "2017": {
+       "days": 25,
+       "caught": 2
+      },
+      "2018": {
+       "days": 19,
+       "caught": 4
+      },
+      "2019": {
+       "days": 16,
+       "caught": 3
+      },
+      "2020": {
+       "days": 19,
+       "caught": 3
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "0.3": {
+     "days_per_summer": 15.7,
+     "caught_per_summer": 2.67,
+     "caught": 16,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 14,
+       "caught": 2
+      },
+      "2017": {
+       "days": 21,
+       "caught": 2
+      },
+      "2018": {
+       "days": 13,
+       "caught": 4
+      },
+      "2019": {
+       "days": 11,
+       "caught": 2
+      },
+      "2020": {
+       "days": 16,
+       "caught": 3
+      },
+      "2021": {
+       "days": 19,
+       "caught": 3
+      }
+     }
+    }
+   },
+   "rules": {
+    "model": {
+     "days_per_summer": 24.8,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 29,
+       "caught": 2
+      },
+      "2018": {
+       "days": 21,
+       "caught": 3
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "ercot": {
+     "days_per_summer": 28.7,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 29,
+       "caught": 3
+      },
+      "2017": {
+       "days": 39,
+       "caught": 4
+      },
+      "2018": {
+       "days": 23,
+       "caught": 3
+      },
+      "2019": {
+       "days": 29,
+       "caught": 2
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 28,
+       "caught": 3
+      }
+     }
+    },
+    "ercot_missing_days": 2
+   },
+   "peak_hour": {
+    "model": {
+     "exact": 0.833,
+     "within_one": 0.958
+    },
+    "ercot": {
+     "exact": 0.875,
+     "within_one": 0.958
+    },
+    "actual_hourly_peak": {
+     "exact": 0.875,
+     "within_one": 1.0
+    }
+   },
+   "mean_probability_on_4cp_days": 0.417
+  },
+  {
+   "settings": {
+    "trailing_days": 14,
+    "analog_weeks": 6,
+    "anchor": 0.0,
+    "draws": 4000
+   },
+   "summers": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "days": 732,
+   "peaks": 24,
+   "brier": {
+    "model": 0.04024,
+    "climatology": 0.03171,
+    "skill": -0.269,
+    "model_rule": 0.18443,
+    "ercot_rule": 0.21585
+   },
+   "reliability": [
+    {
+     "from": 0.0,
+     "to": 0.02,
+     "days": 391,
+     "mean_probability": 0.003,
+     "observed": 0.0,
+     "peaks": 0
+    },
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "days": 83,
+     "mean_probability": 0.033,
+     "observed": 0.024,
+     "peaks": 2
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "days": 70,
+     "mean_probability": 0.073,
+     "observed": 0.014,
+     "peaks": 1
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "days": 62,
+     "mean_probability": 0.145,
+     "observed": 0.048,
+     "peaks": 3
+    },
+    {
+     "from": 0.2,
+     "to": 0.3,
+     "days": 35,
+     "mean_probability": 0.242,
+     "observed": 0.057,
+     "peaks": 2
+    },
+    {
+     "from": 0.3,
+     "to": 0.5,
+     "days": 62,
+     "mean_probability": 0.4,
+     "observed": 0.113,
+     "peaks": 7
+    },
+    {
+     "from": 0.5,
+     "to": 1.0,
+     "days": 29,
+     "mean_probability": 0.608,
+     "observed": 0.31,
+     "peaks": 9
+    }
+   ],
+   "thresholds": {
+    "0.1": {
+     "days_per_summer": 31.3,
+     "caught_per_summer": 3.5,
+     "caught": 21,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 35,
+       "caught": 4
+      },
+      "2017": {
+       "days": 35,
+       "caught": 3
+      },
+      "2018": {
+       "days": 30,
+       "caught": 4
+      },
+      "2019": {
+       "days": 26,
+       "caught": 3
+      },
+      "2020": {
+       "days": 30,
+       "caught": 4
+      },
+      "2021": {
+       "days": 32,
+       "caught": 3
+      }
+     }
+    },
+    "0.2": {
+     "days_per_summer": 21.0,
+     "caught_per_summer": 3.0,
+     "caught": 18,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 21,
+       "caught": 3
+      },
+      "2017": {
+       "days": 26,
+       "caught": 2
+      },
+      "2018": {
+       "days": 19,
+       "caught": 4
+      },
+      "2019": {
+       "days": 16,
+       "caught": 3
+      },
+      "2020": {
+       "days": 19,
+       "caught": 3
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "0.3": {
+     "days_per_summer": 15.2,
+     "caught_per_summer": 2.67,
+     "caught": 16,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 14,
+       "caught": 2
+      },
+      "2017": {
+       "days": 20,
+       "caught": 2
+      },
+      "2018": {
+       "days": 13,
+       "caught": 4
+      },
+      "2019": {
+       "days": 10,
+       "caught": 2
+      },
+      "2020": {
+       "days": 16,
+       "caught": 3
+      },
+      "2021": {
+       "days": 18,
+       "caught": 3
+      }
+     }
+    }
+   },
+   "rules": {
+    "model": {
+     "days_per_summer": 24.8,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 29,
+       "caught": 2
+      },
+      "2018": {
+       "days": 21,
+       "caught": 3
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "ercot": {
+     "days_per_summer": 28.7,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 29,
+       "caught": 3
+      },
+      "2017": {
+       "days": 39,
+       "caught": 4
+      },
+      "2018": {
+       "days": 23,
+       "caught": 3
+      },
+      "2019": {
+       "days": 29,
+       "caught": 2
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 28,
+       "caught": 3
+      }
+     }
+    },
+    "ercot_missing_days": 2
+   },
+   "peak_hour": {
+    "model": {
+     "exact": 0.833,
+     "within_one": 0.958
+    },
+    "ercot": {
+     "exact": 0.875,
+     "within_one": 0.958
+    },
+    "actual_hourly_peak": {
+     "exact": 0.875,
+     "within_one": 1.0
+    }
+   },
+   "mean_probability_on_4cp_days": 0.408
+  },
+  {
+   "settings": {
+    "trailing_days": 7,
+    "analog_weeks": 2,
+    "anchor": 0.5,
+    "draws": 4000
+   },
+   "summers": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "days": 732,
+   "peaks": 24,
+   "brier": {
+    "model": 0.03262,
+    "climatology": 0.03171,
+    "skill": -0.029,
+    "model_rule": 0.18443,
+    "ercot_rule": 0.21585
+   },
+   "reliability": [
+    {
+     "from": 0.0,
+     "to": 0.02,
+     "days": 402,
+     "mean_probability": 0.004,
+     "observed": 0.0,
+     "peaks": 0
+    },
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "days": 110,
+     "mean_probability": 0.033,
+     "observed": 0.018,
+     "peaks": 2
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "days": 73,
+     "mean_probability": 0.069,
+     "observed": 0.055,
+     "peaks": 4
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "days": 62,
+     "mean_probability": 0.145,
+     "observed": 0.081,
+     "peaks": 5
+    },
+    {
+     "from": 0.2,
+     "to": 0.3,
+     "days": 47,
+     "mean_probability": 0.246,
+     "observed": 0.085,
+     "peaks": 4
+    },
+    {
+     "from": 0.3,
+     "to": 0.5,
+     "days": 30,
+     "mean_probability": 0.366,
+     "observed": 0.267,
+     "peaks": 8
+    },
+    {
+     "from": 0.5,
+     "to": 1.0,
+     "days": 8,
+     "mean_probability": 0.576,
+     "observed": 0.125,
+     "peaks": 1
+    }
+   ],
+   "thresholds": {
+    "0.1": {
+     "days_per_summer": 24.5,
+     "caught_per_summer": 3.0,
+     "caught": 18,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 24,
+       "caught": 3
+      },
+      "2017": {
+       "days": 29,
+       "caught": 2
+      },
+      "2018": {
+       "days": 22,
+       "caught": 4
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 23,
+       "caught": 3
+      },
+      "2021": {
+       "days": 27,
+       "caught": 3
+      }
+     }
+    },
+    "0.2": {
+     "days_per_summer": 14.2,
+     "caught_per_summer": 2.17,
+     "caught": 13,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 15,
+       "caught": 2
+      },
+      "2017": {
+       "days": 20,
+       "caught": 2
+      },
+      "2018": {
+       "days": 12,
+       "caught": 2
+      },
+      "2019": {
+       "days": 10,
+       "caught": 2
+      },
+      "2020": {
+       "days": 12,
+       "caught": 2
+      },
+      "2021": {
+       "days": 16,
+       "caught": 3
+      }
+     }
+    },
+    "0.3": {
+     "days_per_summer": 6.3,
+     "caught_per_summer": 1.5,
+     "caught": 9,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 6,
+       "caught": 1
+      },
+      "2017": {
+       "days": 10,
+       "caught": 2
+      },
+      "2018": {
+       "days": 6,
+       "caught": 2
+      },
+      "2019": {
+       "days": 5,
+       "caught": 1
+      },
+      "2020": {
+       "days": 2,
+       "caught": 0
+      },
+      "2021": {
+       "days": 9,
+       "caught": 3
+      }
+     }
+    }
+   },
+   "rules": {
+    "model": {
+     "days_per_summer": 24.8,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 29,
+       "caught": 2
+      },
+      "2018": {
+       "days": 21,
+       "caught": 3
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "ercot": {
+     "days_per_summer": 28.7,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 29,
+       "caught": 3
+      },
+      "2017": {
+       "days": 39,
+       "caught": 4
+      },
+      "2018": {
+       "days": 23,
+       "caught": 3
+      },
+      "2019": {
+       "days": 29,
+       "caught": 2
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 28,
+       "caught": 3
+      }
+     }
+    },
+    "ercot_missing_days": 2
+   },
+   "peak_hour": {
+    "model": {
+     "exact": 0.833,
+     "within_one": 0.958
+    },
+    "ercot": {
+     "exact": 0.875,
+     "within_one": 0.958
+    },
+    "actual_hourly_peak": {
+     "exact": 0.875,
+     "within_one": 1.0
+    }
+   },
+   "mean_probability_on_4cp_days": 0.243
+  },
+  {
+   "settings": {
+    "trailing_days": 7,
+    "analog_weeks": 4,
+    "anchor": 0.5,
+    "draws": 4000
+   },
+   "summers": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "days": 732,
+   "peaks": 24,
+   "brier": {
+    "model": 0.03167,
+    "climatology": 0.03171,
+    "skill": 0.001,
+    "model_rule": 0.18443,
+    "ercot_rule": 0.21585
+   },
+   "reliability": [
+    {
+     "from": 0.0,
+     "to": 0.02,
+     "days": 397,
+     "mean_probability": 0.004,
+     "observed": 0.0,
+     "peaks": 0
+    },
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "days": 112,
+     "mean_probability": 0.032,
+     "observed": 0.018,
+     "peaks": 2
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "days": 73,
+     "mean_probability": 0.069,
+     "observed": 0.041,
+     "peaks": 3
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "days": 73,
+     "mean_probability": 0.143,
+     "observed": 0.068,
+     "peaks": 5
+    },
+    {
+     "from": 0.2,
+     "to": 0.3,
+     "days": 42,
+     "mean_probability": 0.243,
+     "observed": 0.119,
+     "peaks": 5
+    },
+    {
+     "from": 0.3,
+     "to": 0.5,
+     "days": 28,
+     "mean_probability": 0.365,
+     "observed": 0.286,
+     "peaks": 8
+    },
+    {
+     "from": 0.5,
+     "to": 1.0,
+     "days": 7,
+     "mean_probability": 0.558,
+     "observed": 0.143,
+     "peaks": 1
+    }
+   ],
+   "thresholds": {
+    "0.1": {
+     "days_per_summer": 25.0,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 30,
+       "caught": 2
+      },
+      "2018": {
+       "days": 22,
+       "caught": 4
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 22,
+       "caught": 3
+      },
+      "2021": {
+       "days": 26,
+       "caught": 3
+      }
+     }
+    },
+    "0.2": {
+     "days_per_summer": 12.8,
+     "caught_per_summer": 2.33,
+     "caught": 14,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 11,
+       "caught": 2
+      },
+      "2017": {
+       "days": 18,
+       "caught": 2
+      },
+      "2018": {
+       "days": 13,
+       "caught": 3
+      },
+      "2019": {
+       "days": 9,
+       "caught": 2
+      },
+      "2020": {
+       "days": 11,
+       "caught": 2
+      },
+      "2021": {
+       "days": 15,
+       "caught": 3
+      }
+     }
+    },
+    "0.3": {
+     "days_per_summer": 5.8,
+     "caught_per_summer": 1.5,
+     "caught": 9,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 5,
+       "caught": 1
+      },
+      "2017": {
+       "days": 8,
+       "caught": 2
+      },
+      "2018": {
+       "days": 8,
+       "caught": 2
+      },
+      "2019": {
+       "days": 3,
+       "caught": 1
+      },
+      "2020": {
+       "days": 2,
+       "caught": 0
+      },
+      "2021": {
+       "days": 9,
+       "caught": 3
+      }
+     }
+    }
+   },
+   "rules": {
+    "model": {
+     "days_per_summer": 24.8,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 29,
+       "caught": 2
+      },
+      "2018": {
+       "days": 21,
+       "caught": 3
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "ercot": {
+     "days_per_summer": 28.7,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 29,
+       "caught": 3
+      },
+      "2017": {
+       "days": 39,
+       "caught": 4
+      },
+      "2018": {
+       "days": 23,
+       "caught": 3
+      },
+      "2019": {
+       "days": 29,
+       "caught": 2
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 28,
+       "caught": 3
+      }
+     }
+    },
+    "ercot_missing_days": 2
+   },
+   "peak_hour": {
+    "model": {
+     "exact": 0.833,
+     "within_one": 0.958
+    },
+    "ercot": {
+     "exact": 0.875,
+     "within_one": 0.958
+    },
+    "actual_hourly_peak": {
+     "exact": 0.875,
+     "within_one": 1.0
+    }
+   },
+   "mean_probability_on_4cp_days": 0.237
+  },
+  {
+   "settings": {
+    "trailing_days": 7,
+    "analog_weeks": 6,
+    "anchor": 0.5,
+    "draws": 4000
+   },
+   "summers": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "days": 732,
+   "peaks": 24,
+   "brier": {
+    "model": 0.03146,
+    "climatology": 0.03171,
+    "skill": 0.008,
+    "model_rule": 0.18443,
+    "ercot_rule": 0.21585
+   },
+   "reliability": [
+    {
+     "from": 0.0,
+     "to": 0.02,
+     "days": 392,
+     "mean_probability": 0.004,
+     "observed": 0.0,
+     "peaks": 0
+    },
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "days": 114,
+     "mean_probability": 0.033,
+     "observed": 0.026,
+     "peaks": 3
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "days": 79,
+     "mean_probability": 0.07,
+     "observed": 0.025,
+     "peaks": 2
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "days": 74,
+     "mean_probability": 0.146,
+     "observed": 0.081,
+     "peaks": 6
+    },
+    {
+     "from": 0.2,
+     "to": 0.3,
+     "days": 40,
+     "mean_probability": 0.241,
+     "observed": 0.125,
+     "peaks": 5
+    },
+    {
+     "from": 0.3,
+     "to": 0.5,
+     "days": 27,
+     "mean_probability": 0.365,
+     "observed": 0.259,
+     "peaks": 7
+    },
+    {
+     "from": 0.5,
+     "to": 1.0,
+     "days": 6,
+     "mean_probability": 0.567,
+     "observed": 0.167,
+     "peaks": 1
+    }
+   ],
+   "thresholds": {
+    "0.1": {
+     "days_per_summer": 24.5,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 31,
+       "caught": 2
+      },
+      "2018": {
+       "days": 20,
+       "caught": 4
+      },
+      "2019": {
+       "days": 21,
+       "caught": 3
+      },
+      "2020": {
+       "days": 22,
+       "caught": 3
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "0.2": {
+     "days_per_summer": 12.2,
+     "caught_per_summer": 2.17,
+     "caught": 13,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 11,
+       "caught": 2
+      },
+      "2017": {
+       "days": 17,
+       "caught": 2
+      },
+      "2018": {
+       "days": 13,
+       "caught": 3
+      },
+      "2019": {
+       "days": 7,
+       "caught": 1
+      },
+      "2020": {
+       "days": 10,
+       "caught": 2
+      },
+      "2021": {
+       "days": 15,
+       "caught": 3
+      }
+     }
+    },
+    "0.3": {
+     "days_per_summer": 5.5,
+     "caught_per_summer": 1.33,
+     "caught": 8,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 4,
+       "caught": 1
+      },
+      "2017": {
+       "days": 10,
+       "caught": 2
+      },
+      "2018": {
+       "days": 6,
+       "caught": 2
+      },
+      "2019": {
+       "days": 3,
+       "caught": 1
+      },
+      "2020": {
+       "days": 3,
+       "caught": 0
+      },
+      "2021": {
+       "days": 7,
+       "caught": 2
+      }
+     }
+    }
+   },
+   "rules": {
+    "model": {
+     "days_per_summer": 24.8,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 29,
+       "caught": 2
+      },
+      "2018": {
+       "days": 21,
+       "caught": 3
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "ercot": {
+     "days_per_summer": 28.7,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 29,
+       "caught": 3
+      },
+      "2017": {
+       "days": 39,
+       "caught": 4
+      },
+      "2018": {
+       "days": 23,
+       "caught": 3
+      },
+      "2019": {
+       "days": 29,
+       "caught": 2
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 28,
+       "caught": 3
+      }
+     }
+    },
+    "ercot_missing_days": 2
+   },
+   "peak_hour": {
+    "model": {
+     "exact": 0.833,
+     "within_one": 0.958
+    },
+    "ercot": {
+     "exact": 0.875,
+     "within_one": 0.958
+    },
+    "actual_hourly_peak": {
+     "exact": 0.875,
+     "within_one": 1.0
+    }
+   },
+   "mean_probability_on_4cp_days": 0.232
+  },
+  {
+   "settings": {
+    "trailing_days": 14,
+    "analog_weeks": 2,
+    "anchor": 0.5,
+    "draws": 4000
+   },
+   "summers": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "days": 732,
+   "peaks": 24,
+   "brier": {
+    "model": 0.03038,
+    "climatology": 0.03171,
+    "skill": 0.042,
+    "model_rule": 0.18443,
+    "ercot_rule": 0.21585
+   },
+   "reliability": [
+    {
+     "from": 0.0,
+     "to": 0.02,
+     "days": 410,
+     "mean_probability": 0.004,
+     "observed": 0.0,
+     "peaks": 0
+    },
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "days": 105,
+     "mean_probability": 0.032,
+     "observed": 0.019,
+     "peaks": 2
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "days": 69,
+     "mean_probability": 0.071,
+     "observed": 0.029,
+     "peaks": 2
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "days": 66,
+     "mean_probability": 0.149,
+     "observed": 0.061,
+     "peaks": 4
+    },
+    {
+     "from": 0.2,
+     "to": 0.3,
+     "days": 33,
+     "mean_probability": 0.247,
+     "observed": 0.061,
+     "peaks": 2
+    },
+    {
+     "from": 0.3,
+     "to": 0.5,
+     "days": 40,
+     "mean_probability": 0.365,
+     "observed": 0.275,
+     "peaks": 11
+    },
+    {
+     "from": 0.5,
+     "to": 1.0,
+     "days": 9,
+     "mean_probability": 0.546,
+     "observed": 0.333,
+     "peaks": 3
+    }
+   ],
+   "thresholds": {
+    "0.1": {
+     "days_per_summer": 24.7,
+     "caught_per_summer": 3.33,
+     "caught": 20,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 25,
+       "caught": 3
+      },
+      "2017": {
+       "days": 28,
+       "caught": 3
+      },
+      "2018": {
+       "days": 24,
+       "caught": 4
+      },
+      "2019": {
+       "days": 21,
+       "caught": 3
+      },
+      "2020": {
+       "days": 22,
+       "caught": 4
+      },
+      "2021": {
+       "days": 28,
+       "caught": 3
+      }
+     }
+    },
+    "0.2": {
+     "days_per_summer": 13.7,
+     "caught_per_summer": 2.67,
+     "caught": 16,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 14,
+       "caught": 2
+      },
+      "2017": {
+       "days": 18,
+       "caught": 2
+      },
+      "2018": {
+       "days": 15,
+       "caught": 4
+      },
+      "2019": {
+       "days": 9,
+       "caught": 2
+      },
+      "2020": {
+       "days": 11,
+       "caught": 3
+      },
+      "2021": {
+       "days": 15,
+       "caught": 3
+      }
+     }
+    },
+    "0.3": {
+     "days_per_summer": 8.2,
+     "caught_per_summer": 2.33,
+     "caught": 14,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 10,
+       "caught": 2
+      },
+      "2017": {
+       "days": 10,
+       "caught": 2
+      },
+      "2018": {
+       "days": 10,
+       "caught": 4
+      },
+      "2019": {
+       "days": 6,
+       "caught": 2
+      },
+      "2020": {
+       "days": 6,
+       "caught": 1
+      },
+      "2021": {
+       "days": 7,
+       "caught": 3
+      }
+     }
+    }
+   },
+   "rules": {
+    "model": {
+     "days_per_summer": 24.8,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 29,
+       "caught": 2
+      },
+      "2018": {
+       "days": 21,
+       "caught": 3
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "ercot": {
+     "days_per_summer": 28.7,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 29,
+       "caught": 3
+      },
+      "2017": {
+       "days": 39,
+       "caught": 4
+      },
+      "2018": {
+       "days": 23,
+       "caught": 3
+      },
+      "2019": {
+       "days": 29,
+       "caught": 2
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 28,
+       "caught": 3
+      }
+     }
+    },
+    "ercot_missing_days": 2
+   },
+   "peak_hour": {
+    "model": {
+     "exact": 0.833,
+     "within_one": 0.958
+    },
+    "ercot": {
+     "exact": 0.875,
+     "within_one": 0.958
+    },
+    "actual_hourly_peak": {
+     "exact": 0.875,
+     "within_one": 1.0
+    }
+   },
+   "mean_probability_on_4cp_days": 0.29
+  },
+  {
+   "settings": {
+    "trailing_days": 14,
+    "analog_weeks": 4,
+    "anchor": 0.5,
+    "draws": 4000
+   },
+   "summers": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "days": 732,
+   "peaks": 24,
+   "brier": {
+    "model": 0.02967,
+    "climatology": 0.03171,
+    "skill": 0.065,
+    "model_rule": 0.18443,
+    "ercot_rule": 0.21585
+   },
+   "reliability": [
+    {
+     "from": 0.0,
+     "to": 0.02,
+     "days": 400,
+     "mean_probability": 0.003,
+     "observed": 0.0,
+     "peaks": 0
+    },
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "days": 110,
+     "mean_probability": 0.032,
+     "observed": 0.018,
+     "peaks": 2
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "days": 70,
+     "mean_probability": 0.072,
+     "observed": 0.014,
+     "peaks": 1
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "days": 70,
+     "mean_probability": 0.143,
+     "observed": 0.071,
+     "peaks": 5
+    },
+    {
+     "from": 0.2,
+     "to": 0.3,
+     "days": 41,
+     "mean_probability": 0.245,
+     "observed": 0.098,
+     "peaks": 4
+    },
+    {
+     "from": 0.3,
+     "to": 0.5,
+     "days": 33,
+     "mean_probability": 0.367,
+     "observed": 0.273,
+     "peaks": 9
+    },
+    {
+     "from": 0.5,
+     "to": 1.0,
+     "days": 8,
+     "mean_probability": 0.541,
+     "observed": 0.375,
+     "peaks": 3
+    }
+   ],
+   "thresholds": {
+    "0.1": {
+     "days_per_summer": 25.3,
+     "caught_per_summer": 3.5,
+     "caught": 21,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 29,
+       "caught": 4
+      },
+      "2017": {
+       "days": 30,
+       "caught": 3
+      },
+      "2018": {
+       "days": 22,
+       "caught": 4
+      },
+      "2019": {
+       "days": 21,
+       "caught": 3
+      },
+      "2020": {
+       "days": 23,
+       "caught": 4
+      },
+      "2021": {
+       "days": 27,
+       "caught": 3
+      }
+     }
+    },
+    "0.2": {
+     "days_per_summer": 13.7,
+     "caught_per_summer": 2.67,
+     "caught": 16,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 12,
+       "caught": 2
+      },
+      "2017": {
+       "days": 19,
+       "caught": 2
+      },
+      "2018": {
+       "days": 15,
+       "caught": 4
+      },
+      "2019": {
+       "days": 9,
+       "caught": 2
+      },
+      "2020": {
+       "days": 12,
+       "caught": 3
+      },
+      "2021": {
+       "days": 15,
+       "caught": 3
+      }
+     }
+    },
+    "0.3": {
+     "days_per_summer": 6.8,
+     "caught_per_summer": 2.0,
+     "caught": 12,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 7,
+       "caught": 2
+      },
+      "2017": {
+       "days": 8,
+       "caught": 2
+      },
+      "2018": {
+       "days": 10,
+       "caught": 4
+      },
+      "2019": {
+       "days": 4,
+       "caught": 0
+      },
+      "2020": {
+       "days": 5,
+       "caught": 1
+      },
+      "2021": {
+       "days": 7,
+       "caught": 3
+      }
+     }
+    }
+   },
+   "rules": {
+    "model": {
+     "days_per_summer": 24.8,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 29,
+       "caught": 2
+      },
+      "2018": {
+       "days": 21,
+       "caught": 3
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "ercot": {
+     "days_per_summer": 28.7,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 29,
+       "caught": 3
+      },
+      "2017": {
+       "days": 39,
+       "caught": 4
+      },
+      "2018": {
+       "days": 23,
+       "caught": 3
+      },
+      "2019": {
+       "days": 29,
+       "caught": 2
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 28,
+       "caught": 3
+      }
+     }
+    },
+    "ercot_missing_days": 2
+   },
+   "peak_hour": {
+    "model": {
+     "exact": 0.833,
+     "within_one": 0.958
+    },
+    "ercot": {
+     "exact": 0.875,
+     "within_one": 0.958
+    },
+    "actual_hourly_peak": {
+     "exact": 0.875,
+     "within_one": 1.0
+    }
+   },
+   "mean_probability_on_4cp_days": 0.285
+  },
+  {
+   "settings": {
+    "trailing_days": 14,
+    "analog_weeks": 6,
+    "anchor": 0.5,
+    "draws": 4000
+   },
+   "summers": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "days": 732,
+   "peaks": 24,
+   "brier": {
+    "model": 0.02951,
+    "climatology": 0.03171,
+    "skill": 0.069,
+    "model_rule": 0.18443,
+    "ercot_rule": 0.21585
+   },
+   "reliability": [
+    {
+     "from": 0.0,
+     "to": 0.02,
+     "days": 390,
+     "mean_probability": 0.003,
+     "observed": 0.0,
+     "peaks": 0
+    },
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "days": 113,
+     "mean_probability": 0.031,
+     "observed": 0.018,
+     "peaks": 2
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "days": 77,
+     "mean_probability": 0.071,
+     "observed": 0.013,
+     "peaks": 1
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "days": 73,
+     "mean_probability": 0.148,
+     "observed": 0.068,
+     "peaks": 5
+    },
+    {
+     "from": 0.2,
+     "to": 0.3,
+     "days": 45,
+     "mean_probability": 0.249,
+     "observed": 0.133,
+     "peaks": 6
+    },
+    {
+     "from": 0.3,
+     "to": 0.5,
+     "days": 26,
+     "mean_probability": 0.369,
+     "observed": 0.231,
+     "peaks": 6
+    },
+    {
+     "from": 0.5,
+     "to": 1.0,
+     "days": 8,
+     "mean_probability": 0.551,
+     "observed": 0.5,
+     "peaks": 4
+    }
+   ],
+   "thresholds": {
+    "0.1": {
+     "days_per_summer": 25.3,
+     "caught_per_summer": 3.5,
+     "caught": 21,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 30,
+       "caught": 4
+      },
+      "2017": {
+       "days": 30,
+       "caught": 3
+      },
+      "2018": {
+       "days": 22,
+       "caught": 4
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 21,
+       "caught": 4
+      },
+      "2021": {
+       "days": 27,
+       "caught": 3
+      }
+     }
+    },
+    "0.2": {
+     "days_per_summer": 13.2,
+     "caught_per_summer": 2.67,
+     "caught": 16,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 12,
+       "caught": 2
+      },
+      "2017": {
+       "days": 20,
+       "caught": 2
+      },
+      "2018": {
+       "days": 13,
+       "caught": 4
+      },
+      "2019": {
+       "days": 8,
+       "caught": 2
+      },
+      "2020": {
+       "days": 11,
+       "caught": 3
+      },
+      "2021": {
+       "days": 15,
+       "caught": 3
+      }
+     }
+    },
+    "0.3": {
+     "days_per_summer": 5.7,
+     "caught_per_summer": 1.67,
+     "caught": 10,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 5,
+       "caught": 2
+      },
+      "2017": {
+       "days": 8,
+       "caught": 2
+      },
+      "2018": {
+       "days": 7,
+       "caught": 2
+      },
+      "2019": {
+       "days": 4,
+       "caught": 0
+      },
+      "2020": {
+       "days": 4,
+       "caught": 1
+      },
+      "2021": {
+       "days": 6,
+       "caught": 3
+      }
+     }
+    }
+   },
+   "rules": {
+    "model": {
+     "days_per_summer": 24.8,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 29,
+       "caught": 2
+      },
+      "2018": {
+       "days": 21,
+       "caught": 3
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "ercot": {
+     "days_per_summer": 28.7,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 29,
+       "caught": 3
+      },
+      "2017": {
+       "days": 39,
+       "caught": 4
+      },
+      "2018": {
+       "days": 23,
+       "caught": 3
+      },
+      "2019": {
+       "days": 29,
+       "caught": 2
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 28,
+       "caught": 3
+      }
+     }
+    },
+    "ercot_missing_days": 2
+   },
+   "peak_hour": {
+    "model": {
+     "exact": 0.833,
+     "within_one": 0.958
+    },
+    "ercot": {
+     "exact": 0.875,
+     "within_one": 0.958
+    },
+    "actual_hourly_peak": {
+     "exact": 0.875,
+     "within_one": 1.0
+    }
+   },
+   "mean_probability_on_4cp_days": 0.281
+  },
+  {
+   "settings": {
+    "trailing_days": 7,
+    "analog_weeks": 2,
+    "anchor": 0.75,
+    "draws": 4000
+   },
+   "summers": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "days": 732,
+   "peaks": 24,
+   "brier": {
+    "model": 0.02952,
+    "climatology": 0.03171,
+    "skill": 0.069,
+    "model_rule": 0.18443,
+    "ercot_rule": 0.21585
+   },
+   "reliability": [
+    {
+     "from": 0.0,
+     "to": 0.02,
+     "days": 401,
+     "mean_probability": 0.004,
+     "observed": 0.0,
+     "peaks": 0
+    },
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "days": 113,
+     "mean_probability": 0.034,
+     "observed": 0.018,
+     "peaks": 2
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "days": 84,
+     "mean_probability": 0.071,
+     "observed": 0.036,
+     "peaks": 3
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "days": 79,
+     "mean_probability": 0.145,
+     "observed": 0.101,
+     "peaks": 8
+    },
+    {
+     "from": 0.2,
+     "to": 0.3,
+     "days": 37,
+     "mean_probability": 0.243,
+     "observed": 0.135,
+     "peaks": 5
+    },
+    {
+     "from": 0.3,
+     "to": 0.5,
+     "days": 17,
+     "mean_probability": 0.37,
+     "observed": 0.353,
+     "peaks": 6
+    },
+    {
+     "from": 0.5,
+     "to": 1.0,
+     "days": 1,
+     "mean_probability": 0.6,
+     "observed": 0.0,
+     "peaks": 0
+    }
+   ],
+   "thresholds": {
+    "0.1": {
+     "days_per_summer": 22.3,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 25,
+       "caught": 3
+      },
+      "2017": {
+       "days": 24,
+       "caught": 3
+      },
+      "2018": {
+       "days": 23,
+       "caught": 4
+      },
+      "2019": {
+       "days": 18,
+       "caught": 3
+      },
+      "2020": {
+       "days": 19,
+       "caught": 3
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "0.2": {
+     "days_per_summer": 9.2,
+     "caught_per_summer": 1.83,
+     "caught": 11,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 9,
+       "caught": 1
+      },
+      "2017": {
+       "days": 14,
+       "caught": 2
+      },
+      "2018": {
+       "days": 8,
+       "caught": 2
+      },
+      "2019": {
+       "days": 8,
+       "caught": 2
+      },
+      "2020": {
+       "days": 6,
+       "caught": 1
+      },
+      "2021": {
+       "days": 10,
+       "caught": 3
+      }
+     }
+    },
+    "0.3": {
+     "days_per_summer": 3.0,
+     "caught_per_summer": 1.0,
+     "caught": 6,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 0,
+       "caught": 0
+      },
+      "2017": {
+       "days": 6,
+       "caught": 2
+      },
+      "2018": {
+       "days": 4,
+       "caught": 2
+      },
+      "2019": {
+       "days": 2,
+       "caught": 0
+      },
+      "2020": {
+       "days": 2,
+       "caught": 0
+      },
+      "2021": {
+       "days": 4,
+       "caught": 2
+      }
+     }
+    }
+   },
+   "rules": {
+    "model": {
+     "days_per_summer": 24.8,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 29,
+       "caught": 2
+      },
+      "2018": {
+       "days": 21,
+       "caught": 3
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "ercot": {
+     "days_per_summer": 28.7,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 29,
+       "caught": 3
+      },
+      "2017": {
+       "days": 39,
+       "caught": 4
+      },
+      "2018": {
+       "days": 23,
+       "caught": 3
+      },
+      "2019": {
+       "days": 29,
+       "caught": 2
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 28,
+       "caught": 3
+      }
+     }
+    },
+    "ercot_missing_days": 2
+   },
+   "peak_hour": {
+    "model": {
+     "exact": 0.833,
+     "within_one": 0.958
+    },
+    "ercot": {
+     "exact": 0.875,
+     "within_one": 0.958
+    },
+    "actual_hourly_peak": {
+     "exact": 0.875,
+     "within_one": 1.0
+    }
+   },
+   "mean_probability_on_4cp_days": 0.201
+  },
+  {
+   "settings": {
+    "trailing_days": 7,
+    "analog_weeks": 4,
+    "anchor": 0.75,
+    "draws": 4000
+   },
+   "summers": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "days": 732,
+   "peaks": 24,
+   "brier": {
+    "model": 0.02914,
+    "climatology": 0.03171,
+    "skill": 0.081,
+    "model_rule": 0.18443,
+    "ercot_rule": 0.21585
+   },
+   "reliability": [
+    {
+     "from": 0.0,
+     "to": 0.02,
+     "days": 392,
+     "mean_probability": 0.004,
+     "observed": 0.0,
+     "peaks": 0
+    },
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "days": 118,
+     "mean_probability": 0.032,
+     "observed": 0.025,
+     "peaks": 3
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "days": 90,
+     "mean_probability": 0.071,
+     "observed": 0.022,
+     "peaks": 2
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "days": 83,
+     "mean_probability": 0.143,
+     "observed": 0.108,
+     "peaks": 9
+    },
+    {
+     "from": 0.2,
+     "to": 0.3,
+     "days": 33,
+     "mean_probability": 0.243,
+     "observed": 0.152,
+     "peaks": 5
+    },
+    {
+     "from": 0.3,
+     "to": 0.5,
+     "days": 15,
+     "mean_probability": 0.357,
+     "observed": 0.333,
+     "peaks": 5
+    },
+    {
+     "from": 0.5,
+     "to": 1.0,
+     "days": 1,
+     "mean_probability": 0.6,
+     "observed": 0.0,
+     "peaks": 0
+    }
+   ],
+   "thresholds": {
+    "0.1": {
+     "days_per_summer": 22.0,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 23,
+       "caught": 4
+      },
+      "2017": {
+       "days": 24,
+       "caught": 2
+      },
+      "2018": {
+       "days": 22,
+       "caught": 4
+      },
+      "2019": {
+       "days": 20,
+       "caught": 3
+      },
+      "2020": {
+       "days": 18,
+       "caught": 3
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "0.2": {
+     "days_per_summer": 8.2,
+     "caught_per_summer": 1.67,
+     "caught": 10,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 7,
+       "caught": 1
+      },
+      "2017": {
+       "days": 13,
+       "caught": 2
+      },
+      "2018": {
+       "days": 9,
+       "caught": 2
+      },
+      "2019": {
+       "days": 4,
+       "caught": 1
+      },
+      "2020": {
+       "days": 5,
+       "caught": 1
+      },
+      "2021": {
+       "days": 11,
+       "caught": 3
+      }
+     }
+    },
+    "0.3": {
+     "days_per_summer": 2.7,
+     "caught_per_summer": 0.83,
+     "caught": 5,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 1,
+       "caught": 0
+      },
+      "2017": {
+       "days": 6,
+       "caught": 2
+      },
+      "2018": {
+       "days": 4,
+       "caught": 2
+      },
+      "2019": {
+       "days": 1,
+       "caught": 0
+      },
+      "2020": {
+       "days": 2,
+       "caught": 0
+      },
+      "2021": {
+       "days": 2,
+       "caught": 1
+      }
+     }
+    }
+   },
+   "rules": {
+    "model": {
+     "days_per_summer": 24.8,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 29,
+       "caught": 2
+      },
+      "2018": {
+       "days": 21,
+       "caught": 3
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "ercot": {
+     "days_per_summer": 28.7,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 29,
+       "caught": 3
+      },
+      "2017": {
+       "days": 39,
+       "caught": 4
+      },
+      "2018": {
+       "days": 23,
+       "caught": 3
+      },
+      "2019": {
+       "days": 29,
+       "caught": 2
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 28,
+       "caught": 3
+      }
+     }
+    },
+    "ercot_missing_days": 2
+   },
+   "peak_hour": {
+    "model": {
+     "exact": 0.833,
+     "within_one": 0.958
+    },
+    "ercot": {
+     "exact": 0.875,
+     "within_one": 0.958
+    },
+    "actual_hourly_peak": {
+     "exact": 0.875,
+     "within_one": 1.0
+    }
+   },
+   "mean_probability_on_4cp_days": 0.194
+  },
+  {
+   "settings": {
+    "trailing_days": 7,
+    "analog_weeks": 6,
+    "anchor": 0.75,
+    "draws": 4000
+   },
+   "summers": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "days": 732,
+   "peaks": 24,
+   "brier": {
+    "model": 0.02898,
+    "climatology": 0.03171,
+    "skill": 0.086,
+    "model_rule": 0.18443,
+    "ercot_rule": 0.21585
+   },
+   "reliability": [
+    {
+     "from": 0.0,
+     "to": 0.02,
+     "days": 391,
+     "mean_probability": 0.004,
+     "observed": 0.0,
+     "peaks": 0
+    },
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "days": 119,
+     "mean_probability": 0.033,
+     "observed": 0.017,
+     "peaks": 2
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "days": 92,
+     "mean_probability": 0.074,
+     "observed": 0.033,
+     "peaks": 3
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "days": 84,
+     "mean_probability": 0.141,
+     "observed": 0.119,
+     "peaks": 10
+    },
+    {
+     "from": 0.2,
+     "to": 0.3,
+     "days": 33,
+     "mean_probability": 0.243,
+     "observed": 0.152,
+     "peaks": 5
+    },
+    {
+     "from": 0.3,
+     "to": 0.5,
+     "days": 12,
+     "mean_probability": 0.373,
+     "observed": 0.333,
+     "peaks": 4
+    },
+    {
+     "from": 0.5,
+     "to": 1.0,
+     "days": 1,
+     "mean_probability": 0.6,
+     "observed": 0.0,
+     "peaks": 0
+    }
+   ],
+   "thresholds": {
+    "0.1": {
+     "days_per_summer": 21.7,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 24,
+       "caught": 4
+      },
+      "2017": {
+       "days": 24,
+       "caught": 2
+      },
+      "2018": {
+       "days": 20,
+       "caught": 4
+      },
+      "2019": {
+       "days": 20,
+       "caught": 3
+      },
+      "2020": {
+       "days": 18,
+       "caught": 3
+      },
+      "2021": {
+       "days": 24,
+       "caught": 3
+      }
+     }
+    },
+    "0.2": {
+     "days_per_summer": 7.7,
+     "caught_per_summer": 1.5,
+     "caught": 9,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 7,
+       "caught": 1
+      },
+      "2017": {
+       "days": 13,
+       "caught": 2
+      },
+      "2018": {
+       "days": 9,
+       "caught": 2
+      },
+      "2019": {
+       "days": 4,
+       "caught": 1
+      },
+      "2020": {
+       "days": 3,
+       "caught": 0
+      },
+      "2021": {
+       "days": 10,
+       "caught": 3
+      }
+     }
+    },
+    "0.3": {
+     "days_per_summer": 2.2,
+     "caught_per_summer": 0.67,
+     "caught": 4,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 1,
+       "caught": 1
+      },
+      "2017": {
+       "days": 5,
+       "caught": 1
+      },
+      "2018": {
+       "days": 3,
+       "caught": 1
+      },
+      "2019": {
+       "days": 1,
+       "caught": 0
+      },
+      "2020": {
+       "days": 1,
+       "caught": 0
+      },
+      "2021": {
+       "days": 2,
+       "caught": 1
+      }
+     }
+    }
+   },
+   "rules": {
+    "model": {
+     "days_per_summer": 24.8,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 29,
+       "caught": 2
+      },
+      "2018": {
+       "days": 21,
+       "caught": 3
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "ercot": {
+     "days_per_summer": 28.7,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 29,
+       "caught": 3
+      },
+      "2017": {
+       "days": 39,
+       "caught": 4
+      },
+      "2018": {
+       "days": 23,
+       "caught": 3
+      },
+      "2019": {
+       "days": 29,
+       "caught": 2
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 28,
+       "caught": 3
+      }
+     }
+    },
+    "ercot_missing_days": 2
+   },
+   "peak_hour": {
+    "model": {
+     "exact": 0.833,
+     "within_one": 0.958
+    },
+    "ercot": {
+     "exact": 0.875,
+     "within_one": 0.958
+    },
+    "actual_hourly_peak": {
+     "exact": 0.875,
+     "within_one": 1.0
+    }
+   },
+   "mean_probability_on_4cp_days": 0.192
+  },
+  {
+   "settings": {
+    "trailing_days": 14,
+    "analog_weeks": 2,
+    "anchor": 0.75,
+    "draws": 4000
+   },
+   "summers": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "days": 732,
+   "peaks": 24,
+   "brier": {
+    "model": 0.02839,
+    "climatology": 0.03171,
+    "skill": 0.105,
+    "model_rule": 0.18443,
+    "ercot_rule": 0.21585
+   },
+   "reliability": [
+    {
+     "from": 0.0,
+     "to": 0.02,
+     "days": 397,
+     "mean_probability": 0.004,
+     "observed": 0.0,
+     "peaks": 0
+    },
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "days": 122,
+     "mean_probability": 0.032,
+     "observed": 0.008,
+     "peaks": 1
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "days": 79,
+     "mean_probability": 0.073,
+     "observed": 0.051,
+     "peaks": 4
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "days": 76,
+     "mean_probability": 0.146,
+     "observed": 0.066,
+     "peaks": 5
+    },
+    {
+     "from": 0.2,
+     "to": 0.3,
+     "days": 40,
+     "mean_probability": 0.247,
+     "observed": 0.2,
+     "peaks": 8
+    },
+    {
+     "from": 0.3,
+     "to": 0.5,
+     "days": 17,
+     "mean_probability": 0.371,
+     "observed": 0.353,
+     "peaks": 6
+    },
+    {
+     "from": 0.5,
+     "to": 1.0,
+     "days": 1,
+     "mean_probability": 0.6,
+     "observed": 0.0,
+     "peaks": 0
+    }
+   ],
+   "thresholds": {
+    "0.1": {
+     "days_per_summer": 22.3,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 3
+      },
+      "2017": {
+       "days": 25,
+       "caught": 3
+      },
+      "2018": {
+       "days": 22,
+       "caught": 4
+      },
+      "2019": {
+       "days": 18,
+       "caught": 3
+      },
+      "2020": {
+       "days": 16,
+       "caught": 3
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "0.2": {
+     "days_per_summer": 9.7,
+     "caught_per_summer": 2.33,
+     "caught": 14,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 8,
+       "caught": 2
+      },
+      "2017": {
+       "days": 15,
+       "caught": 2
+      },
+      "2018": {
+       "days": 12,
+       "caught": 4
+      },
+      "2019": {
+       "days": 8,
+       "caught": 2
+      },
+      "2020": {
+       "days": 7,
+       "caught": 1
+      },
+      "2021": {
+       "days": 8,
+       "caught": 3
+      }
+     }
+    },
+    "0.3": {
+     "days_per_summer": 3.0,
+     "caught_per_summer": 1.0,
+     "caught": 6,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 1,
+       "caught": 0
+      },
+      "2017": {
+       "days": 7,
+       "caught": 2
+      },
+      "2018": {
+       "days": 3,
+       "caught": 2
+      },
+      "2019": {
+       "days": 2,
+       "caught": 0
+      },
+      "2020": {
+       "days": 2,
+       "caught": 0
+      },
+      "2021": {
+       "days": 3,
+       "caught": 2
+      }
+     }
+    }
+   },
+   "rules": {
+    "model": {
+     "days_per_summer": 24.8,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 29,
+       "caught": 2
+      },
+      "2018": {
+       "days": 21,
+       "caught": 3
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "ercot": {
+     "days_per_summer": 28.7,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 29,
+       "caught": 3
+      },
+      "2017": {
+       "days": 39,
+       "caught": 4
+      },
+      "2018": {
+       "days": 23,
+       "caught": 3
+      },
+      "2019": {
+       "days": 29,
+       "caught": 2
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 28,
+       "caught": 3
+      }
+     }
+    },
+    "ercot_missing_days": 2
+   },
+   "peak_hour": {
+    "model": {
+     "exact": 0.833,
+     "within_one": 0.958
+    },
+    "ercot": {
+     "exact": 0.875,
+     "within_one": 0.958
+    },
+    "actual_hourly_peak": {
+     "exact": 0.875,
+     "within_one": 1.0
+    }
+   },
+   "mean_probability_on_4cp_days": 0.223
+  },
+  {
+   "settings": {
+    "trailing_days": 14,
+    "analog_weeks": 4,
+    "anchor": 0.75,
+    "draws": 4000
+   },
+   "summers": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "days": 732,
+   "peaks": 24,
+   "brier": {
+    "model": 0.02818,
+    "climatology": 0.03171,
+    "skill": 0.111,
+    "model_rule": 0.18443,
+    "ercot_rule": 0.21585
+   },
+   "reliability": [
+    {
+     "from": 0.0,
+     "to": 0.02,
+     "days": 398,
+     "mean_probability": 0.004,
+     "observed": 0.0,
+     "peaks": 0
+    },
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "days": 117,
+     "mean_probability": 0.032,
+     "observed": 0.009,
+     "peaks": 1
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "days": 82,
+     "mean_probability": 0.074,
+     "observed": 0.049,
+     "peaks": 4
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "days": 84,
+     "mean_probability": 0.143,
+     "observed": 0.071,
+     "peaks": 6
+    },
+    {
+     "from": 0.2,
+     "to": 0.3,
+     "days": 35,
+     "mean_probability": 0.246,
+     "observed": 0.257,
+     "peaks": 9
+    },
+    {
+     "from": 0.3,
+     "to": 0.5,
+     "days": 15,
+     "mean_probability": 0.368,
+     "observed": 0.267,
+     "peaks": 4
+    },
+    {
+     "from": 0.5,
+     "to": 1.0,
+     "days": 1,
+     "mean_probability": 0.6,
+     "observed": 0.0,
+     "peaks": 0
+    }
+   ],
+   "thresholds": {
+    "0.1": {
+     "days_per_summer": 22.5,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 25,
+       "caught": 2
+      },
+      "2018": {
+       "days": 20,
+       "caught": 4
+      },
+      "2019": {
+       "days": 19,
+       "caught": 3
+      },
+      "2020": {
+       "days": 17,
+       "caught": 3
+      },
+      "2021": {
+       "days": 26,
+       "caught": 3
+      }
+     }
+    },
+    "0.2": {
+     "days_per_summer": 8.5,
+     "caught_per_summer": 2.17,
+     "caught": 13,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 8,
+       "caught": 2
+      },
+      "2017": {
+       "days": 12,
+       "caught": 2
+      },
+      "2018": {
+       "days": 11,
+       "caught": 4
+      },
+      "2019": {
+       "days": 5,
+       "caught": 1
+      },
+      "2020": {
+       "days": 6,
+       "caught": 1
+      },
+      "2021": {
+       "days": 9,
+       "caught": 3
+      }
+     }
+    },
+    "0.3": {
+     "days_per_summer": 2.7,
+     "caught_per_summer": 0.67,
+     "caught": 4,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 2,
+       "caught": 0
+      },
+      "2017": {
+       "days": 7,
+       "caught": 2
+      },
+      "2018": {
+       "days": 3,
+       "caught": 1
+      },
+      "2019": {
+       "days": 1,
+       "caught": 0
+      },
+      "2020": {
+       "days": 1,
+       "caught": 0
+      },
+      "2021": {
+       "days": 2,
+       "caught": 1
+      }
+     }
+    }
+   },
+   "rules": {
+    "model": {
+     "days_per_summer": 24.8,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 29,
+       "caught": 2
+      },
+      "2018": {
+       "days": 21,
+       "caught": 3
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "ercot": {
+     "days_per_summer": 28.7,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 29,
+       "caught": 3
+      },
+      "2017": {
+       "days": 39,
+       "caught": 4
+      },
+      "2018": {
+       "days": 23,
+       "caught": 3
+      },
+      "2019": {
+       "days": 29,
+       "caught": 2
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 28,
+       "caught": 3
+      }
+     }
+    },
+    "ercot_missing_days": 2
+   },
+   "peak_hour": {
+    "model": {
+     "exact": 0.833,
+     "within_one": 0.958
+    },
+    "ercot": {
+     "exact": 0.875,
+     "within_one": 0.958
+    },
+    "actual_hourly_peak": {
+     "exact": 0.875,
+     "within_one": 1.0
+    }
+   },
+   "mean_probability_on_4cp_days": 0.215
+  },
+  {
+   "settings": {
+    "trailing_days": 14,
+    "analog_weeks": 6,
+    "anchor": 0.75,
+    "draws": 4000
+   },
+   "summers": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "days": 732,
+   "peaks": 24,
+   "brier": {
+    "model": 0.02792,
+    "climatology": 0.03171,
+    "skill": 0.119,
+    "model_rule": 0.18443,
+    "ercot_rule": 0.21585
+   },
+   "reliability": [
+    {
+     "from": 0.0,
+     "to": 0.02,
+     "days": 394,
+     "mean_probability": 0.004,
+     "observed": 0.0,
+     "peaks": 0
+    },
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "days": 117,
+     "mean_probability": 0.032,
+     "observed": 0.009,
+     "peaks": 1
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "days": 79,
+     "mean_probability": 0.072,
+     "observed": 0.025,
+     "peaks": 2
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "days": 93,
+     "mean_probability": 0.139,
+     "observed": 0.086,
+     "peaks": 8
+    },
+    {
+     "from": 0.2,
+     "to": 0.3,
+     "days": 34,
+     "mean_probability": 0.239,
+     "observed": 0.235,
+     "peaks": 8
+    },
+    {
+     "from": 0.3,
+     "to": 0.5,
+     "days": 14,
+     "mean_probability": 0.377,
+     "observed": 0.357,
+     "peaks": 5
+    },
+    {
+     "from": 0.5,
+     "to": 1.0,
+     "days": 1,
+     "mean_probability": 0.6,
+     "observed": 0.0,
+     "peaks": 0
+    }
+   ],
+   "thresholds": {
+    "0.1": {
+     "days_per_summer": 23.7,
+     "caught_per_summer": 3.5,
+     "caught": 21,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 30,
+       "caught": 4
+      },
+      "2017": {
+       "days": 26,
+       "caught": 3
+      },
+      "2018": {
+       "days": 22,
+       "caught": 4
+      },
+      "2019": {
+       "days": 21,
+       "caught": 3
+      },
+      "2020": {
+       "days": 18,
+       "caught": 4
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "0.2": {
+     "days_per_summer": 8.2,
+     "caught_per_summer": 2.17,
+     "caught": 13,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 7,
+       "caught": 2
+      },
+      "2017": {
+       "days": 12,
+       "caught": 2
+      },
+      "2018": {
+       "days": 12,
+       "caught": 4
+      },
+      "2019": {
+       "days": 5,
+       "caught": 1
+      },
+      "2020": {
+       "days": 4,
+       "caught": 1
+      },
+      "2021": {
+       "days": 9,
+       "caught": 3
+      }
+     }
+    },
+    "0.3": {
+     "days_per_summer": 2.5,
+     "caught_per_summer": 0.83,
+     "caught": 5,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 3,
+       "caught": 1
+      },
+      "2017": {
+       "days": 6,
+       "caught": 2
+      },
+      "2018": {
+       "days": 2,
+       "caught": 1
+      },
+      "2019": {
+       "days": 1,
+       "caught": 0
+      },
+      "2020": {
+       "days": 1,
+       "caught": 0
+      },
+      "2021": {
+       "days": 2,
+       "caught": 1
+      }
+     }
+    }
+   },
+   "rules": {
+    "model": {
+     "days_per_summer": 24.8,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 29,
+       "caught": 2
+      },
+      "2018": {
+       "days": 21,
+       "caught": 3
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "ercot": {
+     "days_per_summer": 28.7,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 29,
+       "caught": 3
+      },
+      "2017": {
+       "days": 39,
+       "caught": 4
+      },
+      "2018": {
+       "days": 23,
+       "caught": 3
+      },
+      "2019": {
+       "days": 29,
+       "caught": 2
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 28,
+       "caught": 3
+      }
+     }
+    },
+    "ercot_missing_days": 2
+   },
+   "peak_hour": {
+    "model": {
+     "exact": 0.833,
+     "within_one": 0.958
+    },
+    "ercot": {
+     "exact": 0.875,
+     "within_one": 0.958
+    },
+    "actual_hourly_peak": {
+     "exact": 0.875,
+     "within_one": 1.0
+    }
+   },
+   "mean_probability_on_4cp_days": 0.215
+  },
+  {
+   "settings": {
+    "trailing_days": 7,
+    "analog_weeks": 2,
+    "anchor": 1.0,
+    "draws": 4000
+   },
+   "summers": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "days": 732,
+   "peaks": 24,
+   "brier": {
+    "model": 0.02877,
+    "climatology": 0.03171,
+    "skill": 0.093,
+    "model_rule": 0.18443,
+    "ercot_rule": 0.21585
+   },
+   "reliability": [
+    {
+     "from": 0.0,
+     "to": 0.02,
+     "days": 387,
+     "mean_probability": 0.004,
+     "observed": 0.0,
+     "peaks": 0
+    },
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "days": 123,
+     "mean_probability": 0.032,
+     "observed": 0.016,
+     "peaks": 2
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "days": 100,
+     "mean_probability": 0.074,
+     "observed": 0.04,
+     "peaks": 4
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "days": 87,
+     "mean_probability": 0.148,
+     "observed": 0.115,
+     "peaks": 10
+    },
+    {
+     "from": 0.2,
+     "to": 0.3,
+     "days": 28,
+     "mean_probability": 0.23,
+     "observed": 0.179,
+     "peaks": 5
+    },
+    {
+     "from": 0.3,
+     "to": 0.5,
+     "days": 6,
+     "mean_probability": 0.37,
+     "observed": 0.5,
+     "peaks": 3
+    },
+    {
+     "from": 0.5,
+     "to": 1.0,
+     "days": 1,
+     "mean_probability": 0.6,
+     "observed": 0.0,
+     "peaks": 0
+    }
+   ],
+   "thresholds": {
+    "0.1": {
+     "days_per_summer": 20.3,
+     "caught_per_summer": 3.0,
+     "caught": 18,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 21,
+       "caught": 2
+      },
+      "2017": {
+       "days": 27,
+       "caught": 3
+      },
+      "2018": {
+       "days": 21,
+       "caught": 4
+      },
+      "2019": {
+       "days": 17,
+       "caught": 3
+      },
+      "2020": {
+       "days": 14,
+       "caught": 2
+      },
+      "2021": {
+       "days": 22,
+       "caught": 4
+      }
+     }
+    },
+    "0.2": {
+     "days_per_summer": 5.8,
+     "caught_per_summer": 1.33,
+     "caught": 8,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 6,
+       "caught": 0
+      },
+      "2017": {
+       "days": 11,
+       "caught": 2
+      },
+      "2018": {
+       "days": 6,
+       "caught": 3
+      },
+      "2019": {
+       "days": 4,
+       "caught": 1
+      },
+      "2020": {
+       "days": 2,
+       "caught": 0
+      },
+      "2021": {
+       "days": 6,
+       "caught": 2
+      }
+     }
+    },
+    "0.3": {
+     "days_per_summer": 1.2,
+     "caught_per_summer": 0.5,
+     "caught": 3,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 0,
+       "caught": 0
+      },
+      "2017": {
+       "days": 3,
+       "caught": 2
+      },
+      "2018": {
+       "days": 0,
+       "caught": 0
+      },
+      "2019": {
+       "days": 1,
+       "caught": 0
+      },
+      "2020": {
+       "days": 1,
+       "caught": 0
+      },
+      "2021": {
+       "days": 2,
+       "caught": 1
+      }
+     }
+    }
+   },
+   "rules": {
+    "model": {
+     "days_per_summer": 24.8,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 29,
+       "caught": 2
+      },
+      "2018": {
+       "days": 21,
+       "caught": 3
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "ercot": {
+     "days_per_summer": 28.7,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 29,
+       "caught": 3
+      },
+      "2017": {
+       "days": 39,
+       "caught": 4
+      },
+      "2018": {
+       "days": 23,
+       "caught": 3
+      },
+      "2019": {
+       "days": 29,
+       "caught": 2
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 28,
+       "caught": 3
+      }
+     }
+    },
+    "ercot_missing_days": 2
+   },
+   "peak_hour": {
+    "model": {
+     "exact": 0.833,
+     "within_one": 0.958
+    },
+    "ercot": {
+     "exact": 0.875,
+     "within_one": 0.958
+    },
+    "actual_hourly_peak": {
+     "exact": 0.875,
+     "within_one": 1.0
+    }
+   },
+   "mean_probability_on_4cp_days": 0.173
+  },
+  {
+   "settings": {
+    "trailing_days": 7,
+    "analog_weeks": 4,
+    "anchor": 1.0,
+    "draws": 4000
+   },
+   "summers": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "days": 732,
+   "peaks": 24,
+   "brier": {
+    "model": 0.02847,
+    "climatology": 0.03171,
+    "skill": 0.102,
+    "model_rule": 0.18443,
+    "ercot_rule": 0.21585
+   },
+   "reliability": [
+    {
+     "from": 0.0,
+     "to": 0.02,
+     "days": 395,
+     "mean_probability": 0.004,
+     "observed": 0.003,
+     "peaks": 1
+    },
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "days": 112,
+     "mean_probability": 0.032,
+     "observed": 0.009,
+     "peaks": 1
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "days": 100,
+     "mean_probability": 0.073,
+     "observed": 0.02,
+     "peaks": 2
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "days": 92,
+     "mean_probability": 0.14,
+     "observed": 0.12,
+     "peaks": 11
+    },
+    {
+     "from": 0.2,
+     "to": 0.3,
+     "days": 28,
+     "mean_probability": 0.233,
+     "observed": 0.286,
+     "peaks": 8
+    },
+    {
+     "from": 0.3,
+     "to": 0.5,
+     "days": 4,
+     "mean_probability": 0.388,
+     "observed": 0.25,
+     "peaks": 1
+    },
+    {
+     "from": 0.5,
+     "to": 1.0,
+     "days": 1,
+     "mean_probability": 0.6,
+     "observed": 0.0,
+     "peaks": 0
+    }
+   ],
+   "thresholds": {
+    "0.1": {
+     "days_per_summer": 20.8,
+     "caught_per_summer": 3.33,
+     "caught": 20,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 22,
+       "caught": 4
+      },
+      "2017": {
+       "days": 28,
+       "caught": 3
+      },
+      "2018": {
+       "days": 24,
+       "caught": 4
+      },
+      "2019": {
+       "days": 17,
+       "caught": 3
+      },
+      "2020": {
+       "days": 14,
+       "caught": 2
+      },
+      "2021": {
+       "days": 20,
+       "caught": 4
+      }
+     }
+    },
+    "0.2": {
+     "days_per_summer": 5.5,
+     "caught_per_summer": 1.5,
+     "caught": 9,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 5,
+       "caught": 0
+      },
+      "2017": {
+       "days": 9,
+       "caught": 2
+      },
+      "2018": {
+       "days": 7,
+       "caught": 3
+      },
+      "2019": {
+       "days": 2,
+       "caught": 0
+      },
+      "2020": {
+       "days": 3,
+       "caught": 1
+      },
+      "2021": {
+       "days": 7,
+       "caught": 3
+      }
+     }
+    },
+    "0.3": {
+     "days_per_summer": 0.8,
+     "caught_per_summer": 0.17,
+     "caught": 1,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 0,
+       "caught": 0
+      },
+      "2017": {
+       "days": 2,
+       "caught": 1
+      },
+      "2018": {
+       "days": 0,
+       "caught": 0
+      },
+      "2019": {
+       "days": 1,
+       "caught": 0
+      },
+      "2020": {
+       "days": 1,
+       "caught": 0
+      },
+      "2021": {
+       "days": 1,
+       "caught": 0
+      }
+     }
+    }
+   },
+   "rules": {
+    "model": {
+     "days_per_summer": 24.8,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 29,
+       "caught": 2
+      },
+      "2018": {
+       "days": 21,
+       "caught": 3
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "ercot": {
+     "days_per_summer": 28.7,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 29,
+       "caught": 3
+      },
+      "2017": {
+       "days": 39,
+       "caught": 4
+      },
+      "2018": {
+       "days": 23,
+       "caught": 3
+      },
+      "2019": {
+       "days": 29,
+       "caught": 2
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 28,
+       "caught": 3
+      }
+     }
+    },
+    "ercot_missing_days": 2
+   },
+   "peak_hour": {
+    "model": {
+     "exact": 0.833,
+     "within_one": 0.958
+    },
+    "ercot": {
+     "exact": 0.875,
+     "within_one": 0.958
+    },
+    "actual_hourly_peak": {
+     "exact": 0.875,
+     "within_one": 1.0
+    }
+   },
+   "mean_probability_on_4cp_days": 0.172
+  },
+  {
+   "settings": {
+    "trailing_days": 7,
+    "analog_weeks": 6,
+    "anchor": 1.0,
+    "draws": 4000
+   },
+   "summers": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "days": 732,
+   "peaks": 24,
+   "brier": {
+    "model": 0.0285,
+    "climatology": 0.03171,
+    "skill": 0.101,
+    "model_rule": 0.18443,
+    "ercot_rule": 0.21585
+   },
+   "reliability": [
+    {
+     "from": 0.0,
+     "to": 0.02,
+     "days": 388,
+     "mean_probability": 0.004,
+     "observed": 0.0,
+     "peaks": 0
+    },
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "days": 118,
+     "mean_probability": 0.032,
+     "observed": 0.017,
+     "peaks": 2
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "days": 98,
+     "mean_probability": 0.072,
+     "observed": 0.01,
+     "peaks": 1
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "days": 102,
+     "mean_probability": 0.14,
+     "observed": 0.127,
+     "peaks": 13
+    },
+    {
+     "from": 0.2,
+     "to": 0.3,
+     "days": 21,
+     "mean_probability": 0.234,
+     "observed": 0.333,
+     "peaks": 7
+    },
+    {
+     "from": 0.3,
+     "to": 0.5,
+     "days": 4,
+     "mean_probability": 0.403,
+     "observed": 0.25,
+     "peaks": 1
+    },
+    {
+     "from": 0.5,
+     "to": 1.0,
+     "days": 1,
+     "mean_probability": 0.6,
+     "observed": 0.0,
+     "peaks": 0
+    }
+   ],
+   "thresholds": {
+    "0.1": {
+     "days_per_summer": 21.3,
+     "caught_per_summer": 3.5,
+     "caught": 21,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 24,
+       "caught": 4
+      },
+      "2017": {
+       "days": 28,
+       "caught": 3
+      },
+      "2018": {
+       "days": 23,
+       "caught": 4
+      },
+      "2019": {
+       "days": 18,
+       "caught": 3
+      },
+      "2020": {
+       "days": 15,
+       "caught": 3
+      },
+      "2021": {
+       "days": 20,
+       "caught": 4
+      }
+     }
+    },
+    "0.2": {
+     "days_per_summer": 4.3,
+     "caught_per_summer": 1.33,
+     "caught": 8,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 5,
+       "caught": 0
+      },
+      "2017": {
+       "days": 8,
+       "caught": 2
+      },
+      "2018": {
+       "days": 4,
+       "caught": 3
+      },
+      "2019": {
+       "days": 1,
+       "caught": 0
+      },
+      "2020": {
+       "days": 2,
+       "caught": 0
+      },
+      "2021": {
+       "days": 6,
+       "caught": 3
+      }
+     }
+    },
+    "0.3": {
+     "days_per_summer": 0.8,
+     "caught_per_summer": 0.17,
+     "caught": 1,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 0,
+       "caught": 0
+      },
+      "2017": {
+       "days": 2,
+       "caught": 1
+      },
+      "2018": {
+       "days": 0,
+       "caught": 0
+      },
+      "2019": {
+       "days": 1,
+       "caught": 0
+      },
+      "2020": {
+       "days": 1,
+       "caught": 0
+      },
+      "2021": {
+       "days": 1,
+       "caught": 0
+      }
+     }
+    }
+   },
+   "rules": {
+    "model": {
+     "days_per_summer": 24.8,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 29,
+       "caught": 2
+      },
+      "2018": {
+       "days": 21,
+       "caught": 3
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "ercot": {
+     "days_per_summer": 28.7,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 29,
+       "caught": 3
+      },
+      "2017": {
+       "days": 39,
+       "caught": 4
+      },
+      "2018": {
+       "days": 23,
+       "caught": 3
+      },
+      "2019": {
+       "days": 29,
+       "caught": 2
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 28,
+       "caught": 3
+      }
+     }
+    },
+    "ercot_missing_days": 2
+   },
+   "peak_hour": {
+    "model": {
+     "exact": 0.833,
+     "within_one": 0.958
+    },
+    "ercot": {
+     "exact": 0.875,
+     "within_one": 0.958
+    },
+    "actual_hourly_peak": {
+     "exact": 0.875,
+     "within_one": 1.0
+    }
+   },
+   "mean_probability_on_4cp_days": 0.168
+  },
+  {
+   "settings": {
+    "trailing_days": 14,
+    "analog_weeks": 2,
+    "anchor": 1.0,
+    "draws": 4000
+   },
+   "summers": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "days": 732,
+   "peaks": 24,
+   "brier": {
+    "model": 0.02877,
+    "climatology": 0.03171,
+    "skill": 0.093,
+    "model_rule": 0.18443,
+    "ercot_rule": 0.21585
+   },
+   "reliability": [
+    {
+     "from": 0.0,
+     "to": 0.02,
+     "days": 387,
+     "mean_probability": 0.004,
+     "observed": 0.0,
+     "peaks": 0
+    },
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "days": 123,
+     "mean_probability": 0.032,
+     "observed": 0.016,
+     "peaks": 2
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "days": 100,
+     "mean_probability": 0.074,
+     "observed": 0.04,
+     "peaks": 4
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "days": 87,
+     "mean_probability": 0.148,
+     "observed": 0.115,
+     "peaks": 10
+    },
+    {
+     "from": 0.2,
+     "to": 0.3,
+     "days": 28,
+     "mean_probability": 0.23,
+     "observed": 0.179,
+     "peaks": 5
+    },
+    {
+     "from": 0.3,
+     "to": 0.5,
+     "days": 6,
+     "mean_probability": 0.37,
+     "observed": 0.5,
+     "peaks": 3
+    },
+    {
+     "from": 0.5,
+     "to": 1.0,
+     "days": 1,
+     "mean_probability": 0.6,
+     "observed": 0.0,
+     "peaks": 0
+    }
+   ],
+   "thresholds": {
+    "0.1": {
+     "days_per_summer": 20.3,
+     "caught_per_summer": 3.0,
+     "caught": 18,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 21,
+       "caught": 2
+      },
+      "2017": {
+       "days": 27,
+       "caught": 3
+      },
+      "2018": {
+       "days": 21,
+       "caught": 4
+      },
+      "2019": {
+       "days": 17,
+       "caught": 3
+      },
+      "2020": {
+       "days": 14,
+       "caught": 2
+      },
+      "2021": {
+       "days": 22,
+       "caught": 4
+      }
+     }
+    },
+    "0.2": {
+     "days_per_summer": 5.8,
+     "caught_per_summer": 1.33,
+     "caught": 8,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 6,
+       "caught": 0
+      },
+      "2017": {
+       "days": 11,
+       "caught": 2
+      },
+      "2018": {
+       "days": 6,
+       "caught": 3
+      },
+      "2019": {
+       "days": 4,
+       "caught": 1
+      },
+      "2020": {
+       "days": 2,
+       "caught": 0
+      },
+      "2021": {
+       "days": 6,
+       "caught": 2
+      }
+     }
+    },
+    "0.3": {
+     "days_per_summer": 1.2,
+     "caught_per_summer": 0.5,
+     "caught": 3,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 0,
+       "caught": 0
+      },
+      "2017": {
+       "days": 3,
+       "caught": 2
+      },
+      "2018": {
+       "days": 0,
+       "caught": 0
+      },
+      "2019": {
+       "days": 1,
+       "caught": 0
+      },
+      "2020": {
+       "days": 1,
+       "caught": 0
+      },
+      "2021": {
+       "days": 2,
+       "caught": 1
+      }
+     }
+    }
+   },
+   "rules": {
+    "model": {
+     "days_per_summer": 24.8,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 29,
+       "caught": 2
+      },
+      "2018": {
+       "days": 21,
+       "caught": 3
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "ercot": {
+     "days_per_summer": 28.7,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 29,
+       "caught": 3
+      },
+      "2017": {
+       "days": 39,
+       "caught": 4
+      },
+      "2018": {
+       "days": 23,
+       "caught": 3
+      },
+      "2019": {
+       "days": 29,
+       "caught": 2
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 28,
+       "caught": 3
+      }
+     }
+    },
+    "ercot_missing_days": 2
+   },
+   "peak_hour": {
+    "model": {
+     "exact": 0.833,
+     "within_one": 0.958
+    },
+    "ercot": {
+     "exact": 0.875,
+     "within_one": 0.958
+    },
+    "actual_hourly_peak": {
+     "exact": 0.875,
+     "within_one": 1.0
+    }
+   },
+   "mean_probability_on_4cp_days": 0.173
+  },
+  {
+   "settings": {
+    "trailing_days": 14,
+    "analog_weeks": 4,
+    "anchor": 1.0,
+    "draws": 4000
+   },
+   "summers": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "days": 732,
+   "peaks": 24,
+   "brier": {
+    "model": 0.02847,
+    "climatology": 0.03171,
+    "skill": 0.102,
+    "model_rule": 0.18443,
+    "ercot_rule": 0.21585
+   },
+   "reliability": [
+    {
+     "from": 0.0,
+     "to": 0.02,
+     "days": 395,
+     "mean_probability": 0.004,
+     "observed": 0.003,
+     "peaks": 1
+    },
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "days": 112,
+     "mean_probability": 0.032,
+     "observed": 0.009,
+     "peaks": 1
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "days": 100,
+     "mean_probability": 0.073,
+     "observed": 0.02,
+     "peaks": 2
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "days": 92,
+     "mean_probability": 0.14,
+     "observed": 0.12,
+     "peaks": 11
+    },
+    {
+     "from": 0.2,
+     "to": 0.3,
+     "days": 28,
+     "mean_probability": 0.233,
+     "observed": 0.286,
+     "peaks": 8
+    },
+    {
+     "from": 0.3,
+     "to": 0.5,
+     "days": 4,
+     "mean_probability": 0.388,
+     "observed": 0.25,
+     "peaks": 1
+    },
+    {
+     "from": 0.5,
+     "to": 1.0,
+     "days": 1,
+     "mean_probability": 0.6,
+     "observed": 0.0,
+     "peaks": 0
+    }
+   ],
+   "thresholds": {
+    "0.1": {
+     "days_per_summer": 20.8,
+     "caught_per_summer": 3.33,
+     "caught": 20,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 22,
+       "caught": 4
+      },
+      "2017": {
+       "days": 28,
+       "caught": 3
+      },
+      "2018": {
+       "days": 24,
+       "caught": 4
+      },
+      "2019": {
+       "days": 17,
+       "caught": 3
+      },
+      "2020": {
+       "days": 14,
+       "caught": 2
+      },
+      "2021": {
+       "days": 20,
+       "caught": 4
+      }
+     }
+    },
+    "0.2": {
+     "days_per_summer": 5.5,
+     "caught_per_summer": 1.5,
+     "caught": 9,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 5,
+       "caught": 0
+      },
+      "2017": {
+       "days": 9,
+       "caught": 2
+      },
+      "2018": {
+       "days": 7,
+       "caught": 3
+      },
+      "2019": {
+       "days": 2,
+       "caught": 0
+      },
+      "2020": {
+       "days": 3,
+       "caught": 1
+      },
+      "2021": {
+       "days": 7,
+       "caught": 3
+      }
+     }
+    },
+    "0.3": {
+     "days_per_summer": 0.8,
+     "caught_per_summer": 0.17,
+     "caught": 1,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 0,
+       "caught": 0
+      },
+      "2017": {
+       "days": 2,
+       "caught": 1
+      },
+      "2018": {
+       "days": 0,
+       "caught": 0
+      },
+      "2019": {
+       "days": 1,
+       "caught": 0
+      },
+      "2020": {
+       "days": 1,
+       "caught": 0
+      },
+      "2021": {
+       "days": 1,
+       "caught": 0
+      }
+     }
+    }
+   },
+   "rules": {
+    "model": {
+     "days_per_summer": 24.8,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 29,
+       "caught": 2
+      },
+      "2018": {
+       "days": 21,
+       "caught": 3
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "ercot": {
+     "days_per_summer": 28.7,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 29,
+       "caught": 3
+      },
+      "2017": {
+       "days": 39,
+       "caught": 4
+      },
+      "2018": {
+       "days": 23,
+       "caught": 3
+      },
+      "2019": {
+       "days": 29,
+       "caught": 2
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 28,
+       "caught": 3
+      }
+     }
+    },
+    "ercot_missing_days": 2
+   },
+   "peak_hour": {
+    "model": {
+     "exact": 0.833,
+     "within_one": 0.958
+    },
+    "ercot": {
+     "exact": 0.875,
+     "within_one": 0.958
+    },
+    "actual_hourly_peak": {
+     "exact": 0.875,
+     "within_one": 1.0
+    }
+   },
+   "mean_probability_on_4cp_days": 0.172
+  },
+  {
+   "settings": {
+    "trailing_days": 14,
+    "analog_weeks": 6,
+    "anchor": 1.0,
+    "draws": 4000
+   },
+   "summers": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "days": 732,
+   "peaks": 24,
+   "brier": {
+    "model": 0.0285,
+    "climatology": 0.03171,
+    "skill": 0.101,
+    "model_rule": 0.18443,
+    "ercot_rule": 0.21585
+   },
+   "reliability": [
+    {
+     "from": 0.0,
+     "to": 0.02,
+     "days": 388,
+     "mean_probability": 0.004,
+     "observed": 0.0,
+     "peaks": 0
+    },
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "days": 118,
+     "mean_probability": 0.032,
+     "observed": 0.017,
+     "peaks": 2
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "days": 98,
+     "mean_probability": 0.072,
+     "observed": 0.01,
+     "peaks": 1
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "days": 102,
+     "mean_probability": 0.14,
+     "observed": 0.127,
+     "peaks": 13
+    },
+    {
+     "from": 0.2,
+     "to": 0.3,
+     "days": 21,
+     "mean_probability": 0.234,
+     "observed": 0.333,
+     "peaks": 7
+    },
+    {
+     "from": 0.3,
+     "to": 0.5,
+     "days": 4,
+     "mean_probability": 0.403,
+     "observed": 0.25,
+     "peaks": 1
+    },
+    {
+     "from": 0.5,
+     "to": 1.0,
+     "days": 1,
+     "mean_probability": 0.6,
+     "observed": 0.0,
+     "peaks": 0
+    }
+   ],
+   "thresholds": {
+    "0.1": {
+     "days_per_summer": 21.3,
+     "caught_per_summer": 3.5,
+     "caught": 21,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 24,
+       "caught": 4
+      },
+      "2017": {
+       "days": 28,
+       "caught": 3
+      },
+      "2018": {
+       "days": 23,
+       "caught": 4
+      },
+      "2019": {
+       "days": 18,
+       "caught": 3
+      },
+      "2020": {
+       "days": 15,
+       "caught": 3
+      },
+      "2021": {
+       "days": 20,
+       "caught": 4
+      }
+     }
+    },
+    "0.2": {
+     "days_per_summer": 4.3,
+     "caught_per_summer": 1.33,
+     "caught": 8,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 5,
+       "caught": 0
+      },
+      "2017": {
+       "days": 8,
+       "caught": 2
+      },
+      "2018": {
+       "days": 4,
+       "caught": 3
+      },
+      "2019": {
+       "days": 1,
+       "caught": 0
+      },
+      "2020": {
+       "days": 2,
+       "caught": 0
+      },
+      "2021": {
+       "days": 6,
+       "caught": 3
+      }
+     }
+    },
+    "0.3": {
+     "days_per_summer": 0.8,
+     "caught_per_summer": 0.17,
+     "caught": 1,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 0,
+       "caught": 0
+      },
+      "2017": {
+       "days": 2,
+       "caught": 1
+      },
+      "2018": {
+       "days": 0,
+       "caught": 0
+      },
+      "2019": {
+       "days": 1,
+       "caught": 0
+      },
+      "2020": {
+       "days": 1,
+       "caught": 0
+      },
+      "2021": {
+       "days": 1,
+       "caught": 0
+      }
+     }
+    }
+   },
+   "rules": {
+    "model": {
+     "days_per_summer": 24.8,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 28,
+       "caught": 4
+      },
+      "2017": {
+       "days": 29,
+       "caught": 2
+      },
+      "2018": {
+       "days": 21,
+       "caught": 3
+      },
+      "2019": {
+       "days": 22,
+       "caught": 3
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 25,
+       "caught": 3
+      }
+     }
+    },
+    "ercot": {
+     "days_per_summer": 28.7,
+     "caught_per_summer": 3.17,
+     "caught": 19,
+     "of": 24,
+     "by_year": {
+      "2016": {
+       "days": 29,
+       "caught": 3
+      },
+      "2017": {
+       "days": 39,
+       "caught": 4
+      },
+      "2018": {
+       "days": 23,
+       "caught": 3
+      },
+      "2019": {
+       "days": 29,
+       "caught": 2
+      },
+      "2020": {
+       "days": 24,
+       "caught": 4
+      },
+      "2021": {
+       "days": 28,
+       "caught": 3
+      }
+     }
+    },
+    "ercot_missing_days": 2
+   },
+   "peak_hour": {
+    "model": {
+     "exact": 0.833,
+     "within_one": 0.958
+    },
+    "ercot": {
+     "exact": 0.875,
+     "within_one": 0.958
+    },
+    "actual_hourly_peak": {
+     "exact": 0.875,
+     "within_one": 1.0
+    }
+   },
+   "mean_probability_on_4cp_days": 0.168
+  }
+ ],
+ "chosen": {
+  "trailing_days": 14,
+  "analog_weeks": 6,
+  "anchor": 0.75,
+  "draws": 4000
+ }
+}

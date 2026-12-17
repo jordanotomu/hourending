@@ -1,0 +1,9 @@
+{
+  "fingerprint": "51d871167151",
+  "settings": {
+    "trailing_days": 14,
+    "analog_weeks": 6,
+    "anchor": 0.75,
+    "draws": 4000
+  }
+}

@@ -11,9 +11,11 @@ import pandas as pd
 
 from hourending import (
     audit,
+    clock,
     dataset,
     download,
     export,
+    fourcp,
     live,
     models,
     panel,
@@ -45,6 +47,9 @@ def _daily(args: argparse.Namespace) -> None:
             f"{body['inputs']['load_through']} from {body['inputs']['load_source']}, weather "
             + ", ".join(f"{m} {r[11:13]}Z" for m, r in body["inputs"]["weather_runs"].items())
         )
+    tomorrow = now.tz_convert(clock.CENTRAL).date() + timedelta(days=1)
+    if made := fourcp.issue(ledger, tomorrow, now):
+        print(f"{tomorrow}: 4CP chance {made['probability']:.0%}. {made['reason']}")
     print(f"done in {time.monotonic() - began:.0f} s")
 
 
@@ -110,6 +115,16 @@ def main() -> None:
     writing.add_argument("--check", action="store_true", help="fail if any table is out of date")
     writing.set_defaults(run=_writeup)
 
+    peaks = commands.add_parser("fourcp", help="the 4CP study: truth, peaks, tuning, test")
+    steps = peaks.add_subparsers(dest="step", required=True)
+    building = steps.add_parser("build", help="ERCOT's 4CP intervals and the daily peaks table")
+    building.set_defaults(run=_fourcp_build)
+    tuning4 = steps.add_parser("tune", help="choose settings on 2016-2021 summers and freeze them")
+    tuning4.set_defaults(run=lambda _: print(f"frozen: {fourcp.tune()}"))
+    opening = steps.add_parser("score", help="score the 2022-2026 summers; logs the opening")
+    opening.add_argument("--reason", required=True)
+    opening.set_defaults(run=lambda a: fourcp.score(a.reason))
+
     history = commands.add_parser("history", help="write the data the daily job starts from")
     history.set_defaults(run=_history)
 
@@ -127,6 +142,13 @@ def main() -> None:
     except (protocol.SealedError, FileNotFoundError) as exc:
         print(f"hourending: {exc}", file=sys.stderr)
         raise SystemExit(1) from exc
+
+
+def _fourcp_build(_: argparse.Namespace) -> None:
+    fourcp.write_truth()
+    if not fourcp.EARLY.exists():
+        fourcp.early_summers()
+    fourcp.write_peaks()
 
 
 def _writeup(args: argparse.Namespace) -> None:

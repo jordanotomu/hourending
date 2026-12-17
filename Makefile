@@ -1,4 +1,4 @@
-.PHONY: help setup check test fetch data backtest results history site serve daily reproduce
+.PHONY: help setup check test fetch data backtest results history fourcp site serve daily reproduce
 
 help:            ## Show this list
 	@grep -E '^[a-z]+:.*##' $(MAKEFILE_LIST) | sed -E 's/:.*## /\t/' | expand -t 14
@@ -30,7 +30,12 @@ results:         ## Score the backtest and run the ablations
 history:         ## Write the compact data the daily job starts from
 	uv run hourending history
 
-reproduce: data backtest results history  ## Everything above, from raw downloads to results/
+fourcp:          ## The 4CP study: ERCOT's intervals, daily peaks, validation trials, test summers
+	uv run hourending fourcp build
+	uv run hourending fourcp tune
+	uv run hourending fourcp score --reason "$(or $(REASON),make fourcp)"
+
+reproduce: data backtest results history fourcp  ## Everything above, from raw downloads to results/
 	uv run hourending export --static
 
 daily:           ## Score finished days and issue tomorrow's forecast
