@@ -8,6 +8,10 @@ Forecasts Texas (ERCOT) electricity demand for each hour of tomorrow, and scores
 From January 2022 to November 2026 the model's average error was **1.80%**, against **2.31%** for ERCOT's own forecast: better by 0.51 points.
 <!-- end -->
 
+Each summer day it also gives the chance that tomorrow holds the month's 4CP peak. Over the 2022 to 2026 summers, alerting at 10% or more caught 15 of 20 peaks on 24 days a summer; ERCOT's own forecast needed 38 days a summer to catch 15 ([4CP](docs/FOURCP.md)).
+
+Every forecast, the record and the 4CP season are published as JSON and CSV at stable URLs ([feed](docs/FEED.md)).
+
 ## Try it
 
 Needs [uv](https://docs.astral.sh/uv/) and Node 24.
@@ -35,6 +39,7 @@ make serve        # build the site and open it at http://127.0.0.1:4173/hourendi
 - [Leakage](docs/LEAKAGE.md): how it was ruled out
 - [Data](docs/DATA.md): sources, and which load is the truth
 - [Experiments](docs/EXPERIMENTS.md): validation trials and the choice rule
+- [4CP](docs/FOURCP.md) and [Feed](docs/FEED.md): peak-day alerts, and the published files
 - [Architecture](docs/ARCHITECTURE.md) and [Design](docs/DESIGN.md)
 
 MIT licence. Not affiliated with ERCOT.

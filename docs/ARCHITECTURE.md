@@ -14,8 +14,10 @@ ERCOT, EIA-930, IEM archive
         |                    \
         v                     v
  study.py -> results/      live.py -> live/        one file per day, never rewritten
+        |                    |
+ fourcp.py -> results/4cp  fourcp.py -> live/fourcp  4CP chance, June to September
         \                    /
-         export.py -> site/
+         export.py -> site/, site/data feed
 ```
 
 ## Decisions
@@ -55,8 +57,9 @@ If ERCOT's site refuses the runner, EIA-930 supplies both load and ERCOT's forec
 |---|---|
 | `src/hourending/` | The package. `cli.py` lists the commands |
 | `tests/` | Leakage, live job, models, readers. Runs offline on synthetic data |
-| `config/frozen.json` | The chosen settings and their fingerprint |
+| `config/frozen.json`, `config/4cp.json` | The chosen settings of the forecast and of the 4CP chance, with fingerprints |
 | `results/` | Validation trials, backtest scores, audits, and the log of test runs |
-| `history/` | Compact training data the daily job starts from |
+| `history/` | Compact training data the daily job starts from, and daily peaks for 4CP |
+| `data/4cp.csv` | ERCOT's official 4CP intervals |
 | `live/` | The record |
 | `site/` | The website |

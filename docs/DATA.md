@@ -11,6 +11,17 @@ Everything is public and needs no key. `make fetch` downloads it into `data/raw`
 | Forecast weather as issued | [IEM archive](https://mesonet.agron.iastate.edu/mos/) of GFS MOS and the National Blend (NBM) | 2013 and Nov 2018 on | Features |
 | Observed weather | NOAA GHCN hourly | 2017 on | The weather-error audit, nothing else |
 | Recent load and forecasts | ERCOT's public report list (MIS) | last 31 and 7 days | The daily job |
+| 4CP intervals | ERCOT's 4CP reports, see below | 2015 on | Truth for the [4CP study](FOURCP.md) |
+
+## 4CP intervals
+
+ERCOT names each summer month's coincident peak interval in its annual 4CP report, in the column headers ("July 7/22/2026 17:30"). The time is the end of the 15-minute interval, so 17:30 falls in hour ending 18. `hourending fourcp build` reads them into `data/4cp.csv`.
+
+- 2015 to 2020: the archive under Key Documents on [ERCOT's 4CP page](https://www.ercot.com/mktinfo/data_agg/4cp), [1996-2020_FourCoincidentPeakCalculations.zip](https://www.ercot.com/files/docs/2022/01/13/1996-2020_FourCoincidentPeakCalculations.zip). For 2019 the revised sheet is used; the revision changed loads, not dates.
+- 2021 and 2022: ERCOT's report list no longer carries them, so they come from the workbook ERCOT attached to its 4CP report filing at the Texas PUC: [project 51878, item 52](https://interchange.puc.texas.gov/search/documents/?controlNumber=51878&itemNumber=52) and [project 52933, item 51](https://interchange.puc.texas.gov/search/documents/?controlNumber=52933&itemNumber=51).
+- 2023 on: [report NP9-83-M](https://www.ercot.com/mp/data-products/data-product-details?id=NP9-83-M) on ERCOT's public report list (report type 13037).
+
+ERCOT finds these intervals in 15-minute settlement data that leaves out battery charging; the study uses hourly operational load. [FOURCP.md](FOURCP.md) measures how often the two agree.
 
 ## Which load is the truth?
 
