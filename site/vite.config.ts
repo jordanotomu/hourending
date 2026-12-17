@@ -28,6 +28,7 @@ function tokens(): Plugin {
 const NAV = [
   ["", "Tomorrow"],
   ["record/", "Record"],
+  ["4cp/", "4CP"],
   ["backtest/", "Backtest"],
   ["uri/", "Uri 2021"],
   ["method/", "Method"],
@@ -71,6 +72,7 @@ export default defineConfig({
       input: {
         forecast: page("index.html"),
         record: page("record/index.html"),
+        fourcp: page("4cp/index.html"),
         backtest: page("backtest/index.html"),
         uri: page("uri/index.html"),
         method: page("method/index.html"),

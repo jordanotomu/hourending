@@ -38,6 +38,8 @@ export interface Chart {
   blankFrom?: number;
   /** Horizontal reference, such as a nominal coverage. */
   target?: { value: number; text: string };
+  /** Event marks: the recorder's second pen, a short tick down from the top edge at a cell. */
+  marks?: { at: number; text?: string }[];
   labelWidth?: number;
   title?: string;
 }
@@ -77,6 +79,11 @@ export function chart(c: Chart): SVGSVGElement {
       el("line", { x1: 0, x2: plot, y1: at, y2: at, stroke: color.observed, "stroke-width": 1, "stroke-dasharray": "6 4" }),
       label(c.target.text, plot + 6, at + 4, color.observed),
     );
+  }
+  for (const m of c.marks ?? []) {
+    const at = Math.round(x(m.at + 0.5)) + 0.5;
+    out.append(el("path", { d: `M${at} ${top}V${top + 14}`, stroke: color.observed, "stroke-width": 2 }));
+    if (m.text) out.append(label(m.text, at + 4, top + 12, color.observed));
   }
   for (const t of c.traces)
     out.append(

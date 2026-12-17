@@ -123,6 +123,56 @@ export interface UriCase {
   temperature: (number | null)[];
 }
 
+/** One day's 4CP outlook, as the feed writes it. Outside June to September, `season` is false. */
+export interface FourcpBrief {
+  season: boolean;
+  probability?: number | null;
+  hourEnding?: number;
+  forecastPeak?: number;
+  monthMax?: { mw: number; day: string } | null;
+  daysLeft?: number;
+  late?: boolean;
+  nextSeason?: string;
+  reason: string;
+}
+
+export interface Alerts {
+  days_per_summer: number;
+  caught_per_summer: number;
+  caught: number;
+  of: number;
+  by_year: Record<string, { days: number; caught: number }>;
+}
+
+export interface FourcpScores {
+  summers: number[];
+  days: number;
+  peaks: number;
+  brier: { model: number; climatology: number; skill: number; model_rule: number; ercot_rule: number };
+  reliability: { from: number; to: number; days: number; mean_probability: number; observed: number; peaks: number }[];
+  thresholds: Record<string, Alerts>;
+  rules: { model: Alerts; ercot: Alerts };
+  peak_hour: Record<"model" | "ercot" | "actual_hourly_peak", { exact: number; within_one: number }>;
+  mean_probability_on_4cp_days: number;
+}
+
+export interface Fourcp {
+  day: string;
+  season: boolean;
+  seasonYear: number;
+  nextSeason: string | null;
+  today: FourcpBrief;
+  days: { day: string; probability: number; hourEnding: number; late: boolean }[];
+  official: { month: string; day: string; intervalEnd: string; hourEnding: number }[];
+  backtest: {
+    settings: string;
+    validation: FourcpScores;
+    test: FourcpScores;
+    test_days: [string, number, number][];
+    hourly_stand_in: { months: number; same_day: number; same_day_and_hour: number };
+  } | null;
+}
+
 export async function load<T>(name: string): Promise<T> {
   const response = await fetch(`${import.meta.env.BASE_URL}data/${name}.json`);
   if (!response.ok) throw new Error(`${name}.json: HTTP ${response.status}`);

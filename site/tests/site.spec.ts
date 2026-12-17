@@ -1,7 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, type Page, test } from "@playwright/test";
 
-const PAGES = ["", "record/", "backtest/", "uri/", "method/", "kit/"];
+const PAGES = ["", "record/", "4cp/", "backtest/", "uri/", "method/", "kit/"];
 
 function watch(page: Page): string[] {
   const problems: string[] = [];
@@ -70,4 +70,45 @@ test("missing data is reported, not hidden", async ({ page }) => {
   await page.route("**/data/record.json", (route) => route.fulfill({ status: 404, body: "" }));
   await page.goto("record/");
   await expect(page.getByRole("alert")).toContainText("could not load its data");
+});
+
+test("the feed files are served and agree with each other", async ({ request }) => {
+  const latest = await (await request.get("data/latest.json")).json();
+  expect(latest.schema).toBe(1);
+  for (const band of ["p2_5", "p10", "p50", "p90", "p97_5"]) expect(latest.forecast[band]).toHaveLength(latest.hours.length);
+  expect(latest.hourEnding).toHaveLength(latest.hours.length);
+  expect(typeof latest.fourcp.season).toBe("boolean");
+
+  const sameDay = await request.get(`data/forecasts/${latest.day}.json`);
+  expect(sameDay.ok()).toBe(true);
+  expect(await sameDay.json()).toEqual(latest);
+
+  const csv = (await (await request.get("data/record.csv")).text()).trim().split("\n");
+  expect(csv[0]).toMatch(/^day,issued_at,late,forecast_peak_mw,/);
+  expect(csv.at(-1)).toMatch(new RegExp(`^${latest.day},`));
+
+  const season = await (await request.get("data/4cp.json")).json();
+  expect(season.day).toBe(latest.day);
+  expect(season.backtest.test.summers).toEqual([2022, 2023, 2024, 2025, 2026]);
+});
+
+test("in season the 4CP page leads with tomorrow's chance", async ({ page }) => {
+  await page.route("**/data/4cp.json", async (route) => {
+    const body = await (await route.fetch()).json();
+    const today = {
+      season: true, probability: 0.27, hourEnding: 17, forecastPeak: 84_100, monthMax: { mw: 83_200, day: "2027-07-12" },
+      daysLeft: 16, late: false, reason: "Forecast peak 84.1 GW at hour ending 17, 0.9 GW above the month's highest published so far.",
+    };
+    await route.fulfill({
+      json: {
+        ...body, day: "2027-07-15", season: true, seasonYear: 2027, nextSeason: null, today, official: [],
+        days: [{ day: "2027-07-14", probability: 0.12, hourEnding: 17, late: false }, { day: "2027-07-15", probability: 0.27, hourEnding: 17, late: false }],
+      },
+    });
+  });
+  await page.goto("4cp/");
+  await expect(page.locator("#status")).toContainText("Thursday 15 July 2027");
+  await expect(page.locator(".readout .forecast dd").first()).toHaveText("27%");
+  await expect(page.getByRole("heading", { name: "This season, 2027" })).toBeVisible();
+  await expect(page.locator(".problem")).toHaveCount(0);
 });
