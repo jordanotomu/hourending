@@ -6,13 +6,13 @@ from datetime import date
 from typing import Final
 
 from hourending import fetch, paths
-from hourending.sources import eia930, ercot_history, ercot_metrics, ghcnh, mos
+from hourending.sources import eia930, ercot_4cp, ercot_history, ercot_metrics, ghcnh, mos
 from hourending.zones import ALL_STATIONS
 
 #: The backtest snapshot stops here (exclusive), the last month ERCOT had settled at publication.
 SNAPSHOT_END: Final = date(2026, 12, 1)
 
-SOURCES: Final = ("load", "eia", "metrics", "weather", "observed")
+SOURCES: Final = ("load", "eia", "metrics", "weather", "observed", "fourcp")
 
 
 def run(sources: tuple[str, ...] = SOURCES, accept_revisions: bool = False) -> None:
@@ -35,6 +35,8 @@ def run(sources: tuple[str, ...] = SOURCES, accept_revisions: bool = False) -> N
                 mos.download(store, ALL_STATIONS, SNAPSHOT_END)
             elif source == "observed":
                 ghcnh.download(store, SNAPSHOT_END)
+            elif source == "fourcp":
+                ercot_4cp.download(store)
             else:
                 raise ValueError(f"unknown source {source!r}; choose from {', '.join(SOURCES)}")
             print(f"{source}: {len(store.manifest.entries)} files ready", flush=True)

@@ -1,0 +1,46 @@
+{
+ "files": {
+  "fourcp/1996-2020.zip": {
+   "url": "https://www.ercot.com/files/docs/2022/01/13/1996-2020_FourCoincidentPeakCalculations.zip",
+   "sha256": "2583f723df58a5cc90a9fb7270bf02346003c4642d541d32cbd0bb837fcd4f03",
+   "bytes": 2428522,
+   "retrieved_at": "2026-12-17T04:37:03Z"
+  },
+  "fourcp/2021.xlsx": {
+   "url": "https://interchange.puc.texas.gov/Documents/51878_52_1170904.ZIP",
+   "sha256": "b3c5b724336cf5e3cc64ed0d0379321b4e16e186594f616913cb36eba09a5d97",
+   "bytes": 35159,
+   "retrieved_at": "2026-12-17T04:37:04Z"
+  },
+  "fourcp/2022.xlsx": {
+   "url": "https://interchange.puc.texas.gov/Documents/52933_51_1255424.ZIP",
+   "sha256": "41097a8652a9fbbbe9a8f3f7a0cbaf51e15a7ad4722c15a00e198789522ae78b",
+   "bytes": 35285,
+   "retrieved_at": "2026-12-17T04:37:06Z"
+  },
+  "fourcp/2023.xlsx": {
+   "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=961277079",
+   "sha256": "bf16df45fd6b2ad724f68e328a79b29575aab900af90fdc38a1770ca7cd2a5eb",
+   "bytes": 29673,
+   "retrieved_at": "2026-12-17T04:37:08Z"
+  },
+  "fourcp/2024.xlsx": {
+   "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1055377059",
+   "sha256": "5440d07ecfee0168f85bb175a54c743b4399b11a64f10e367778e34c5f68701e",
+   "bytes": 29812,
+   "retrieved_at": "2026-12-17T04:37:10Z"
+  },
+  "fourcp/2025.xlsx": {
+   "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1164129560",
+   "sha256": "676a85beafa2071eeb5da33569e4e1d1da93c22cd2cd4c40fdfd00abe2d96a19",
+   "bytes": 30175,
+   "retrieved_at": "2026-12-17T04:37:11Z"
+  },
+  "fourcp/2026.xlsx": {
+   "url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1304948690",
+   "sha256": "cd7bd49652a92fb56a8f4cf60e039d5cc082835ef7c8cea5d62815c7395100dd",
+   "bytes": 30448,
+   "retrieved_at": "2026-12-17T04:37:13Z"
+  }
+ }
+}
