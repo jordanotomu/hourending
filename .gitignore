@@ -23,3 +23,7 @@ site/public/data/record.json
 site/public/data/strip/index.json
 site/public/data/strip/*-live.json
 site/public/data/strip/*-reconstructed.json
+site/public/data/latest.json
+site/public/data/record.csv
+site/public/data/4cp.json
+site/public/data/forecasts/

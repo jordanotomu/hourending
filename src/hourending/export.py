@@ -6,6 +6,8 @@
 
 from __future__ import annotations
 
+import csv
+import io
 import json
 from datetime import date, timedelta
 from pathlib import Path
@@ -14,7 +16,7 @@ from typing import Any, Final
 import numpy as np
 import pandas as pd
 
-from hourending import clock, evaluate, panel, paths, protocol, study
+from hourending import clock, evaluate, fourcp, panel, paths, protocol, study
 from hourending.live import Ledger, frame, quantile_name
 from hourending.models import QUANTILES
 from hourending.zones import SERIES, SYSTEM
@@ -168,6 +170,7 @@ def daily(ledger: Ledger | None = None, folder: Path = DATA) -> None:
     )  # fmt: skip
     _write(folder / "tomorrow.json", _tomorrow(ledger, latest, newest))
     _write(folder / "record.json", _record(ledger, issued))
+    feed(ledger, issued, folder)
 
 
 def _tomorrow(ledger: Ledger, latest: dict[str, Any], day: date) -> dict[str, Any]:
@@ -216,3 +219,173 @@ def _record(ledger: Ledger, issued: list[date]) -> dict[str, Any]:
         "days": days,
         "issuedNotScored": [str(d) for d in issued if not ledger.has("scores", d)],
     }
+
+
+# --- The public feed -----------------------------------------------------------------------------
+#
+# Stable files for anyone to read, documented in docs/FEED.md. Field names and meanings only ever
+# grow; a change that would break a reader gets a new `schema` number.
+
+SCHEMA: Final = 1
+
+
+def _fourcp_brief(ledger: Ledger, day: date) -> dict[str, Any]:
+    if day.month not in fourcp.SEASON:
+        start = fourcp.next_season(day)
+        return {
+            "season": False,
+            "nextSeason": str(start),
+            "reason": "ERCOT's 4CP months are June to September. "
+            f"The next season starts on {start:%-d %B %Y}.",
+        }
+    if not ledger.has("fourcp", day):
+        return {"season": True, "probability": None, "reason": "No 4CP outlook was made."}
+    stored = ledger.read("fourcp", day)
+    return {
+        "season": True,
+        "probability": stored["probability"],
+        "hourEnding": stored["hour_ending"],
+        "forecastPeak": stored["forecast_peak"],
+        "monthMax": stored["month_max"],
+        "daysLeft": stored["days_left"],
+        "reason": stored["reason"],
+        "late": stored["late"],
+    }
+
+
+def _utc(text: str | None) -> str | None:
+    return None if text is None else _iso(pd.Timestamp(text).tz_convert("UTC"))
+
+
+def feed_day(ledger: Ledger, day: date) -> dict[str, Any]:
+    """One issued day: the system forecast with its ranges, ERCOT's if filed, and 4CP."""
+    stored = ledger.read("forecasts", day)
+    hours = pd.DatetimeIndex(pd.to_datetime(stored["hours"], utc=True))
+    ercot: dict[str, Any] | None = None
+    if ledger.has("operator", day):
+        final = ledger.read("operator", day)
+        ercot = {
+            "issue": "14:30",
+            "published": _utc(final["published"]),
+            "mw": final["mw"][SYSTEM],
+        }
+    elif stored.get("ercot_at_issue"):
+        early = stored["ercot_at_issue"]
+        ercot = {
+            "issue": "latest at our issue",
+            "published": _utc(early["published"]),
+            "mw": early["mw"],
+        }
+    return {
+        "schema": SCHEMA,
+        "day": stored["day"],
+        "issuedAt": stored["issued_at"],
+        "deadline": stored["deadline"],
+        "late": stored["late"],
+        "config": stored["config"],
+        "units": "MW",
+        "hours": stored["hours"],
+        "hourEnding": [int(h) for h in clock.central_hour(hours)],
+        "forecast": {band: stored["series"][SYSTEM][band] for band in BANDS},
+        "ercot": ercot,
+        "fourcp": _fourcp_brief(ledger, day),
+    }
+
+
+RECORD_COLUMNS: Final = (
+    "day",
+    "issued_at",
+    "late",
+    "forecast_peak_mw",
+    "actual_peak_mw",
+    "model_mape",
+    "ercot_mape",
+    "model_mae_mw",
+    "ercot_mae_mw",
+    "model_bias_mw",
+    "ercot_bias_mw",
+    "hours",
+    "hours_in_80",
+    "hours_in_95",
+    "fourcp_probability",
+)
+
+
+def record_csv(ledger: Ledger, issued: list[date]) -> str:
+    """Every live issued day, one row each; the score columns stay empty until it is scored."""
+    out = io.StringIO()
+    writer = csv.writer(out, lineterminator="\n")
+    writer.writerow(RECORD_COLUMNS)
+    for day in issued:
+        stored = ledger.read("forecasts", day)
+        row: dict[str, Any] = {
+            "day": str(day),
+            "issued_at": stored["issued_at"],
+            "late": str(stored["late"]).lower(),
+            "forecast_peak_mw": max(stored["series"][SYSTEM]["p50"]),
+        }
+        if ledger.has("actuals", day):
+            row["actual_peak_mw"] = round(max(ledger.read("actuals", day)["mw"][SYSTEM]))
+        if ledger.has("scores", day):
+            s = ledger.read("scores", day)["series"][SYSTEM]
+            for who in ("model", "ercot"):
+                if who in s:
+                    row[f"{who}_mape"] = s[who]["mape"]
+                    row[f"{who}_mae_mw"] = s[who]["mae"]
+                    row[f"{who}_bias_mw"] = s[who]["bias"]
+            row |= {"hours": s["hours"], "hours_in_80": s["inside80"], "hours_in_95": s["inside95"]}
+        if ledger.has("fourcp", day):
+            row["fourcp_probability"] = ledger.read("fourcp", day)["probability"]
+        writer.writerow([row.get(c, "") for c in RECORD_COLUMNS])
+    return out.getvalue()
+
+
+def fourcp_feed(ledger: Ledger, newest: date, results: Path = fourcp.RESULTS) -> dict[str, Any]:
+    """This season (or the last one) so far, ERCOT's official intervals once filed, the backtest."""
+    in_season = newest.month in fourcp.SEASON
+    year = newest.year if newest >= date(newest.year, fourcp.SEASON[0], 1) else newest.year - 1
+    days = []
+    for day in ledger.days("fourcp"):
+        if day.year == year:
+            stored = ledger.read("fourcp", day)
+            days.append(
+                {
+                    "day": stored["day"],
+                    "probability": stored["probability"],
+                    "hourEnding": stored["hour_ending"],
+                    "late": stored["late"],
+                }
+            )
+    official = []
+    if fourcp.TRUTH.exists():
+        for month, row in fourcp.truth().iterrows():
+            if str(month).startswith(f"{year}-"):
+                official.append(
+                    {
+                        "month": str(month),
+                        "day": str(row["day"]),
+                        "intervalEnd": row["interval_end"],
+                        "hourEnding": int(row["hour_ending"]),
+                    }
+                )
+    backtest = json.loads(results.read_text()) if results.exists() else None
+    return {
+        "schema": SCHEMA,
+        "day": str(newest),
+        "season": in_season,
+        "seasonYear": year,
+        "nextSeason": None if in_season else str(fourcp.next_season(newest)),
+        "today": _fourcp_brief(ledger, newest),
+        "days": days,
+        "official": official,
+        "backtest": backtest,
+    }
+
+
+def feed(ledger: Ledger, issued: list[date], folder: Path = DATA) -> None:
+    live_days = [d for d in issued if ledger.has("forecasts", d)]
+    for day in live_days:
+        _write(folder / "forecasts" / f"{day}.json", feed_day(ledger, day))
+    _write(folder / "latest.json", feed_day(ledger, live_days[-1]))
+    (folder / "record.csv").write_text(record_csv(ledger, live_days))
+    _write(folder / "4cp.json", fourcp_feed(ledger, live_days[-1]))
