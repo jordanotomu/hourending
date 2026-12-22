@@ -1,0 +1,146 @@
+{
+ "day": "2026-12-21",
+ "scored_at": "2026-12-22T22:08:41Z",
+ "late": true,
+ "actual_source": "ercot_np6_345",
+ "series": {
+  "ERCOT": {
+   "model": {
+    "mape": 0.93,
+    "mae": 467.0,
+    "bias": 218.9
+   },
+   "inside80": 23,
+   "inside95": 24,
+   "hours": 24,
+   "ercot": {
+    "mape": 0.517,
+    "mae": 263.2,
+    "bias": -174.5
+   },
+   "week_ago": {
+    "mape": 11.472
+   }
+  },
+  "COAST": {
+   "model": {
+    "mape": 1.337,
+    "mae": 156.8,
+    "bias": 122.4
+   },
+   "inside80": 23,
+   "inside95": 24,
+   "hours": 24,
+   "ercot": {
+    "mape": 0.768,
+    "mae": 96.1,
+    "bias": 71.2
+   }
+  },
+  "EAST": {
+   "model": {
+    "mape": 3.24,
+    "mae": 51.3,
+    "bias": 4.2
+   },
+   "inside80": 21,
+   "inside95": 24,
+   "hours": 24,
+   "ercot": {
+    "mape": 3.823,
+    "mae": 59.9,
+    "bias": 57.4
+   }
+  },
+  "FWEST": {
+   "model": {
+    "mape": 2.314,
+    "mae": 188.5,
+    "bias": -188.5
+   },
+   "inside80": 9,
+   "inside95": 24,
+   "hours": 24,
+   "ercot": {
+    "mape": 3.103,
+    "mae": 252.1,
+    "bias": -252.1
+   }
+  },
+  "NORTH": {
+   "model": {
+    "mape": 5.093,
+    "mae": 69.8,
+    "bias": 67.2
+   },
+   "inside80": 24,
+   "inside95": 24,
+   "hours": 24,
+   "ercot": {
+    "mape": 1.721,
+    "mae": 23.7,
+    "bias": -5.8
+   }
+  },
+  "NCENT": {
+   "model": {
+    "mape": 1.88,
+    "mae": 256.0,
+    "bias": 155.6
+   },
+   "inside80": 21,
+   "inside95": 24,
+   "hours": 24,
+   "ercot": {
+    "mape": 1.816,
+    "mae": 253.4,
+    "bias": -192.1
+   }
+  },
+  "SOUTH": {
+   "model": {
+    "mape": 2.29,
+    "mae": 91.3,
+    "bias": -25.7
+   },
+   "inside80": 22,
+   "inside95": 24,
+   "hours": 24,
+   "ercot": {
+    "mape": 1.655,
+    "mae": 67.8,
+    "bias": -15.6
+   }
+  },
+  "SCENT": {
+   "model": {
+    "mape": 1.831,
+    "mae": 139.4,
+    "bias": 20.2
+   },
+   "inside80": 19,
+   "inside95": 24,
+   "hours": 24,
+   "ercot": {
+    "mape": 1.372,
+    "mae": 104.2,
+    "bias": 31.2
+   }
+  },
+  "WEST": {
+   "model": {
+    "mape": 6.381,
+    "mae": 102.9,
+    "bias": 63.6
+   },
+   "inside80": 22,
+   "inside95": 24,
+   "hours": 24,
+   "ercot": {
+    "mape": 8.659,
+    "mae": 136.8,
+    "bias": 131.1
+   }
+  }
+ }
+}
